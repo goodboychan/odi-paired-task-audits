@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "lock_date": "2026-08-03",
+  "status": "policy_level_inference_locked_before_capability_completion_and_backend_outcome_access",
+  "primary": {
+    "backend": "hailo",
+    "condition_a": "hailo_phase_early",
+    "condition_b": "hailo_phase_middle",
+    "paired_episode_estimand": "return_condition_a_minus_condition_b",
+    "paired_seed_start": 123101,
+    "paired_seed_count": 256,
+    "within_policy_reduction": "mean_over_256_paired_reset_seeds",
+    "top_level_unit": "independently_trained_policy_seed",
+    "minimum_policy_count": 6,
+    "test": "exhaustive_two_sided_sign_flip_test_of_policy_mean_contrasts",
+    "alpha": 0.05,
+    "interval": "percentile_bootstrap_of_policy_mean_contrast",
+    "bootstrap_seed": 20260824,
+    "bootstrap_replicates": 100000,
+    "confidence": 0.95,
+    "practical_threshold_return": 0.5,
+    "success_rule": "sign_flip_p_le_0.05_and_bootstrap_lower_gt_0_and_policy_median_gt_0.5"
+  },
+  "secondary": {
+    "hailo_terminal_success": "descriptive_policy_level_contrast",
+    "edgetpu_phase_early_minus_phase_middle": "descriptive_policy_level_contrast",
+    "fixed_random_contrasts": "descriptive_policy_level_contrasts",
+    "early_state_error_tail": "outcome_blind_support_diagnostic"
+  },
+  "guardrails": [
+    "episodes are paired within policy and are not independent policy units",
+    "all capability-qualified policies are included without ranking",
+    "no policy, seed, endpoint, threshold, or sample extension after backend outcome access",
+    "this analysis lock does not authorize artifact compilation or backend outcome execution"
+  ]
+}

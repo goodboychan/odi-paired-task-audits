@@ -1,0 +1,187 @@
+{
+ "numbers": {
+  "CLAIM_BUILDS": "eight",
+  "CLAIM_COLLAPSED": "Two",
+  "EDGETPU_CM": "1",
+  "EDGETPU_RANGE": "0.49",
+  "EDGETPU_RANGE_CI": "[0.46, 0.52]",
+  "FP32_MEAN": "-0.663",
+  "FRAMES_DEVICE_CM": "34.3",
+  "FRAMES_FAILING": "82",
+  "FRAMES_FP32_CM": "2.5",
+  "FRAMES_SEED": "290000025",
+  "FRAMES_STEPS": "0, 10, 50",
+  "HAILO_BEST_RULE": "even episodes",
+  "HAILO_BEST_SUCCESS": "96.6%",
+  "HAILO_RANGE": "14.93",
+  "HAILO_RANGE_CI": "[14.32, 15.55]",
+  "HAILO_WORST_RULE": "phase middle",
+  "HAILO_WORST_SUCCESS": "21.4%",
+  "HORIZON": "50",
+  "ORDER_CI": "[1.07, 1.39]",
+  "ORDER_GAIN": "1.23",
+  "ORDER_STARTS": "512",
+  "ORDER_SUCCESS_ORIG": "69.9%",
+  "ORDER_SUCCESS_REV": "97.1%",
+  "PROX_MAX": "0.17",
+  "PROX_MIN": "0.08",
+  "PROX_PAIRS": "5",
+  "PROX_PP": "5.0",
+  "QR_PAGE_URL": "https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/",
+  "QR_URL": "https://openreview.net/forum?id=gvQyNdXzRc",
+  "REACH_DEVICE_SUCCESS": "46/128",
+  "REACH_FP32_SUCCESS": "128/128",
+  "REACH_FRAME": "40",
+  "REACH_LEAVE": "20",
+  "REACH_LEVEL": "0",
+  "REACH_POLICY": "202609201",
+  "REACH_RET_DEVICE": "-11.07",
+  "REACH_RET_FP32": "-1.06",
+  "REACH_ROWS": "256",
+  "REACH_RULE": "phase middle",
+  "REACH_STARTS": "128",
+  "REP_CI": "[4.42, 12.51]",
+  "REP_CM": "17",
+  "REP_FAVOR": "7/8",
+  "REP_MEAN": "8.60",
+  "REP_N": "8",
+  "REP_P": "0.0156",
+  "REP_STARTS": "256",
+  "REP_SUCCESS_EARLY": "99.0%",
+  "REP_SUCCESS_MIDDLE": "45.9%",
+  "SPREAD_CM": "30",
+  "STARTS": "1,024",
+  "SUCCESS_CM": "5",
+  "THRESHOLD": "0.5"
+ },
+ "page_size_mm": [
+  610,
+  850
+ ],
+ "poster": "paper/odi2026/poster/odi2026_poster.html",
+ "qr_page_url": "https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/",
+ "qr_url": "https://openreview.net/forum?id=gvQyNdXzRc",
+ "reach_frames": {
+  "episode_seed": 290000025,
+  "files": {
+   "device_step00.png": "51af9599c2a93ac068cfc77bb0d810f5ef3141955d6b01c7ca1a45beff587263",
+   "device_step10.png": "f43c8474ee6097d6079c8161beb0c683f5103b8d4e5b675f278a0aff23ddd60d",
+   "device_step50.png": "39a89891a41f9b2410465ef2bfb56ad0b6fa3438260a87689ff21d6a9daa338a",
+   "fp32_step00.png": "51af9599c2a93ac068cfc77bb0d810f5ef3141955d6b01c7ca1a45beff587263",
+   "fp32_step10.png": "29714010f2fde266289f9d862960e138469b856287817b2190e315ee3df1d464",
+   "fp32_step50.png": "91f0899a315b20cf96ab52d56ad90ab47e4c3291674563dc0f1ddaced87eef36"
+  },
+  "steps": [
+   0,
+   10,
+   50
+  ]
+ },
+ "reach_panel": {
+  "arms": [
+   "fp32",
+   "artifact"
+  ],
+  "cell": "seed202609201__phase_middle__level0_calibset256",
+  "horizon": 50,
+  "starts": 128
+ },
+ "sources": {
+  "e21_condition_results": {
+   "path": "docs/iclr27/E21/2026-08-03_results/e21_condition_results.csv",
+   "sha256": "dda5a4af61d3b4d40942bb7c2914b6810fd507be595dcc4e51885e0e27be7146"
+  },
+  "e21_config": {
+   "path": "configs/iclr27_e21_fetchreach_artifact_family_v1.json",
+   "sha256": "5117590f2a172826dfdcf3b83207b9dec01be6cacbc208a62ecf843beb8c8d2a"
+  },
+  "e21_result_summary": {
+   "path": "docs/iclr27/E21/2026-08-03_results/e21_result_summary.json",
+   "sha256": "34e19fd4f99eb9aedcbae8b77e0805ae12f939bcfb86eed5d46f8e53317ddcb2"
+  },
+  "e21_scalar_matched": {
+   "path": "docs/iclr27/E21/2026-08-03_results/e21_scalar_matched_pair_results.csv",
+   "sha256": "2f91e1b7f9c128b6afe819513dfe81f2a9d2443f0b93622846f30035a9e0707b"
+  },
+  "e23_condition_summary": {
+   "path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_descriptive_condition_summary.csv",
+   "sha256": "7f5a5583863e0cb22345d5c813f1420c074ca713d9d39210d6007dc2c5e7692b"
+  },
+  "e23_policy_contrasts": {
+   "path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_primary_policy_contrasts.csv",
+   "sha256": "b10787035056312ade87e62351bcaccf76121841420eb4fec1d794bd1c51b722"
+  },
+  "e23_primary_summary": {
+   "path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_primary_summary.json",
+   "sha256": "c833122727861b387abd4a7b98e3184cc23f9c2286a764c219656afd4189154b"
+  },
+  "font": {
+   "path": "paper/odi2026/poster/assets/inter-latin-variable.woff2",
+   "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+  },
+  "logo_affiliation": {
+   "path": "paper/odi2026/poster/assets/logo_lg_electronics.svg",
+   "sha256": "e059dc482b084b15299c848c98d6a8ec2e03375760a6cd5eb6e64fe8ec81076a"
+  },
+  "logo_workshop": {
+   "path": "paper/odi2026/poster/assets/logo_odi.png",
+   "sha256": "1972e41679d485de26940532243364a06373c8f09378161b91860345286b7ad9"
+  },
+  "m10_result_summary": {
+   "path": "docs/mlforsystems2026/M10/2026-08-24_results/m10_result_summary.json",
+   "sha256": "9256212f28883f9d1ae2fbd4d703987926e05c2897bc56934bfda39cb447d366"
+  },
+  "m2_row_order_conditions": {
+   "path": "docs/mlforsystems2026/2026-08-12_m2_dfc_row_order/m2_dfc_row_order_condition_summary.csv",
+   "sha256": "1069cc6c5d28a51a18dd166df3c6181b077e1e66fcc3ce6b1e540b359001312d"
+  },
+  "m2_row_order_decision": {
+   "path": "docs/mlforsystems2026/2026-08-12_m2_dfc_row_order/m2_dfc_row_order_decision.json",
+   "sha256": "abf0d5023e6d051aa2d683ec5f35ff842191fc9b6d3ac8164de1e2882774ec38"
+  },
+  "m8_result_summary": {
+   "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_result_summary.json",
+   "sha256": "15f5f808ae2faf365aa19dd6dd6a297d27a35e7f30a920c2534a6dfe08cfde0e"
+  },
+  "qr_meta": {
+   "path": "paper/odi2026/poster/assets/qr.json",
+   "sha256": "8d20dafaf1c45f074c3fe775de485acbe5dd8e44933e96c594c27ba9c3badd98"
+  },
+  "qr_page_meta": {
+   "path": "paper/odi2026/poster/assets/qr_page.json",
+   "sha256": "2935179ab31faa286db322b472a6eaa36355f09f911d30f048ce99f97611a8cd"
+  },
+  "qr_page_svg": {
+   "path": "paper/odi2026/poster/assets/qr_page.svg",
+   "sha256": "b61d3dc390c625cb427cac79bfe9a723789eb0d21e75371b1b5ad967006d9cf6"
+  },
+  "qr_svg": {
+   "path": "paper/odi2026/poster/assets/qr.svg",
+   "sha256": "f4327e3d588925b0af72d960fdc68debb1df405fd689b8b9288217bc0b3ae978"
+  },
+  "range_coverage_table": {
+   "path": "paper/odi2026/generated/range_coverage.tex",
+   "sha256": "ccab54d9c4d4bae4bc541088bad6ebcc08b99da5963459de5ccf2f8fb329723d"
+  },
+  "reach_frames_manifest": {
+   "path": "paper/odi2026/poster/assets/reach_frames/reach_frames_manifest.json",
+   "sha256": "42445d830e299cd2cedba6eba35db6300e3406295367c50633d7f08f97521209"
+  },
+  "timing_device_result": {
+   "path": "data/iclr27/action_timing_intervention_v1/cohort_v2/1/result.json",
+   "sha256": "f5af2ab3674bd03e0502c547fd65a4733840dfa394965d7bb53fe5760a8897cf"
+  },
+  "timing_device_trace": {
+   "path": "data/iclr27/action_timing_intervention_v1/cohort_v2/1/trace.jsonl",
+   "sha256": "319647a9fc46496a3261bebb7d927894caccb81a493f7b38ae1d11e90fc936b9"
+  },
+  "timing_fp32_result": {
+   "path": "data/iclr27/action_timing_intervention_v1/cohort_v2/0/result.json",
+   "sha256": "da9047b139230c0aff6da6389870944b50310246b9f15daf49fc16f00b294169"
+  },
+  "timing_fp32_trace": {
+   "path": "data/iclr27/action_timing_intervention_v1/cohort_v2/0/trace.jsonl",
+   "sha256": "8d93efc3eded518a2eeae531d09bf442b16fa96fcf6cf099a3c0d3c0fa101979"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "analysis_status": "post_outcome_secondary_sensitivity",
+  "cluster_unit": "paired episode/reset seed",
+  "episode_table_path": "runs/mlforsystems2026/M8/dfc_level1_robustness_v1/stage_b_task/outcomes/m8_matched_level_episode_table.csv",
+  "episode_table_sha256": "6e417e5c6574c5a604202fee01434583f5baeda6868efe5549f71e8a02cca613",
+  "estimand": "selection-aware range(level1) minus selection-aware range(level0), with best and worst artifacts reselected in every paired reset-seed bootstrap",
+  "interpretation_boundary": "This interval was not part of the locked M8 primary family and is not a confirmatory equivalence test.",
+  "locked_primary_analysis_changed": false,
+  "post_outcome_interval_within_plus_minus_threshold": false,
+  "practical_threshold_return": 0.5,
+  "reason": "Added after review to quantify the matched optimization-level change in the eight-rule family range.",
+  "result": {
+    "artifact_count": 8,
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20260834,
+    "cluster_count": 1024,
+    "level0_range": 14.926197031130473,
+    "level1_minus_level0_range_change": -0.3595885843201927,
+    "level1_range": 14.56660844681028,
+    "paired_selection_aware_bootstrap_95_ci": [
+      -0.5348012162129672,
+      -0.20524094842431673
+    ]
+  },
+  "schema_version": 1,
+  "source_result_summary_path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_result_summary.json",
+  "source_result_summary_sha256": "15f5f808ae2faf365aa19dd6dd6a297d27a35e7f30a920c2534a6dfe08cfde0e"
+}

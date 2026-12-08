@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "experiment_id": "mlforsystems2026_m10_calibration_budget_v1",
+  "lock_date": "2026-08-24",
+  "status": "stage_a_locked_before_calibration_budget_compilation",
+  "scope": {
+    "question": "Does the eight-rule Hailo calibration-family spread persist when the compiler consumes four times as many calibration rows and AdaRound runs at its unclamped default dataset size?",
+    "task_outcomes_authorized": false,
+    "claim_role": "calibration-budget extension of the M9 level ladder; it separates how many rows the quantizer's statistics pass consumes from how many rows the learned stage trains on",
+    "no_artifact_or_condition_extension": true,
+    "prohibited_interpretations": [
+      "M10 is independent of the known E21, E23, M8, or M9 outcomes",
+      "a calibset_size change isolates a single compiler mechanism",
+      "a CPU-forced result generalizes to every GPU-enabled DFC path",
+      "the budget contrast is a same-multiset contrast; the consumed row multiset differs between the calibset-64 and calibset-256 arms by construction",
+      "M10 level-0 calibset-64 cells are matched rebuilds of the M9 level-0 cells; they consume the first 64 rows of the 256-row representative set, whereas M9 consumed a stride-4 subsample of it",
+      "secondary budget, subset, or bimodality analyses may rescue a missed primary result"
+    ]
+  },
+  "outcome_access_disclosure": {
+    "m10_task_outcomes_accessed": false,
+    "level0_task_outcomes_known": true,
+    "m8_level1_outcomes_known": true,
+    "m9_learned_level_outcomes_known": true,
+    "known_results": [
+      "the complete E21 level-0 eight-rule Hailo family and its 14.926 best-to-worst range",
+      "the M8 forced level-1 result retaining 97.6 percent of that range",
+      "the M9 learned-level result: both headline contrasts persist at levels 2 and 3, with ranges 14.782 and 14.561",
+      "the post-outcome finding that the family is bimodal, with six benign rules spanning 0.286 at level 0 and two catastrophic rules about 14.7 below them"
+    ],
+    "selection_boundary": "The complete original eight-rule family is retained. No rule, seed, endpoint, or threshold is selected from M10 outcomes. The 1,024-seed block is the one already used by E21, M8, and M9.",
+    "preflight_disclosure": "An unlocked single-cell probe in a host temporary directory on 2026-08-24 established that model_optimization_config(calibration, calibset_size=256) raises consumption from the 64 default to 256, and that AdaRound already runs at its full 256-row default whenever 256 rows are supplied, independently of calibset_size. The probe wrote no tracked artifact and read no task outcome. It defines the per-cell log gates below."
+  },
+  "source_manifests": {
+    "single_policy_family": {
+      "path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/calibration_family_manifest.json",
+      "sha256": "2cf3eecd27daa0b411c4c99677a7fbedbdf74622b52f24031a3011e1665f1874"
+    }
+  },
+  "single_policy_family": {
+    "policy_seed": 9500,
+    "family_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/family",
+    "calibration_source": "reference_inputs.npz",
+    "calibration_key": "observation",
+    "supplied_rows": 256,
+    "variants": [
+      "episode_head",
+      "episode_tail",
+      "even_episodes",
+      "odd_episodes",
+      "phase_early",
+      "phase_middle",
+      "phase_late",
+      "fixed_random"
+    ]
+  },
+  "compile_contract": {
+    "expected_base_cell_count": 8,
+    "expected_artifact_count": 32,
+    "expected_supplied_rows": 256,
+    "expected_dfc_version": "3.33.1",
+    "hw_arch": "hailo8",
+    "calibration_transform": "numpy.asarray(reference_inputs['observation'], dtype=float32).reshape(256, 1, 1, 13)",
+    "build_specs": {
+      "level0_calibset64": {
+        "path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+        "sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+        "optimization_level": 0,
+        "compression_level": 0,
+        "calibset_size": 64,
+        "learned_stage": "none",
+        "expected_calibration_entries": 64,
+        "expected_adaround_entries": null,
+        "required_log_lines": [],
+        "required_substrings": ["Adaround skipped"],
+        "forbidden_log_lines": ["Model Optimization Algorithm Adaround is done"]
+      },
+      "level0_calibset256": {
+        "path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+        "sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+        "optimization_level": 0,
+        "compression_level": 0,
+        "calibset_size": 256,
+        "learned_stage": "none",
+        "expected_calibration_entries": 256,
+        "expected_adaround_entries": null,
+        "required_log_lines": [],
+        "required_substrings": ["Adaround skipped"],
+        "forbidden_log_lines": ["Model Optimization Algorithm Adaround is done"]
+      },
+      "level3_calibset64": {
+        "path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+        "sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+        "optimization_level": 3,
+        "compression_level": 0,
+        "calibset_size": 64,
+        "learned_stage": "adaround_train_all",
+        "expected_calibration_entries": 64,
+        "expected_adaround_entries": 256,
+        "required_log_lines": [
+          "Starting Adaround",
+          "Model Optimization Algorithm Adaround is done"
+        ],
+        "required_substrings": [],
+        "forbidden_log_lines": ["Adaround skipped"]
+      },
+      "level3_calibset256": {
+        "path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+        "sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+        "optimization_level": 3,
+        "compression_level": 0,
+        "calibset_size": 256,
+        "learned_stage": "adaround_train_all",
+        "expected_calibration_entries": 256,
+        "expected_adaround_entries": 256,
+        "required_log_lines": [
+          "Starting Adaround",
+          "Model Optimization Algorithm Adaround is done"
+        ],
+        "required_substrings": [],
+        "forbidden_log_lines": ["Adaround skipped"]
+      }
+    },
+    "no_clamp_gate": "No build in M10 may emit a \"didn't have enough data for dataset_size\" warning. Supplying 256 rows removes the clamp that bound every M9 learned-level build.",
+    "required_isolation": "Within each rule, the source ONNX, source HAR, exact derived 4D 256-row calibration file, parser settings, DFC version, hardware architecture, and compression level are fixed; the requested optimization level and calibset_size are the only intended differences.",
+    "factor_disclosure": "Supplied rows drive the learned stage's dataset size; calibset_size drives the quantizer's statistics pass. With 256 rows supplied, AdaRound trains on 256 in both calibset arms, so the level-3 contrast isolates the statistics pass alone.",
+    "subset_disclosure": "At calibset_size 64 the compiler consumes the first 64 rows of the 256-row representative set. The M9 and E21 64-row arrays are instead a stride-4 subsample of that same set (indices 0, 4, ..., 252), verified across all eight rules. The calibset-64 arms are therefore a different 64-row multiset at the same budget, not a rebuild of M9."
+  },
+  "emulator_gate": {
+    "context": "SDK_QUANTIZED",
+    "runs_on": "compile host, CPU, before any hardware access",
+    "panel": {
+      "path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80"
+    },
+    "expected_panel_states": 800,
+    "required_gates": [
+      "every build yields a finite 800x4 emulated action field",
+      "raising calibset_size from 64 to 256 changes the action field in all eight rules at both levels",
+      "level 3 differs from level 0 in all eight rules at both calibset sizes"
+    ],
+    "role": "outcome-blind construction check on the compile host; it does not replace the Hailo-8 fixed-state gate and no emulator value predicts or selects a task-outcome direction"
+  },
+  "fixed_state_gate": {
+    "device": "Hailo-8 PCIe on raspberrypi-hailo",
+    "hailort_version": "4.20.0",
+    "repeats_per_artifact": 2,
+    "required_gates": [
+      "all 32 HEFs are bit-exact across their two repeats",
+      "the calibset-64 and calibset-256 arms differ on the fixed panel in all eight rules at both levels"
+    ]
+  },
+  "stage_b_contract": {
+    "status": "not_yet_locked",
+    "planned_task_family": "the 8 rules at all four build specs on the original 1,024-seed block (seeds 103101-104124)",
+    "planned_primary_endpoint": "dense return",
+    "planned_primary_tests": [
+      "eight-rule paired Friedman test with selection-aware best-to-worst range at level0_calibset256",
+      "eight-rule paired Friedman test with selection-aware best-to-worst range at level3_calibset256"
+    ],
+    "planned_multiplicity": "Holm adjustment across those two tests, matching M8 and M9",
+    "planned_secondary": [
+      "budget contrast: calibset 256 minus calibset 64 within each level",
+      "subset contrast: M10 level0_calibset64 versus the M9 level-0 stride-4 cells at the same 64-row budget",
+      "unclamped versus clamped AdaRound: M10 level3 versus the M9 level-3 cells",
+      "pre-specified bimodality check: selection-aware range restricted to the six rules other than phase_middle and phase_late, at every build spec, against the 0.5 practical threshold"
+    ],
+    "rule": "Stage B must be committed as a separate lock before any M10 task return or terminal-success value is read."
+  },
+  "paths": {
+    "compile_root": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile"
+  }
+}

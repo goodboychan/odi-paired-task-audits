@@ -1,0 +1,27 @@
+{
+  "record_id": "iclr27_action_timing_replay_environment_20261005",
+  "analysis_role": "post_outcome_offline_numerical_replay",
+  "previous_checkpoint": "configs/amendments/iclr27_action_timing_interpreter_rebuild_20260913.json",
+  "original_plan": "docs/iclr27/fresh_policy_decision_v1/stage_d_task_execution_v1.json",
+  "original_plan_sha256": "528dc5bc49ffe6dceaf27dd60e99bbeada82c00ad14211feef6ef60cfdac8fe8",
+  "environment_changes": {
+    "python": {
+      "original": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+      "replay": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+    },
+    "python_binary_sha256": {
+      "original": "a7d56a8a764faf7bbf5c164055a48fd072be52287bdeb523a9e07b2042f4e7e1",
+      "replay": "c86f21d0da9290ece2d7d49a3f7ed52aed59cb029abdf0ea25c79634f6cbe960"
+    }
+  },
+  "source_sha256": {
+    "scripts/replay_action_timing_environment_v1.py": "0e72f6f07be95a73fe02af945be85ecb5d56a79bd678ffc257426bc4a2deeb75",
+    "scripts/report_action_timing_smoke.py": "0d5a2c89e846a9eecc50c2bdd3f74c61ec0ede006a54513c9500317b68b59e31",
+    "scripts/report_matched_timing_readiness.py": "0342d035d0732bd6a72ee4c20d580281d2b28affc778a74b49465c2f75b98c53"
+  },
+  "question": "Do both retained disposable action-timing audits and their readiness reports reproduce under this exact rebuilt interpreter?",
+  "acceptance": "All original source, protocol, input and checkpoint checks remain active. Exact environment equality holds except for the two explicitly replaced interpreter fields. Numerical simulator, FP32, reward, action-source and RPC replay and full report equality must pass.",
+  "failure": "Stop on any unregistered environment, source or numerical difference; do not overwrite historical records or permit collection.",
+  "scope": "Read-only post-outcome replay, not original-environment reproduction or authorization for new collection. Original collectors continue to enforce the original environment. No xfail, skip, historical hash refresh or arbitrary environment exemption.",
+  "honest_expectation": "The earlier rebuilt-interpreter checkpoint reproduced one audit; both audits and reports still need verification under the currently observed build."
+}

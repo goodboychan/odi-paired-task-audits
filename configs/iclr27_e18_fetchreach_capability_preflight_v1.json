@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e18_fetchreach_full_episode_v1",
+  "stage": "fp32_only_capability_preflight_before_backend_outcome",
+  "created_date": "2026-08-02",
+  "scope": {
+    "task": "FetchReachDense-v4",
+    "purpose": "qualify a fixed competent reaching policy for a fresh full-episode actual task-outcome replication",
+    "backend_outcomes_allowed_in_this_stage": false,
+    "known_prior_results": "The original 10-episode policy evaluation, Gate-0 geometry, and finite-horizon measured-error injection are already inspected. This fresh block is only a policy-capability preflight.",
+    "failure_action": "stop E18 before any fresh backend outcome and report the capability rejection"
+  },
+  "policy": {
+    "kind": "sac",
+    "path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "training_role": "fixed 50k-step SAC controller",
+    "input_contract": "raw flattened [observation, desired_goal] with identity external normalization"
+  },
+  "environment": {
+    "id": "FetchReachDense-v4",
+    "episode_cap": 50,
+    "success_distance_m": 0.05,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0]
+  },
+  "capability_block": {
+    "seed_start": 100101,
+    "seed_count": 128,
+    "arms": ["fp32", "zero_action"],
+    "paired_reset_seed": true,
+    "action_saturation_abs_threshold": 0.999
+  },
+  "capability_gates": {
+    "minimum_fp32_terminal_success_rate": 0.80,
+    "minimum_fp32_ever_success_rate": 0.90,
+    "minimum_terminal_success_advantage": 0.60,
+    "minimum_fp32_goal_distance_improvement_m": 0.08,
+    "minimum_final_goal_distance_advantage_m": 0.08,
+    "maximum_fp32_nonfinite_episode_count": 0,
+    "maximum_initial_goal_distance_mismatch": 1e-12
+  },
+  "reserved_outcome_block": {
+    "seed_start": 101101,
+    "seed_count": 512,
+    "status": "unopened_and_prohibited_until_capability_lock_is_committed",
+    "disjoint_from_capability": true
+  },
+  "paths": {
+    "output_dir": "docs/iclr27/E18/2026-08-02_capability_preflight"
+  }
+}

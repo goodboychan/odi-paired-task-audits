@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "experiment_id": "mlforsystems2026_m2_dfc_row_order_v1",
+  "lock_date": "2026-08-12",
+  "status": "locked_before_any_fresh_m2_task_outcome",
+  "scope": {
+    "question": "Does reversing one fixed 256-state calibration multiset change the task outcome when CPU Hailo DFC 3.33.1 silently consumes the first 64 supplied rows?",
+    "role": "fresh paired task audit of an outcome-blind compiler row-order intervention",
+    "task_outcomes_authorized": true,
+    "authorized_outcomes": "only the five fixed conditions on reset seeds 134101--134612",
+    "prohibited_interpretations": [
+      "this selected phase-early multiset estimates prevalence over calibration sets, policies, tasks, compilers, or DFC versions",
+      "a positive result establishes a universal Hailo or vendor effect",
+      "a null proves calibration order never matters",
+      "fixed-panel action identity guarantees identity on unseen closed-loop states",
+      "the explicit 64-row arms may replace the primary full-array contrast",
+      "seeds, conditions, endpoints, thresholds, or sample size may change after outcome access"
+    ]
+  },
+  "outcome_access_disclosure": {
+    "fresh_m2_outcomes_accessed": false,
+    "known_outcomes": [
+      "E21 outcomes for the original explicit-stride64 Hailo phase-early artifact and the complete calibration family",
+      "M1 Stage B outcomes for the original explicit-stride64 Hailo phase-early, phase-middle, and fixed-random artifacts",
+      "all prior FetchReach artifact outcomes through reset seed 133612"
+    ],
+    "known_outcome_blind_diagnostics": [
+      "on an 800-state hardware panel, full_original equals explicit_first64 and full_keep_first64_shuffle_tail exactly",
+      "on the same panel, full_reverse equals explicit_reverse_first64 exactly",
+      "full_original and full_reverse differ on the fixed panel"
+    ],
+    "unopened_scope": "all five conditions on the fresh 512-seed block 134101--134612"
+  },
+  "locked_evidence": [
+    {
+      "path": "docs/mlforsystems2026/2026-08-12_m1_stage_a/stage_a_input_manifest.json",
+      "sha256": "c71f34f7eb62dd698e3e7a6a45e7269e9bd579b7f48c959ee1b58b18b0390d36"
+    },
+    {
+      "path": "docs/mlforsystems2026/2026-08-12_m1_stage_a/stage_a_compile_manifest.json",
+      "sha256": "ddad966504def76578643f564b77c2314554866d86fbf436e16efce4805439f9"
+    },
+    {
+      "path": "docs/mlforsystems2026/2026-08-12_m1_stage_a/stage_a_measurement_summary.json",
+      "sha256": "69682f9b0f516963e5b30d37e4b9ce69c3f0658cd43ff61cf29bfb87ae43385c"
+    },
+    {
+      "path": "docs/mlforsystems2026/2026-08-12_m1_stage_a/dfc_row_probe_pairwise.csv",
+      "sha256": "3ee6259c0f1457247b8fd7ffdd3bb3b5304450c2b6315c5e0fa2d2e5e005730b"
+    }
+  ],
+  "locked_local_runner": {
+    "path": "scripts/run_mlforsystems_dfc_row_order_outcome.py",
+    "sha256": "0d385e79614f94c19d8bd665b2c5258d044c3791e9172f6a71938031df376c23"
+  },
+  "historical_lock": {
+    "commit": "9aab226872e9eb1f9613a7d90c4c8feba9aed89d",
+    "config_sha256": "b6431f8539cffd53d55fcd0a5b5bdcffcfd924f56479760b376e0a897c5f7fbd",
+    "note": "The committed historical lock retains the private operational routing used for the completed run. This public snapshot preserves the scientific fields and input hashes while requiring a user-supplied runtime profile."
+  },
+  "public_runtime_contract": {
+    "profile_example": "configs/examples/mlforsystems_m2_hailo_runtime.example.json",
+    "materializer": "scripts/materialize_mlforsystems_m2_runtime_config.py",
+    "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+    "private_fields": [
+      "host",
+      "remote_repo",
+      "remote_python",
+      "remote_model_path",
+      "remote_work_dir",
+      "remote_runner_path"
+    ]
+  },
+  "policy": {
+    "environment": "FetchReachDense-v4",
+    "kind": "sac",
+    "model_path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "model_sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "normalization_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+    "normalization_sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+    "action_scale_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+    "action_scale_sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+    "input_contract": "raw flattened observation plus desired goal with identity external normalization"
+  },
+  "environment": {
+    "id": "FetchReachDense-v4",
+    "episode_cap": 50,
+    "action_dim": 4,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0],
+    "success_distance_m": 0.05
+  },
+  "artifacts": {
+    "full_original": {
+      "runtime": "hailo_hef",
+      "calibration_path": "data/mlforsystems2026/m2_dfc_row_order/calibration/full_original.npy",
+      "calibration_sha256": "f6a210de73efcde307f61a4f0fe5c1ea6f242958bdf1c68f51a8b6ce299ec483",
+      "supplied_row_count": 256,
+      "reported_consumed_count": 64,
+      "local_model_path": "data/mlforsystems2026/m2_dfc_row_order/artifacts/full_original.hef",
+      "model_sha256": "6a985297f22cf5a240420aa0da1edad87cde68fee415723f61530af8f6ef46f6",
+      "batch_size": 64,
+      "interface": "pcie"
+    },
+    "full_reverse": {
+      "runtime": "hailo_hef",
+      "calibration_path": "data/mlforsystems2026/m2_dfc_row_order/calibration/full_reverse.npy",
+      "calibration_sha256": "2d64298f649dc31f1db9997b56fa2efed1a428056caca67909f5e800bb51ecd2",
+      "supplied_row_count": 256,
+      "reported_consumed_count": 64,
+      "local_model_path": "data/mlforsystems2026/m2_dfc_row_order/artifacts/full_reverse.hef",
+      "model_sha256": "88aeb699351eddaff9c71f7cf1d05edc7e5e2729bc61b221addac0d967fde0ff",
+      "batch_size": 64,
+      "interface": "pcie"
+    },
+    "explicit_first64": {
+      "runtime": "hailo_hef",
+      "calibration_path": "data/mlforsystems2026/m2_dfc_row_order/calibration/explicit_first64.npy",
+      "calibration_sha256": "04dbbe8c277743979b43a91f355018e3d7e592f6f60035281491ec230cceb95c",
+      "supplied_row_count": 64,
+      "reported_consumed_count": 64,
+      "local_model_path": "data/mlforsystems2026/m2_dfc_row_order/artifacts/explicit_first64.hef",
+      "model_sha256": "68772e43afb2c9093ab2e2864c58fb60d63b297e5fe83878c6e3ac2cf6e5e6af",
+      "batch_size": 64,
+      "interface": "pcie"
+    },
+    "explicit_reverse_first64": {
+      "runtime": "hailo_hef",
+      "calibration_path": "data/mlforsystems2026/m2_dfc_row_order/calibration/explicit_reverse_first64.npy",
+      "calibration_sha256": "a89b2c413c8971b0c333460425ee2095ecad6007d0c8021fafe9f4aa352ea76c",
+      "supplied_row_count": 64,
+      "reported_consumed_count": 64,
+      "local_model_path": "data/mlforsystems2026/m2_dfc_row_order/artifacts/explicit_reverse_first64.hef",
+      "model_sha256": "dd2ecb47a50c4742a1a3303899b5e930984a2dd7c6c23ba0c2365be40ba6b100",
+      "batch_size": 64,
+      "interface": "pcie"
+    }
+  },
+  "evaluation": {
+    "seed_start": 134101,
+    "seed_count": 512,
+    "episode_cap": 50,
+    "paired_reset_seed": true,
+    "condition_order": [
+      "fp32",
+      "full_original",
+      "explicit_first64",
+      "full_reverse",
+      "explicit_reverse_first64"
+    ],
+    "repeatability_probe_count": 64,
+    "repeatability_max_abs_action_difference": 1e-09,
+    "no_seed_replacement": true,
+    "failure_handling": "retain completed fixed shards; resume only an interrupted fixed shard; never replace a condition or seed"
+  },
+  "primary_inference": {
+    "estimand": "paired full_original return minus full_reverse return on one identical 256-state calibration multiset supplied in opposite order",
+    "statistical_unit": "reset episode seed",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20260834,
+    "practical_threshold_absolute_return": 0.5,
+    "success_rule": "the two-sided episode-bootstrap 95% interval excludes zero and the absolute point estimate exceeds 0.5 return",
+    "miss_rule": "otherwise report no practically detectable row-order task effect for this fixed multiset; do not extend the family"
+  },
+  "supporting_inference": {
+    "terminal_success": "paired full_original minus full_reverse terminal-success difference",
+    "identity_checks": [
+      "full_original versus explicit_first64 episode return and terminal success",
+      "full_reverse versus explicit_reverse_first64 episode return and terminal success"
+    ],
+    "cannot_rescue_primary": true
+  },
+  "paths": {
+    "run_root": "runs/mlforsystems2026/M2/dfc_row_order_v1/outcome_v1",
+    "outcome_dir": "runs/mlforsystems2026/M2/dfc_row_order_v1/outcome_v1/outcomes",
+    "tracked_result_dir": "docs/mlforsystems2026/2026-08-12_m2_dfc_row_order"
+  }
+}

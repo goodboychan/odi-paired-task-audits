@@ -1,0 +1,149 @@
+{
+  "config_path": "configs/mlforsystems2026_m8_dfc_level1_stage_b_v1.json",
+  "config_sha256": "38c0b2a4b4f70c9d3df13390a026805afea0f4d26a008a784aae46ef0a87ee05",
+  "created_utc": "2026-08-22T17:34:35.385203+00:00",
+  "episode_table_path": "runs/mlforsystems2026/M8/dfc_level1_robustness_v1/stage_b_task/outcomes/m8_matched_level_episode_table.csv",
+  "episode_table_sha256": "6e417e5c6574c5a604202fee01434583f5baeda6868efe5549f71e8a02cca613",
+  "experiment_id": "mlforsystems2026_m8_dfc_level1_robustness_v1",
+  "interpretation_boundary": "M8 estimates robustness to a forced optimization-level change on the tested CPU DFC 3.33.1 path. It is not an independent replication and does not isolate Bias Correction from every other optimization-level-dependent transformation.",
+  "outcome_summary_path": "runs/mlforsystems2026/M8/dfc_level1_robustness_v1/stage_b_task/outcomes/m8_task_outcome_summary.json",
+  "outcome_summary_sha256": "4227855a15207ba9331e534011d052d10e919cab0643720a026d2b72d05f6785",
+  "primary": {
+    "holm_adjusted_p": {
+      "level1_eight_policy_contrast": 0.0078125,
+      "level1_eight_rule_family": 0.0
+    },
+    "level1_eight_policy_contrast": {
+      "exact_two_sided_sign_flip_raw_p": 0.0078125,
+      "holm_p_across_m8_primary_tests": 0.0078125,
+      "mean_return_contrast": 8.469162195938917,
+      "median_return_contrast": 8.604584195713281,
+      "policy_bootstrap_95_ci": [
+        4.283373041477131,
+        12.382746818718061
+      ],
+      "policy_count": 8,
+      "success": true,
+      "success_rule": "Holm p <= 0.05, policy-bootstrap lower bound > 0, and median policy contrast > 0.5"
+    },
+    "level1_eight_rule_family": {
+      "artifact_count": 8,
+      "artifact_mean_returns": {
+        "episode_head": -1.1825571397910135,
+        "episode_tail": -0.8342954001034385,
+        "even_episodes": -0.8414169073766158,
+        "fixed_random": -0.8450384200036116,
+        "odd_episodes": -0.8975837854266208,
+        "phase_early": -0.8205754821849215,
+        "phase_late": -15.387183928995201,
+        "phase_middle": -15.383117581939807
+      },
+      "best_minus_worst_mean_return_range": 14.56660844681028,
+      "best_variant": "phase_early",
+      "episode_count": 1024,
+      "friedman_raw_p": 0.0,
+      "friedman_statistic": 4002.4127604166642,
+      "holm_p_across_m8_primary_tests": 0.0,
+      "selection_aware_range_bootstrap_95_ci": [
+        13.919413116473324,
+        15.211145912482865
+      ],
+      "success": true,
+      "success_rule": "Holm p <= 0.05 and selection-aware range-bootstrap lower bound > 0.5",
+      "terminal_success_by_variant": {
+        "episode_head": 0.8759765625,
+        "episode_tail": 0.9609375,
+        "even_episodes": 0.9619140625,
+        "fixed_random": 0.9541015625,
+        "odd_episodes": 0.94140625,
+        "phase_early": 0.9580078125,
+        "phase_late": 0.232421875,
+        "phase_middle": 0.2333984375
+      },
+      "worst_variant": "phase_late"
+    }
+  },
+  "schema_version": 1,
+  "secondary": {
+    "family_rule_by_level_interaction": {
+      "friedman_raw_p": 2.018432872496717e-200,
+      "friedman_statistic": 948.0442708333321,
+      "variant_mean_level1_minus_level0": {
+        "episode_head": -0.21548152745295834,
+        "episode_tail": 0.0052251456985182064,
+        "even_episodes": -0.021098199749225867,
+        "fixed_random": 0.2609365898382191,
+        "odd_episodes": 0.003541395326520277,
+        "phase_early": 0.01659132314388034,
+        "phase_late": 0.2410923395530211,
+        "phase_middle": 0.36339815681808746
+      }
+    },
+    "historical_level0_reproduction": {
+      "cross_policy_replication": {
+        "exact_row_count": 4096,
+        "maximum_absolute_return_difference": 0.0,
+        "mean_return_difference": 0.0,
+        "row_count": 4096
+      },
+      "single_policy_family": {
+        "exact_row_count": 8192,
+        "maximum_absolute_return_difference": 0.0,
+        "mean_return_difference": 0.0,
+        "row_count": 8192
+      }
+    },
+    "matched_level0_eight_policy_contrast": {
+      "exact_two_sided_sign_flip_raw_p": 0.015625,
+      "mean_return_contrast": 8.595223235929172,
+      "median_return_contrast": 9.17684329352137,
+      "policy_bootstrap_95_ci": [
+        4.426980697231725,
+        12.587137094835354
+      ],
+      "policy_count": 8
+    },
+    "matched_level0_eight_rule_family": {
+      "artifact_count": 8,
+      "artifact_mean_returns": {
+        "episode_head": -0.9670756123380546,
+        "episode_tail": -0.8395205458019561,
+        "even_episodes": -0.8203187076273902,
+        "fixed_random": -1.1059750098418297,
+        "odd_episodes": -0.9011251807531387,
+        "phase_early": -0.8371668053288014,
+        "phase_late": -15.628276268548209,
+        "phase_middle": -15.746515738757862
+      },
+      "best_minus_worst_mean_return_range": 14.926197031130473,
+      "best_variant": "even_episodes",
+      "episode_count": 1024,
+      "friedman_raw_p": 0.0,
+      "friedman_statistic": 4099.0185546875,
+      "selection_aware_range_bootstrap_95_ci": [
+        14.303931656454974,
+        15.544118275538462
+      ],
+      "terminal_success_by_variant": {
+        "episode_head": 0.9267578125,
+        "episode_tail": 0.9638671875,
+        "even_episodes": 0.9658203125,
+        "fixed_random": 0.923828125,
+        "odd_episodes": 0.9462890625,
+        "phase_early": 0.95703125,
+        "phase_late": 0.2197265625,
+        "phase_middle": 0.2138671875
+      },
+      "worst_variant": "phase_middle"
+    },
+    "policy_contrast_by_level_interaction": {
+      "exact_two_sided_sign_flip_p": 0.5234375,
+      "mean_change": -0.12606103999025423,
+      "policy_bootstrap_95_ci": [
+        -0.421443283040564,
+        0.1065633742449191
+      ]
+    }
+  },
+  "status": "both_level1_headlines_persist"
+}

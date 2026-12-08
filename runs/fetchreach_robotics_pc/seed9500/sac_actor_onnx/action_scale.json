@@ -1,0 +1,27 @@
+{
+  "action_dim": 4,
+  "action_scaling_in_graph": true,
+  "bounds": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ]
+  ],
+  "clip_in_graph": false,
+  "measurement_output": "deterministic_env_action",
+  "output_mode": "tanh_in_graph_action_scaled",
+  "tanh_in_graph": true,
+  "type": "sac_tanh_scaled_in_graph"
+}

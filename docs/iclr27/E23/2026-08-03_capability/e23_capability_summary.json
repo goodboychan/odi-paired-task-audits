@@ -1,0 +1,66 @@
+{
+  "backend_artifacts_created": false,
+  "backend_outcomes_accessed": false,
+  "config_path": "configs/iclr27_e23_fetchreach_cross_policy_v1.json",
+  "config_sha256": "cc3c60bcbd8426ca22e05033b88327983ad8624cb995cf08e4246622d25e071e",
+  "created_utc": "2026-08-03T09:36:01.248711+00:00",
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "family_decision": {
+    "fixed_policy_seed_count": 8,
+    "minimum_qualified_policies": 6,
+    "pass": true,
+    "qualified_policy_count": 8,
+    "qualified_policy_seeds": [
+      9510,
+      9511,
+      9512,
+      9513,
+      9514,
+      9515,
+      9516,
+      9517
+    ],
+    "selection_rule": "include_all_capability_passes_in_fixed_seed_order_without_ranking"
+  },
+  "lock_checks": [
+    {
+      "name": "fixed_policy_seed_family",
+      "pass": true
+    },
+    {
+      "name": "fixed_training_budget",
+      "pass": true
+    },
+    {
+      "name": "minimum_policy_replication",
+      "pass": true
+    },
+    {
+      "name": "all_qualified_policies_included",
+      "pass": true
+    },
+    {
+      "name": "no_seed_replacement_or_extension",
+      "pass": true
+    },
+    {
+      "name": "fixed_calibration_family",
+      "pass": true
+    },
+    {
+      "name": "policy_is_inference_unit",
+      "pass": true
+    },
+    {
+      "name": "stage_prohibits_backend_outcomes",
+      "pass": true
+    }
+  ],
+  "next_action": "commit and push exact qualified policy hashes before panel preparation",
+  "policy_manifest_path": "docs/iclr27/E23/2026-08-03_capability/e23_policy_capability_manifest.csv",
+  "policy_manifest_sha256": "b31b226e39546300d3098412522fae87f254489f4984a1894c89be2f571b08d3",
+  "runner_sha256": "41806acba4b364a1efe2757cea65599d3d37da993a6f453fb9463e0cbfa37477",
+  "schema_version": 1,
+  "stage": "fixed_policy_training_and_fp32_only_capability",
+  "status": "capability_pass"
+}

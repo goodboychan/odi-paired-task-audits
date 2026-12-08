@@ -1,0 +1,25 @@
+{
+  "phase": "smoke",
+  "plan_sha256": "528dc5bc49ffe6dceaf27dd60e99bbeada82c00ad14211feef6ef60cfdac8fe8",
+  "complete": true,
+  "keys": [
+    [
+      "disposable",
+      "fp32"
+    ],
+    [
+      "disposable",
+      "disposable__episode_head__level0_calibset256"
+    ],
+    [
+      "disposable",
+      "disposable__episode_head__level3_calibset256"
+    ]
+  ],
+  "results": {
+    "disposable/fp32/result.json": "68a509de22f00e9eb636ba7671e66e15f0c72e8d8c0fdfd5934c85ce29e5613d",
+    "disposable/disposable__episode_head__level0_calibset256/result.json": "29ee5d67b65e69d32486beb45a4dd85cc06bee31ab54ce461944195a55faed3d",
+    "disposable/disposable__episode_head__level3_calibset256/result.json": "4c0b10a518b130a552b6103d667ca4a3f280cd901ff8b9687162302701289f8e"
+  },
+  "finished_utc": "2026-09-08T09:22:16.493123+00:00"
+}

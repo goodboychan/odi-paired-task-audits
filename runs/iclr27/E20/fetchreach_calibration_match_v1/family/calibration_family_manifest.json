@@ -1,0 +1,98 @@
+{
+  "calibration_source_arrays_read": [
+    "episode_id",
+    "observation",
+    "pi_fp32",
+    "state_id",
+    "t"
+  ],
+  "config_path": "configs/iclr27_e20_fetchreach_calibration_match_v1.json",
+  "config_sha256": "c23d30229252ecb9e215125f792c1f3b9fff3cf2665e96c9684b66a4bbf21324",
+  "experiment_id": "iclr27_e20_fetchreach_calibration_match_v1",
+  "generated_utc": "2026-08-03T02:41:48.717174+00:00",
+  "git_commit": "a09c070ce7b3ca434d2da13f9b8bebc873f309f1",
+  "observed_fixed_inputs": {
+    "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+    "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+    "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/policy_manifest.json": "235efdb2b346dcadcc06905b67d2520cbb8f8fbf263afed1c379927f9865623b",
+    "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/sac_actor_tanh.onnx": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+    "runs/fetchreach_robotics_pc/seed9500/state_panel/states.npz": "43f49313632d1a1e5dc6205d1f57f783b7e8e9a335eb9b4cbc0abb7430f54184"
+  },
+  "schema_version": 1,
+  "source_hashes": {
+    "source/action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+    "source/normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+    "source/policy_manifest.json": "235efdb2b346dcadcc06905b67d2520cbb8f8fbf263afed1c379927f9865623b",
+    "source/sac_actor_tanh.onnx": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92"
+  },
+  "stage": "outcome_blind_calibration_family_preparation",
+  "task_outcome_files_read": [],
+  "variant_count": 8,
+  "variants": [
+    {
+      "dfc64_observations_sha256": "2f2c729bf6df2afa58091cdfcd932c92764b3b04612822b2ad2e9119bcfd647b",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "b2edc1e44afc362ed135571a95ee9c1f043cdcf23a1a25bbe7f6bca31942634d",
+      "representative_count": 256,
+      "selection_sha256": "522780c37b120fa0c98efb7dc1afcf8ef800d4bb6eac705783da118d7190a45c",
+      "variant_id": "episode_head"
+    },
+    {
+      "dfc64_observations_sha256": "027dace477f68903c89f40b704513cfc3249b5bd921bf5496aa57832bb12b274",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "041c17a2fb750dadc7eff03d77f83cf39ee156b688fd817eccfcfeaeb60875ab",
+      "representative_count": 256,
+      "selection_sha256": "df32308207f0108435a5555a56d3a8add9316100c03076d697c54e9320aa2c38",
+      "variant_id": "episode_tail"
+    },
+    {
+      "dfc64_observations_sha256": "bdcb38c36f840d75e9ade3c4b9b413cf24c4e6bae689f78da8e2737504a5f1eb",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "representative_count": 256,
+      "selection_sha256": "9beca9537d11c87afb1aed0553c48cc3da5fb47806b42eb4fabb57f6de7822c0",
+      "variant_id": "even_episodes"
+    },
+    {
+      "dfc64_observations_sha256": "3d05cd9e2eb76b4790cea54028240ead66fd029c1a358c9f77872fa23019cf29",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "579603a695c044ab3724e2739dd64d5c85f5eda9754b524a80180f6a6d64f481",
+      "representative_count": 256,
+      "selection_sha256": "fa1d0210eaff078ba3218901cc0aa880e4ab90dcbad82aba1d39e2ad774e98b9",
+      "variant_id": "odd_episodes"
+    },
+    {
+      "dfc64_observations_sha256": "347f7fec3a9765fa9333a264ccd037e2b4a76eba30a96c4c3d6f331212741d9e",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "743680e29beafc400e7a642c6e1757ace8205dd20445cac7a4c4aa89865c83c4",
+      "representative_count": 256,
+      "selection_sha256": "7fa9574931a0be36906cc0343711bcd0807a12fdf414dc9042de1f5c47b9c505",
+      "variant_id": "phase_early"
+    },
+    {
+      "dfc64_observations_sha256": "0410243e7d4287e12cebcc73ccf438a2b9ffc492945ee61e57edead9a3618ed1",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "representative_count": 256,
+      "selection_sha256": "033561823913a87ff27b687282091b81cb1118b258294cf1c5c4a7e63cd3d9ef",
+      "variant_id": "phase_middle"
+    },
+    {
+      "dfc64_observations_sha256": "8fcf04ad86546a3ac87351017de2dc0f3dc83358064beb7b596d7ca8a137878f",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "7f1c4eb79685948462443427fb65ab2aea1f7975c473975c056eed2f56f8dd11",
+      "representative_count": 256,
+      "selection_sha256": "d1e456e323ed4ea9f62e31ac89d8935ae70a76cc9f33144fb40f49a260ef39f5",
+      "variant_id": "phase_late"
+    },
+    {
+      "dfc64_observations_sha256": "30314ba9fd7662e00c483c1f6d535328da163389a53500805fb9f10d273b1168",
+      "dfc_count": 64,
+      "reference_inputs_sha256": "fb20244a0207e1ab282928dc263cd2ed19978247d7312a48af04bc008a858705",
+      "representative_count": 256,
+      "selection_sha256": "56f2c1d83b630ceec73bcf6a890b21aafc232a3bd7a4b179e0682658f56dd3b6",
+      "variant_id": "fixed_random"
+    }
+  ]
+}

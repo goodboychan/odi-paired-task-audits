@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "experiment_id": "mlforsystems2026_m9_dfc_level_ladder_v1",
+  "lock_date": "2026-08-24",
+  "status": "stage_a_locked_before_level_ladder_compilation",
+  "scope": {
+    "question": "Do the headline Hailo eight-rule calibration-family and eight-policy early-versus-middle return contrasts persist when DFC's learned optimization stages are forced, at the family's fixed 64-entry calibration budget?",
+    "task_outcomes_authorized": false,
+    "claim_role": "optimization-level robustness audit extending M8 from the compiler-effort levels 0-1 to the learned stages at levels 2-3, with the 4D construction path and calibration budget held fixed",
+    "no_artifact_or_condition_extension": true,
+    "supersedes": "none; M8 remains the locked level-0 versus level-1 result and is not recomputed here",
+    "prohibited_interpretations": [
+      "M9 is independent of the known level-0 E21 or E23 outcomes",
+      "a forced level-2 or level-3 build here is equivalent to a DFC production-default level-2 or level-3 build, because both learned stages are clamped from their default dataset_size to the family's 64 available entries",
+      "a CPU-forced result establishes behavior on a GPU-enabled DFC path",
+      "the optimization-level intervention is verified unless source, derived calibration, model-script, command, version, and host provenance gates all pass",
+      "fixed-state fidelity predicts the task-outcome direction",
+      "new rules, policies, endpoints, thresholds, or reset seeds may be selected after level-2 or level-3 task outcomes are opened"
+    ]
+  },
+  "outcome_access_disclosure": {
+    "level2_level3_task_outcomes_accessed": false,
+    "level0_task_outcomes_known": true,
+    "level1_task_outcomes_known": true,
+    "known_results": [
+      "the complete E21 level-0 eight-rule Hailo family, including its observed best and worst rules",
+      "the E23 level-0 eight-policy phase-early versus phase-middle primary contrast",
+      "the M8 matched level-0 versus forced level-1 task result, including the retained 97.6 percent best-to-worst return range"
+    ],
+    "selection_boundary": "The complete original eight-rule family and the original eight-policy phase-early versus phase-middle contrast are retained unchanged. Each fixed calibration input is rebuilt at every locked level. No cohort, level, seed, or endpoint is selected from M9 task outcomes.",
+    "preflight_disclosure": "An unlocked single-cell feasibility probe was run in a host temporary directory on 2026-08-24 before this lock. It established that an explicitly requested optimization level bypasses the DFC default GPU/dataset heuristic, that levels 2-4 complete on the CPU host with the 64-entry family arrays, and which log lines each level emits. The probe wrote no tracked artifact and read no task return or terminal-success file. Its observations define the per-level log gates below and are the reason level 4 is compiled as a construction control rather than promoted to the task family."
+  },
+  "source_manifests": {
+    "single_policy_family": {
+      "path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/calibration_family_manifest.json",
+      "sha256": "2cf3eecd27daa0b411c4c99677a7fbedbdf74622b52f24031a3011e1665f1874"
+    },
+    "cross_policy_family": {
+      "path": "docs/iclr27/E23/2026-08-03_panel_lock/e23_preartifact_manifest.json",
+      "sha256": "808254e9a638e32dacf9fad39ac9fad8a753c6e4f6a89060a6794e96e5be1e48"
+    }
+  },
+  "single_policy_family": {
+    "policy_seed": 9500,
+    "family_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/family",
+    "variants": [
+      "episode_head",
+      "episode_tail",
+      "even_episodes",
+      "odd_episodes",
+      "phase_early",
+      "phase_middle",
+      "phase_late",
+      "fixed_random"
+    ]
+  },
+  "cross_policy_replication": {
+    "policy_seeds": [9510, 9511, 9512, 9513, 9514, 9515, 9516, 9517],
+    "variants": ["phase_early", "phase_middle"]
+  },
+  "compile_contract": {
+    "expected_base_cell_count": 24,
+    "expected_artifact_count": 120,
+    "expected_consumed_rows": 64,
+    "expected_dfc_version": "3.33.1",
+    "hw_arch": "hailo8",
+    "calibration_transform": "numpy.asarray(source, dtype=float32).reshape(row_count, 1, 1, 13)",
+    "compile_levels": ["level0", "level1", "level2", "level3", "level4"],
+    "task_family_levels": ["level0", "level1", "level2", "level3"],
+    "construction_control_levels": ["level4"],
+    "level4_exclusion_reason": "At the family's 64 available calibration entries the AdaRound dataset_size defaults of 256 (level 3) and 1024 (level 4) both clamp to 64, so level 4 is predicted to be construction-identical to level 3. It is compiled to verify that collapse, not to add a task condition.",
+    "model_scripts": {
+      "level0": {
+        "path": "data/mlforsystems2026/m7_dfc_optimization_level/provenance/model_scripts/force_level0_cpu.alls",
+        "sha256": "ebc1ea2ede1d186219e0acbc03702e30e307a78255324fed0d8af4d3f79193d6",
+        "optimization_level": 0,
+        "compression_level": 0,
+        "learned_stage": "none",
+        "required_log_lines": [],
+        "forbidden_log_lines": ["Model Optimization Algorithm Bias Correction is done"],
+        "required_substrings": ["Bias Correction skipped"],
+        "expected_clamped_dataset_size": null
+      },
+      "level1": {
+        "path": "configs/mlforsystems2026_m8_dfc_level1.alls",
+        "sha256": "a056094e3846e550b5f28ee1281604ffa034ccc05dbd5a33d3938ace7d6362c6",
+        "optimization_level": 1,
+        "compression_level": 0,
+        "learned_stage": "bias_correction",
+        "required_log_lines": ["Model Optimization Algorithm Bias Correction is done"],
+        "forbidden_log_lines": ["Bias Correction skipped"],
+        "required_substrings": [],
+        "expected_clamped_dataset_size": null
+      },
+      "level2": {
+        "path": "configs/mlforsystems2026_m9_dfc_level2.alls",
+        "sha256": "4a61e6b21f38abef1061bd4f023c1472d78deefea8a958d037a7a050180b3254",
+        "optimization_level": 2,
+        "compression_level": 0,
+        "learned_stage": "quantization_aware_fine_tuning",
+        "required_log_lines": [
+          "Starting Quantization-Aware Fine-Tuning",
+          "Model Optimization Algorithm Quantization-Aware Fine-Tuning is done"
+        ],
+        "forbidden_log_lines": ["Model Optimization Algorithm Bias Correction is done"],
+        "required_substrings": ["Bias Correction skipped", "Adaround skipped"],
+        "expected_clamped_dataset_size": 1024
+      },
+      "level3": {
+        "path": "configs/mlforsystems2026_m9_dfc_level3.alls",
+        "sha256": "e8ccfbb156fa58eceec365547cb360c1926107cafc1b2c0251c9e1a1c4412de6",
+        "optimization_level": 3,
+        "compression_level": 0,
+        "learned_stage": "adaround_train_all",
+        "required_log_lines": [
+          "Starting Adaround",
+          "Model Optimization Algorithm Adaround is done"
+        ],
+        "forbidden_log_lines": ["Adaround skipped"],
+        "required_substrings": [],
+        "expected_clamped_dataset_size": 256
+      },
+      "level4": {
+        "path": "configs/mlforsystems2026_m9_dfc_level4.alls",
+        "sha256": "c88ce74d9946210d5280752f335a97a66057eccaab07b7714f079f66d057810f",
+        "optimization_level": 4,
+        "compression_level": 0,
+        "learned_stage": "adaround_train_all",
+        "required_log_lines": [
+          "Starting Adaround",
+          "Model Optimization Algorithm Adaround is done"
+        ],
+        "forbidden_log_lines": ["Adaround skipped"],
+        "required_substrings": [],
+        "expected_clamped_dataset_size": 1024
+      }
+    },
+    "clamp_warning_template": "Dataset didn't have enough data for dataset_size of {size}",
+    "required_isolation": "Within each base cell, source ONNX, source HAR, exact derived 4D calibration file, parser settings, DFC version, hardware architecture, and compression level are fixed; the requested optimization level is the only intended difference.",
+    "calibration_budget_disclosure": "Every cell supplies 64 calibration entries. DFC's CalibrationConfig.calibset_size default is 64 and is not overridden here, so the effective calibration budget is identical across all five levels and identical to M8. Levels 2, 3, and 4 therefore run their learned stages on 64 entries rather than the DFC defaults of 1024, 256, and 1024."
+  },
+  "emulator_gate": {
+    "context": "SDK_QUANTIZED",
+    "runs_on": "compile host, CPU, before any hardware access",
+    "panels": {
+      "9500": {
+        "path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+        "sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80"
+      },
+      "cross_policy_source": "docs/iclr27/E23/2026-08-03_panel_lock/e23_preartifact_manifest.json"
+    },
+    "expected_panel_states": 800,
+    "required_gates": [
+      "every compiled level yields a finite 800x4 emulated action field",
+      "levels 1, 2, and 3 each differ from level 0 in all 24 base cells",
+      "level 4 is bit-identical to level 3 in all 24 base cells"
+    ],
+    "role": "outcome-blind construction check on the compile host; it does not replace the Hailo-8 fixed-state gate and no emulator value is used to predict or select a task-outcome direction"
+  },
+  "fixed_state_gate": {
+    "device": "Hailo-8 PCIe on raspberrypi-hailo",
+    "hailort_version": "4.20.0",
+    "levels": ["level0", "level1", "level2", "level3"],
+    "repeats_per_artifact": 2,
+    "required_gates": [
+      "all 96 HEFs are bit-exact across their two repeats",
+      "all 24 matched level-0 action fields exactly reproduce the historical level-0 hardware dumps",
+      "levels 1, 2, and 3 each change the action field relative to matched level 0 in all 24 base cells"
+    ]
+  },
+  "stage_b_contract": {
+    "status": "not_yet_locked",
+    "planned_task_family": "the 24 base cells at levels 0-3 on the original 1,024-seed single-policy block and the original 256-seed cross-policy block",
+    "planned_primary_endpoint": "dense return",
+    "planned_multiplicity": "Holm control across the two headline tests, matching M8",
+    "rule": "Stage B must be committed as a separate lock before any M9 task return or terminal-success value is read. Matched level-0 reproduction, emulator gates, and level interactions remain secondary and cannot rescue a missed primary result."
+  },
+  "paths": {
+    "compile_root": "runs/mlforsystems2026/M9/dfc_level_ladder_v1/stage_a_compile"
+  }
+}

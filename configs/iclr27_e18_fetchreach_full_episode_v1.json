@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e18_fetchreach_full_episode_v1",
+  "lock_date": "2026-08-02",
+  "status": "locked_before_fresh_backend_task_outcomes",
+  "scope": {
+    "role": "fresh full-episode online compiled-artifact task-performance replication on a non-contact GoalEnv task",
+    "primary_estimand": "paired total effect of each fixed online compiled artifact on 50-step FetchReachDense-v4 dense task return relative to FP32",
+    "claim_role": "single-policy task-breadth replication for actual reaching performance, not a CLAE or direction-only mechanism test",
+    "prohibited_interpretations": [
+      "CLAE causes or predicts the task-return difference",
+      "error direction rather than magnitude causes the task-return difference",
+      "terminal success is a safety certificate or physical-robot validation",
+      "one FetchReach policy estimates policy-population prevalence",
+      "this simulator audit establishes hardware-in-the-loop robot performance",
+      "E17 and E18 form a post-hoc pooled confirmatory family"
+    ],
+    "no_extension_after_outcome_access": true
+  },
+  "outcome_access_disclosure": {
+    "fresh_backend_task_outcomes_accessed_before_lock": false,
+    "historical_fetch_results_inspected": true,
+    "known_results": [
+      "the original 10-episode FP32 policy evaluation",
+      "the FetchReach Gate-0 geometry audit",
+      "the H=10 measured-error injection panel"
+    ],
+    "use_boundary": "historical results motivated task selection only; the primary endpoint, practical threshold, 512 fresh seeds, and no-extension rule are fixed before any E18 backend full-episode task outcome"
+  },
+  "capability_qualification": {
+    "status": "capability_pass",
+    "seed_start": 100101,
+    "seed_count": 128,
+    "summary_path": "docs/iclr27/E18/2026-08-02_capability_preflight/e18_capability_summary.json",
+    "summary_sha256": "d1bdc910236e4565623487f592303bb4b59754192b8d5d4497ec9ce4277aefb6",
+    "terminal_success_rate": 1.0,
+    "ever_success_rate": 1.0,
+    "final_distance_advantage_over_zero_m": 0.13372875459764938
+  },
+  "policy": {
+    "environment": "FetchReachDense-v4",
+    "kind": "sac",
+    "training_role": "fixed 50k-step SAC controller",
+    "model_path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "model_sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "normalization_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+    "normalization_sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+    "action_scale_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+    "action_scale_sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+    "input_contract": "raw flattened observation plus desired goal with identity external normalization"
+  },
+  "environment": {
+    "id": "FetchReachDense-v4",
+    "episode_cap": 50,
+    "action_dim": 4,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0],
+    "success_distance_m": 0.05
+  },
+  "artifacts": {
+    "edgetpu_int8": {
+      "runtime": "edgetpu_tflite",
+      "local_model_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_tflite_int8/fetchreach_sac_seed9500_full_int8_edgetpu.tflite",
+      "model_sha256": "a0b37426d67e613e60a7b180d9aecd1d22a0dbbf6f46f06ed20e0dd48fe31c58",
+      "host": "chans@192.168.50.8",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "/home/chans/research-worker-kit/.venv_coral39/bin/python",
+      "remote_model_path": "/home/chans/workspace/AEP/runs/fetchreach_robotics_pc/seed9500/sac_actor_tflite_int8/fetchreach_sac_seed9500_full_int8_edgetpu.tflite",
+      "remote_work_dir": "/tmp/aep_e18_fetchreach/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_tflite_backend_action_dump_standalone.py",
+      "remote_runner_sha256": "400c02442e72ff3f8995e8bd6bee142577c543902b534c7b45ebaafd2591f913",
+      "delegate_library": "/usr/lib/aarch64-linux-gnu/libedgetpu.so.1",
+      "delegate_device": "usb"
+    },
+    "hailo_int8": {
+      "runtime": "hailo_hef",
+      "local_model_path": "runs/fetchreach_robotics_pc/seed9500/hailo_compile/aep_fetchreach_sac_tanh_seed9500.hef",
+      "model_sha256": "0a168a81e9af60096e735c94bd69856249afa892bbf60c17ed5fceadd6220eb4",
+      "host": "chans@192.168.50.151",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "python3",
+      "remote_model_path": "/home/chans/workspace/AEP/runs/fetchreach_robotics_pc/seed9500/hailo_compile/aep_fetchreach_sac_tanh_seed9500.hef",
+      "remote_work_dir": "/tmp/aep_e18_fetchreach/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_hailo_backend_action_dump.py",
+      "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+      "batch_size": 64,
+      "interface": "pcie"
+    }
+  },
+  "evaluation": {
+    "seed_start": 101101,
+    "seed_count": 512,
+    "episode_cap": 50,
+    "paired_reset_seed": true,
+    "repeatability_probe_count": 64,
+    "repeatability_max_abs_action_difference": 1e-9,
+    "no_seed_replacement": true,
+    "failure_handling": "retain every native termination and report any non-finite execution as a locked stop; never replace or extend"
+  },
+  "primary_inference": {
+    "endpoint": "undiscounted FetchReachDense-v4 dense reward accumulated over the fixed 50-step episode",
+    "contrast": "return_FP32_minus_return_online_backend",
+    "positive_direction": "positive means the compiled artifact has lower task return",
+    "statistical_unit": "reset episode seed",
+    "backend_family": ["edgetpu_int8", "hailo_int8"],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260818,
+    "sign_flip_draws": 200000,
+    "sign_flip_seed": 20261818,
+    "holm_alpha": 0.05,
+    "detection_rule": "backend-specific paired bootstrap interval above zero and two-row Holm-adjusted p <= 0.05",
+    "practical_threshold_return": 0.5,
+    "practical_threshold_rationale": "0.5 dense-return units equal a one-centimeter average goal-distance difference over 50 steps and match the prospectively locked E17 scale",
+    "practical_rule": "a detected row is practically large only when the complete 95% interval is above 0.5 return units",
+    "absence_rule": "claim only a 0.5-return bound when the complete interval lies inside (-0.5,+0.5)",
+    "otherwise_rule": "inconclusive",
+    "secondary_bootstrap_seed": 20262818
+  },
+  "secondary_endpoints": {
+    "final_goal_distance": "paired backend-minus-FP32 final Euclidean goal distance; positive means worse",
+    "minimum_goal_distance": "paired backend-minus-FP32 minimum Euclidean goal distance; positive means worse",
+    "mean_goal_distance": "paired backend-minus-FP32 mean post-step Euclidean goal distance; algebraically related to dense return",
+    "terminal_success": "paired FP32-minus-backend success indicator at step 50; positive means success loss",
+    "ever_success": "paired FP32-minus-backend indicator for reaching 0.05 m at any point; positive means success loss",
+    "action_saturation": "descriptive fraction of applied action coordinates with absolute value at least 0.999",
+    "multiplicity": "no secondary endpoint can rescue or expand the primary two-backend return family"
+  },
+  "paths": {
+    "outcome_dir": "runs/iclr27/E18/fetchreach_full_episode_v1/outcomes",
+    "result_doc_dir": "docs/iclr27/E18/2026-08-02_results"
+  },
+  "execution_order": [
+    "commit_and_push_capability_result",
+    "commit_and_push_this_lock_and_exact_runtime_hashes",
+    "verify_fixed_local_and_remote_artifact_and_runner_hashes",
+    "run_all_512_fp32_episodes",
+    "run_all_512_edgetpu_episodes",
+    "run_all_512_hailo_episodes",
+    "run_only_the_locked_return_and_secondary_analysis",
+    "report_without_seed_horizon_endpoint_threshold_or_sample_extension"
+  ],
+  "fixed_inputs": [
+    {
+      "path": "docs/iclr27/E18/2026-08-02_capability_preflight/e18_capability_summary.json",
+      "sha256": "d1bdc910236e4565623487f592303bb4b59754192b8d5d4497ec9ce4277aefb6"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+      "sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+      "sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+      "sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003"
+    }
+  ],
+  "locked_runtime_files": [
+    {"path": "src/aep/iclr27/e18.py", "sha256": "6c6db870cf6b6bbb0cd72bdb81820f956be7e193a7d403210b22f0a3bfdc19f4"},
+    {"path": "scripts/run_iclr27_e18_fetchreach_full_episode.py", "sha256": "ffccc60f88f0b4b2b90e40a2223b1224a38b44515b5f9eaf2bfd574b5ffae4d6"},
+    {"path": "scripts/analyze_iclr27_e18_fetchreach_full_episode.py", "sha256": "f9d6ed8902b8dd4f6ef4eb448b605939a81c0c59aa887eddf1e874e8d2ea84f7"},
+    {"path": "scripts/run_online_backend_rollout_sanity.py", "sha256": "8efdc8a0fe0a09c05cb49ff9943c89d28594d820a2d9fb6184fa9adc544b964e"},
+    {"path": "scripts/run_fetch_goal_measured_error_injection.py", "sha256": "7106209dfd432af4f754ba6642335120676fc4a1f75b11a6799499722cef62e3"},
+    {"path": "src/aep/iclr27/e12_outcome.py", "sha256": "d7f00a7f5bf961659de4cbb43bfe0a1e7774f8b56b5c194cb62b2f2c4dfba9ac"}
+  ]
+}

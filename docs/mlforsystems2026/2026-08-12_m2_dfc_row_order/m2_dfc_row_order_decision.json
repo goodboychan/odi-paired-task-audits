@@ -1,0 +1,56 @@
+{
+  "experiment_id": "mlforsystems2026_m2_dfc_row_order_v1",
+  "first64_identity_checks": {
+    "original_full_vs_explicit_first64": {
+      "exact_episode_outcome_match": true,
+      "maximum_absolute_paired_return_difference": 0.0,
+      "mean_paired_return_difference": 0.0,
+      "nonzero_return_pair_count": 0,
+      "terminal_success_discordant_pair_count": 0
+    },
+    "reverse_full_vs_explicit_reverse_first64": {
+      "exact_episode_outcome_match": true,
+      "maximum_absolute_paired_return_difference": 0.0,
+      "mean_paired_return_difference": 0.0,
+      "nonzero_return_pair_count": 0,
+      "terminal_success_discordant_pair_count": 0
+    }
+  },
+  "full_original_minus_full_reverse_return": {
+    "absolute_practical_threshold": 0.5,
+    "bootstrap_95_ci": [
+      -1.392233820430603,
+      -1.0748159793744192
+    ],
+    "ci_excludes_zero": true,
+    "mean": -1.2318819717053058
+  },
+  "full_original_minus_full_reverse_terminal_success": {
+    "bootstrap_95_ci": [
+      -0.314453125,
+      -0.23046875
+    ],
+    "mean": -0.271484375
+  },
+  "interpretation": "dfc_row_order_task_effect_supported_for_fixed_multiset",
+  "locked_rule_applied_without_modification": true,
+  "primary_estimand": "paired full_original return minus full_reverse return on one identical 256-state calibration multiset supplied in opposite order",
+  "primary_pass": true,
+  "schema_version": 1,
+  "scope": {
+    "authorized_outcomes": "only the five fixed conditions on reset seeds 134101--134612",
+    "prohibited_interpretations": [
+      "this selected phase-early multiset estimates prevalence over calibration sets, policies, tasks, compilers, or DFC versions",
+      "a positive result establishes a universal Hailo or vendor effect",
+      "a null proves calibration order never matters",
+      "fixed-panel action identity guarantees identity on unseen closed-loop states",
+      "the explicit 64-row arms may replace the primary full-array contrast",
+      "seeds, conditions, endpoints, thresholds, or sample size may change after outcome access"
+    ],
+    "question": "Does reversing one fixed 256-state calibration multiset change the task outcome when CPU Hailo DFC 3.33.1 silently consumes the first 64 supplied rows?",
+    "role": "fresh paired task audit of an outcome-blind compiler row-order intervention",
+    "task_outcomes_authorized": true
+  },
+  "seed_count": 512,
+  "seed_start": 134101
+}

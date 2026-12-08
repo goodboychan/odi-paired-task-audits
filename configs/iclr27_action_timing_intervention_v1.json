@@ -1,0 +1,44 @@
+{
+  "experiment_id": "iclr27_action_timing_intervention_v1",
+  "status": "design_locked_smoke_only_cohort_requires_execution_supplement",
+  "analysis_role": "Development-informed action-source intervention on an already observed policy cohort; new task reset seeds, not task-unseen policy replication",
+  "source_execution": "docs/iclr27/fresh_policy_decision_v1/stage_d_task_execution_v1.json",
+  "selection_analysis": "docs/iclr27/fidelity_selection_v1/result.json",
+  "base_variant": "phase_middle",
+  "reference_variant": "phase_early",
+  "cohort": "All policies and all compiler levels in the source execution, without outcome-dependent exclusions. The phase-early reference is unmodified. FP32 is shared within policy.",
+  "schedule": {
+    "fraction_numerator": 1,
+    "fraction_denominator": 5,
+    "early": "range(0, horizon/5)",
+    "middle": "range((horizon-window)//2, (horizon-window)//2+window)",
+    "dispersed_seed": 390000000,
+    "dispersed": "sorted PCG64 choice without replacement from all horizon indices; one fixed schedule shared across policies, levels and reset seeds",
+    "no_rounding": "Require horizon divisible by denominator; do not silently round windows."
+  },
+  "arms": ["artifact", "fp32", "early_rescue", "middle_rescue", "dispersed_rescue", "early_injection"],
+  "execution_semantics": "Every arm computes device and FP32 actions at every CURRENT hybrid-run observation. Only the scheduled source is applied with the carried clipping contract. Unchosen actions are diagnostics; no precomputed-trajectory substitution, inference-cost claim or activation change at switches.",
+  "new_task_seeds": {"base": 290000000, "count": 128, "stride_source": "original seed_blocks.policy_index_stride"},
+  "smoke": {
+    "support": "Both original disposable cells and original disposable smoke reset seeds; every intervention arm. No cohort outcome is collected.",
+    "differential": "Unmodified artifact and FP32 arms reproduce the original disposable full-horizon returns and trajectories. All pre/post panels match carried source and device fields.",
+    "time_basis": "Preserve elapsed worker times including probes, model load, RPC and simulation; use their maximum as a conservative planning basis, not inference latency or formal cost evidence."
+  },
+  "primary_estimand": "Per compiler level, early-rescue return minus middle-rescue return; paired within reset seed and policy. Baseline cancels from the rescue difference.",
+  "secondary_estimands": ["early-rescue return minus dispersed-rescue return", "FP32 return minus early-injection return"],
+  "inference": "Use original episode and policy bootstrap replicate counts and alpha. Allocate alpha over all declared estimands times compiler levels; report policy-specific paired intervals and policy-level cohort intervals. Practical tolerance carried from original task. Approximate descriptive intervals, no finite-sample theorem. Analyzer must be frozen separately before cohort execution.",
+  "registered_predictions": {
+    "P1": {"prediction": "Timing-specific early rescue is material in both compiler levels.", "falsified_if": "Any level's cohort interval lower bound for early-minus-middle does not exceed the carried task tolerance. Missing support is unestablished, not a pass."},
+    "P2": {"prediction": "Early rescue exceeds equal-budget dispersed rescue materially in both levels.", "falsified_if": "Any level's cohort interval lower bound does not exceed tolerance; this cannot replace a missed P1."},
+    "P3": {"prediction": "Reciprocal early artifact injection materially reduces FP32 return in both levels.", "falsified_if": "Any level's FP32-minus-injection cohort interval lower bound does not exceed tolerance; no symmetry-of-magnitude claim."}
+  },
+  "prohibitions": [
+    "No new model training, compilation, best-policy selection or new calibration rules.",
+    "No window, seed, cohort, endpoint or tolerance changes after intervention outcomes.",
+    "No replacing primary task return with state divergence when the primary criterion misses.",
+    "No cohort collection before frozen analyzer, smoke verification, cost ceiling and separate execution supplement.",
+    "No declaring general RMSE-selection failure, a unique mechanism, isolated AdaRound causality or physical robot safety.",
+    "No automatic retries, discarded failures or amendments that overwrite prior attempts."
+  ],
+  "my_honest_expectation": "Initial timing may matter in some susceptible policies, but the recent minimum-RMSE selector worked well on this cohort and many policies may have little room for rescue. A material policy-average timing interaction in both levels is uncertain and may fail. This is not a search for a selection-failure narrative."
+}

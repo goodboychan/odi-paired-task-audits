@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "experiment_id": "odi2026_fetchreach_throughput_v1",
+  "lock_date": "2026-08-03",
+  "status": "locked_before_standardized_throughput_measurement",
+  "scope": {
+    "question": "What steady-state device-host throughput do the two fixed E18 FetchReach artifacts provide under one common measurement contract?",
+    "reported_quantity": "states per second for a repeated 800-state pass after model setup and two warmup passes",
+    "included": ["input quantization", "host-to-device invocation", "device inference", "output dequantization"],
+    "excluded": ["SSH transfer", "JSON serialization", "model compilation", "model setup time"],
+    "setup_time_reported_separately": true,
+    "not_a_single_action_latency_benchmark": true,
+    "no_task_outcome_inference": true
+  },
+  "measurement": {
+    "states_path": "runs/fetchreach_robotics_pc/seed9500/state_panel/states.npz",
+    "states_sha256": "43f49313632d1a1e5dc6205d1f57f783b7e8e9a335eb9b4cbc0abb7430f54184",
+    "input_key": "observation",
+    "state_count": 800,
+    "warmup_repeats": 2,
+    "measure_repeats": 10,
+    "repeatability_required": true
+  },
+  "backends": {
+    "edgetpu": {
+      "host_role": "coral_runtime_host",
+      "model_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_tflite_int8/fetchreach_sac_seed9500_full_int8_edgetpu.tflite",
+      "model_sha256": "a0b37426d67e613e60a7b180d9aecd1d22a0dbbf6f46f06ed20e0dd48fe31c58",
+      "python": "/home/chans/research-worker-kit/.venv_coral39/bin/python",
+      "delegate_library": "/usr/lib/aarch64-linux-gnu/libedgetpu.so.1",
+      "delegate_device": "usb",
+      "effective_batch_size": 1
+    },
+    "hailo": {
+      "host_role": "hailo_runtime_host",
+      "model_path": "runs/fetchreach_robotics_pc/seed9500/hailo_compile/aep_fetchreach_sac_tanh_seed9500.hef",
+      "model_sha256": "0a168a81e9af60096e735c94bd69856249afa892bbf60c17ed5fceadd6220eb4",
+      "python": "python3",
+      "interface": "pcie",
+      "effective_batch_size": 64
+    }
+  },
+  "runner": {
+    "path": "scripts/benchmark_backend_runtime_throughput.py",
+    "sha256": "378db4e721f0cdfaf705383ff8aec103e8945062aa9cb6c08a6e7f99928e8f04"
+  },
+  "output_dir": "docs/odi2026/2026-08-03_fetchreach_throughput"
+}

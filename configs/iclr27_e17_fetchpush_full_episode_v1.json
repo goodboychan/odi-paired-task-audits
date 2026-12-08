@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e17_fetchpush_full_episode_v1",
+  "lock_date": "2026-08-02",
+  "status": "locked_before_fresh_backend_task_outcomes",
+  "scope": {
+    "role": "fresh full-episode online compiled-artifact task-performance audit on a manipulation task",
+    "primary_estimand": "paired total effect of each fixed online compiled artifact on 50-step FetchPushDense-v4 dense task return relative to FP32",
+    "claim_role": "single-policy task-breadth evidence for actual manipulation performance, not a CLAE or direction-only mechanism test",
+    "prohibited_interpretations": [
+      "CLAE causes or predicts the task-return difference",
+      "error direction rather than magnitude causes the task-return difference",
+      "terminal success is a safety certificate or physical-robot validation",
+      "one distilled FetchPush policy estimates policy-population prevalence",
+      "this simulator audit establishes hardware-in-the-loop robot performance"
+    ],
+    "no_extension_after_outcome_access": true
+  },
+  "outcome_access_disclosure": {
+    "fresh_backend_task_outcomes_accessed_before_lock": false,
+    "historical_fetch_results_inspected": true,
+    "known_results": [
+      "the original 16-episode FP32 policy evaluation",
+      "the H=10 measured-error injection panel",
+      "the capped eight-episode online runtime surrogate audit"
+    ],
+    "use_boundary": "historical results motivated task selection only; the primary endpoint, practical threshold, 512 fresh seeds, and no-extension rule are fixed before any E17 backend task outcome"
+  },
+  "capability_qualification": {
+    "status": "capability_pass",
+    "seed_start": 90101,
+    "seed_count": 128,
+    "summary_path": "docs/iclr27/E17/2026-08-02_capability_preflight/e17_capability_summary.json",
+    "summary_sha256": "8ed4d2a82b7f021ee3ae598e34ebbed29eed2a8ca8cae64a27dd807729ef823d",
+    "terminal_success_rate": 0.703125,
+    "ever_success_rate": 0.796875,
+    "final_distance_advantage_over_zero_m": 0.1118851238773412
+  },
+  "policy": {
+    "environment": "FetchPushDense-v4",
+    "kind": "fetch_bc_checkpoint",
+    "training_role": "TQC+HER teacher distilled to a fixed 256x256 ReLU behavior-cloning student",
+    "model_path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512/bc_student_model.pt",
+    "model_sha256": "ca2cd51da636bcc943d6f85e5c973320afb9af899f473b0bd6817434523b2492",
+    "normalization_path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/actor_bundle/normalization.json",
+    "normalization_sha256": "1507accd831e6c311cc19029cfb05858e4830978fac155ef774f9dd2c5358f2d",
+    "action_scale_path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/actor_bundle/action_scale.json",
+    "action_scale_sha256": "eaee3b7e9d0024703332f657fb61409f18b03c432ed73c0e9f062b1772fafb89",
+    "input_contract": "raw flattened observation plus desired goal; the checkpoint and online backend wrapper apply the same fixed standardization"
+  },
+  "environment": {
+    "id": "FetchPushDense-v4",
+    "episode_cap": 50,
+    "action_dim": 4,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0],
+    "success_distance_m": 0.05
+  },
+  "artifacts": {
+    "edgetpu_int8": {
+      "runtime": "edgetpu_tflite",
+      "local_model_path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/tflite_int8/fetchpush_bc_student_std512_standardized_io_full_int8_edgetpu.tflite",
+      "model_sha256": "0cabcc3110d4348aa28629889d323c5d2f8906a9055f488ea3ff568df3d6573b",
+      "host": "chans@192.168.50.8",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "/home/chans/research-worker-kit/.venv_coral39/bin/python",
+      "remote_model_path": "/home/chans/workspace/AEP/runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/tflite_int8/fetchpush_bc_student_std512_standardized_io_full_int8_edgetpu.tflite",
+      "remote_work_dir": "/tmp/aep_e17_fetchpush/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_tflite_backend_action_dump_standalone.py",
+      "remote_runner_sha256": "400c02442e72ff3f8995e8bd6bee142577c543902b534c7b45ebaafd2591f913",
+      "delegate_library": "/usr/lib/aarch64-linux-gnu/libedgetpu.so.1",
+      "delegate_device": "usb"
+    },
+    "hailo_int8": {
+      "runtime": "hailo_hef",
+      "local_model_path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/hailo_compile/aep_fetchpush_bc_student_std512_standardized_io_seed9400.hef",
+      "model_sha256": "761355be9ac7377668b39a98fbbfd8bc1131d4bb0618347ca2056fdee389bb55",
+      "host": "chans@192.168.50.151",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "python3",
+      "remote_model_path": "/home/chans/workspace/AEP/runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/hailo_compile/aep_fetchpush_bc_student_std512_standardized_io_seed9400.hef",
+      "remote_work_dir": "/tmp/aep_e17_fetchpush/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_hailo_backend_action_dump.py",
+      "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+      "batch_size": 64,
+      "interface": "pcie"
+    }
+  },
+  "evaluation": {
+    "seed_start": 91101,
+    "seed_count": 512,
+    "episode_cap": 50,
+    "paired_reset_seed": true,
+    "repeatability_probe_count": 64,
+    "repeatability_max_abs_action_difference": 1e-9,
+    "no_seed_replacement": true,
+    "failure_handling": "retain every native termination and report any non-finite execution as a locked stop; never replace or extend"
+  },
+  "primary_inference": {
+    "endpoint": "undiscounted FetchPushDense-v4 dense reward accumulated over the fixed 50-step episode",
+    "contrast": "return_FP32_minus_return_online_backend",
+    "positive_direction": "positive means the compiled artifact has lower task return",
+    "statistical_unit": "reset episode seed",
+    "backend_family": ["edgetpu_int8", "hailo_int8"],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260817,
+    "sign_flip_draws": 200000,
+    "sign_flip_seed": 20261817,
+    "holm_alpha": 0.05,
+    "detection_rule": "backend-specific paired bootstrap interval above zero and two-row Holm-adjusted p <= 0.05",
+    "practical_threshold_return": 0.5,
+    "practical_threshold_rationale": "0.5 dense-return units equal a one-centimeter average goal-distance difference over 50 steps",
+    "practical_rule": "a detected row is practically large only when the complete 95% interval is above 0.5 return units",
+    "absence_rule": "claim only a 0.5-return bound when the complete interval lies inside (-0.5,+0.5)",
+    "otherwise_rule": "inconclusive",
+    "secondary_bootstrap_seed": 20262817
+  },
+  "secondary_endpoints": {
+    "final_goal_distance": "paired backend-minus-FP32 final Euclidean goal distance; positive means worse",
+    "minimum_goal_distance": "paired backend-minus-FP32 minimum Euclidean goal distance; positive means worse",
+    "mean_goal_distance": "paired backend-minus-FP32 mean post-step Euclidean goal distance; algebraically related to dense return",
+    "terminal_success": "paired FP32-minus-backend success indicator at step 50; positive means success loss",
+    "ever_success": "paired FP32-minus-backend indicator for reaching 0.05 m at any point; positive means success loss",
+    "action_saturation": "descriptive fraction of applied action coordinates with absolute value at least 0.999",
+    "multiplicity": "no secondary endpoint can rescue or expand the primary two-backend return family"
+  },
+  "paths": {
+    "outcome_dir": "runs/iclr27/E17/fetchpush_full_episode_v1/outcomes",
+    "result_doc_dir": "docs/iclr27/E17/2026-08-02_results"
+  },
+  "execution_order": [
+    "commit_and_push_capability_result",
+    "commit_and_push_this_lock_and_exact_runtime_hashes",
+    "verify_fixed_local_and_remote_artifact_and_runner_hashes",
+    "run_all_512_fp32_episodes",
+    "run_all_512_edgetpu_episodes",
+    "run_all_512_hailo_episodes",
+    "run_only_the_locked_return_and_secondary_analysis",
+    "report_without_seed_horizon_endpoint_threshold_or_sample_extension"
+  ],
+  "fixed_inputs": [
+    {
+      "path": "docs/iclr27/E17/2026-08-02_capability_preflight/e17_capability_summary.json",
+      "sha256": "8ed4d2a82b7f021ee3ae598e34ebbed29eed2a8ca8cae64a27dd807729ef823d"
+    },
+    {
+      "path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512/bc_student_model.pt",
+      "sha256": "ca2cd51da636bcc943d6f85e5c973320afb9af899f473b0bd6817434523b2492"
+    },
+    {
+      "path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/actor_bundle/normalization.json",
+      "sha256": "1507accd831e6c311cc19029cfb05858e4830978fac155ef774f9dd2c5358f2d"
+    },
+    {
+      "path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512_standardized_io/actor_bundle/action_scale.json",
+      "sha256": "eaee3b7e9d0024703332f657fb61409f18b03c432ed73c0e9f062b1772fafb89"
+    }
+  ],
+  "locked_runtime_files": [
+    {"path": "src/aep/iclr27/e17.py", "sha256": "540bcb71e4521002a7bdde5722ae05b508887c9ca3a9c17e73f4ad81eef1d1b9"},
+    {"path": "scripts/run_iclr27_e17_fetchpush_full_episode.py", "sha256": "b768dfd8ae7c7be172c30dd4cd5cd4f54d4215b49cde915aceb4913879ffce21"},
+    {"path": "scripts/analyze_iclr27_e17_fetchpush_full_episode.py", "sha256": "769aaa61f0e04ad03bca033cbe47431b8c636cc7eaee8b5b14a0aef19b19031f"},
+    {"path": "scripts/run_online_backend_rollout_sanity.py", "sha256": "8efdc8a0fe0a09c05cb49ff9943c89d28594d820a2d9fb6184fa9adc544b964e"},
+    {"path": "scripts/run_fetch_goal_online_backend_rollout.py", "sha256": "69eec6722e9d20e454cedcaf4b78acfb10abb89bfbb7dc67580186f9c69fa3fe"},
+    {"path": "scripts/run_fetch_goal_measured_error_injection.py", "sha256": "7106209dfd432af4f754ba6642335120676fc4a1f75b11a6799499722cef62e3"},
+    {"path": "src/aep/iclr27/e12_outcome.py", "sha256": "d7f00a7f5bf961659de4cbb43bfe0a1e7774f8b56b5c194cb62b2f2c4dfba9ac"}
+  ]
+}

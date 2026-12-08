@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "lock_date": "2026-08-03",
+  "status": "measurement_diagnostic_locked_before_e23_backend_artifact_creation_or_dump_access",
+  "provenance": {
+    "hypothesis_source": "E21 task outcomes and post-outcome E22 stored-data diagnostic",
+    "fresh_discovery_claim_allowed": false,
+    "role": "outcome_blind_descriptive_support_only"
+  },
+  "support": {
+    "policies": "all capability-qualified E23 policies without ranking or exclusion",
+    "panel": "fixed 800-state measurement panel per policy",
+    "backends": ["edgetpu", "hailo"],
+    "variants": ["phase_early", "phase_middle", "fixed_random"],
+    "repeat_count": 2,
+    "exact_repeatability_required": true
+  },
+  "effective_error": {
+    "definition": "clip(pi_backend, action_bounds)-clip(pi_fp32, action_bounds)",
+    "norm": "per_state_l2",
+    "tail_threshold_l2": 0.5,
+    "early_state_definition": "t_le_3"
+  },
+  "summaries_per_policy_backend_variant": [
+    "mean_l2",
+    "p90_l2",
+    "p99_l2",
+    "max_l2",
+    "tail_fraction_l2_gt_0.5",
+    "early_tail_fraction_l2_gt_0.5",
+    "tail_state_t_max"
+  ],
+  "fixed_descriptive_contrasts": [
+    "hailo_phase_middle_minus_phase_early_p99_l2",
+    "hailo_phase_middle_minus_phase_early_early_tail_fraction",
+    "edgetpu_phase_middle_minus_phase_early_p99_l2",
+    "edgetpu_phase_middle_minus_phase_early_early_tail_fraction"
+  ],
+  "guardrails": [
+    "the diagnostic does not gate policy or artifact inclusion",
+    "the diagnostic does not authorize or cancel the fixed task-outcome family",
+    "no threshold or early-state range changes after backend dump access",
+    "task outcome fields are not read by this diagnostic"
+  ]
+}

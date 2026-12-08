@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e12_ant73102_actual_bridge_v1",
+  "registry_version": "1.0-e12-prospective",
+  "status": "locked_not_started",
+  "experiment_started": false,
+  "lock_date": "2026-08-01",
+  "scope": {
+    "role": "return-qualified Ant-v5 stress-conditioned actual-endpoint bridge",
+    "claim_role": "single-policy stress-conditioned existence audit; not policy-population prevalence",
+    "policy_selection_timing": "after E10 capability results; before any seed73102 backend action, CLAE, or injection",
+    "selection_disclosure": "Ant-73102 was chosen after inspecting E10 capability metrics because it alone met the pre-existing 0.10 termination rule and had task return near the external reference. E10 remains a registered failure.",
+    "competence_wording": "return-qualified survivor policy",
+    "prohibited_wording": [
+      "independently selected competent-policy replication",
+      "population prevalence in competent policies",
+      "E10 rescue"
+    ],
+    "no_extension_rule": true
+  },
+  "outcome_access": {
+    "backend_actions_observed": false,
+    "injected_outcomes_observed": false,
+    "fresh_capability_source": "FP32 only",
+    "force_calibration_source": "FP32 only",
+    "declaration": "No E12 backend action, CLAE, injected arm, or held-out outcome may be opened before fresh capability confirmation and the FP32 force lock are complete and pushed."
+  },
+  "environment": {
+    "id": "Ant-v5",
+    "gymnasium_version": "1.2.3",
+    "mujoco_version": "3.11.0",
+    "mujoco_version_from_lock": "3.11.0",
+    "kwargs": {
+      "forward_reward_weight": 1.0,
+      "ctrl_cost_weight": 0.5,
+      "contact_cost_weight": 0.0005,
+      "healthy_reward": 1.0,
+      "terminate_when_unhealthy": true,
+      "healthy_z_range": [
+        0.2,
+        1.0
+      ],
+      "contact_force_range": [
+        -1.0,
+        1.0
+      ],
+      "reset_noise_scale": 0.1,
+      "exclude_current_positions_from_observation": true,
+      "include_cfrc_ext_in_observation": false
+    },
+    "observation_dim": 27,
+    "action_dim": 8,
+    "observation_transform": "identity",
+    "action_bounds": [
+      -1.0,
+      1.0
+    ],
+    "control_interval_seconds": 0.05,
+    "healthy_z_range": [
+      0.2,
+      1.0
+    ],
+    "episode_limit_steps": 1000
+  },
+  "policy": {
+    "algorithm": "stable_baselines3.SAC",
+    "stable_baselines3_version": "2.8.0",
+    "torch_version": "2.12.0",
+    "seed": 73102,
+    "training_steps": 1000000,
+    "device": "cpu",
+    "selection_basis": "observed E10 capability metrics only",
+    "model_path": "runs/iclr27/E10/ant_plan_a_v1/policies/seed73102/controller/sb3_sac_model.zip",
+    "model_sha256": "62a8af2b270e8a123a7ca8a2e075a85871dc8f6fe958e4b075014ca9ef703fe8",
+    "training_summary_path": "runs/iclr27/E10/ant_plan_a_v1/policies/seed73102/controller/sac_controller_summary.json",
+    "training_summary_sha256": "d1d0884d54c244f714ac3ffa1f136bb600e12a8c60e651baaec9f056e65c1c6d",
+    "observed_e10_capability": {
+      "return_mean": 5589.994434094465,
+      "forward_progress_median_m": 285.91817076765335,
+      "termination_rate": 0.07,
+      "episode_length_median": 1000.0,
+      "saturated_action_fraction": 0.010491898029748143
+    }
+  },
+  "capability_gates": {
+    "episode_count": 100,
+    "return_mean_min": 3000.0,
+    "forward_progress_median_min_m": 50.0,
+    "termination_rate_max": 0.1,
+    "episode_length_median_min": 900,
+    "saturated_action_fraction_max": 0.1,
+    "saturation_definition": "fraction of scalar action components whose absolute normalized action is at least 0.99",
+    "normalized_action_abs_threshold": 0.99,
+    "pass_rule": "the fixed policy must pass every gate on the fresh block; otherwise stop E12"
+  },
+  "seed_blocks": {
+    "fresh_capability": {
+      "start": 74101,
+      "count": 100
+    },
+    "candidate_engineering": {
+      "start": 74301,
+      "count": 8
+    },
+    "fp32_calibration": {
+      "start": 75101,
+      "count": 320
+    },
+    "backend_calibration": {
+      "start": 77101,
+      "count": 40
+    },
+    "held_out": {
+      "start": 76101,
+      "count": 320
+    }
+  },
+  "phase_descriptor": {
+    "name": "torso_vertical_velocity_and_diagonal_hip_phase_v1",
+    "source": "FP32 nominal state at the fixed force-onset time",
+    "vertical_velocity_qvel_index": 2,
+    "vertical_velocity_threshold_mps": 0.25,
+    "hip_qpos_indices": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "hip_qpos_signs": [
+      1.0,
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "diagonal_hip_threshold_rad": 0.25,
+    "assignment_hash": "sha256",
+    "assignment_salt": "iclr27-e12-ant73102-force-direction-v1"
+  },
+  "force_calibration": {
+    "body_name": "torso",
+    "force_frame": "MuJoCo world-frame x-y wrench components",
+    "force_onset_step": 400,
+    "force_onset_semantics": "snapshot after 400 nominal transitions; pulse on the next transition",
+    "pulse_control_steps": 1,
+    "followup_steps": 100,
+    "crossing_clock": "100 FP32 control steps after immediate post-pulse survival",
+    "health_definition": "all qpos/qvel finite and torso qpos[2] in the inclusive environment healthy_z_range",
+    "preonset_failure_rule": "retain as an immediate non-survivor; never replace",
+    "force_grid_rationale": "geometric 5 N to 640 N grid fixed before any seed73102 force outcome",
+    "force_grid_newtons": [
+      5.0,
+      10.0,
+      20.0,
+      40.0,
+      80.0,
+      160.0,
+      320.0,
+      640.0
+    ],
+    "direction_names": [
+      "forward_x",
+      "backward_x",
+      "left_y",
+      "right_y"
+    ],
+    "directions_xy": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "direction_assignment": "hash-order seeds within phase; allocate equal base counts and assign each phase remainder to the globally least-filled directions with SHA-256 tie breaks",
+    "a0_force_newtons": 20.0,
+    "a0_snapshot_atol": 1e-12,
+    "a0_minimum_force_response_qvel_norm": 1e-10,
+    "immediate_survival_rate_min": 0.9,
+    "crossing_prevalence_band": [
+      0.2,
+      0.6
+    ],
+    "crossing_prevalence_denominator": "immediate post-force survivors",
+    "force_selection_rule": [
+      "largest minimum RMST power over paired-SD grid",
+      "largest minimum incidence power over discordance grid",
+      "FP32 crossing prevalence closest to 0.50",
+      "smaller force"
+    ],
+    "alpha_first_holm": 0.025,
+    "smallest_rmst_effect_steps": 5.0,
+    "smallest_incidence_effect": 0.05,
+    "paired_rmst_sd_grid_steps": [
+      10.0,
+      15.0,
+      20.0,
+      30.0
+    ],
+    "paired_discordance_grid": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "minimum_held_out_eligible": 240,
+    "no_admissible_force_action": "stop E12; do not expand the force grid"
+  },
+  "backend_precheck": {
+    "backend_ids": [
+      "edgetpu_int8",
+      "hailo_int8"
+    ],
+    "calibration_seed_block": "backend_calibration",
+    "state_count_target": 4096,
+    "repeatability_max_norm_diff": 1e-09,
+    "gate0_allowed_decisions": [
+      "go",
+      "strong_go"
+    ],
+    "saturated_action_fraction_max": 0.1,
+    "median_postclip_effective_over_raw_norm_min": 0.5,
+    "minimum_common_valid_states": 2048,
+    "required_local_gain_diagnostics": [
+      "rho_distribution",
+      "near_margin_support",
+      "coherent_clae_separation"
+    ],
+    "failure_action": "stop before held-out injected outcomes; retain inventory result"
+  },
+  "held_out_design": {
+    "episode_seed_block": "held_out",
+    "force": "the committed FP32 A1 selection",
+    "force_direction_assignment": "same phase-balanced SHA-256 rule with held-out-specific salt",
+    "immediate_survivor_population": true,
+    "minimum_eligible_pairs": 240,
+    "injection_start": "first control step after the common one-step force pulse",
+    "injection_steps": 20,
+    "followup_steps": 100,
+    "measured_error_scale": 1.0,
+    "arms": [
+      "fp32",
+      "measured_real",
+      "health_normal_preserving_random",
+      "health_normal_preserving_low_gain",
+      "gramian_aligned_positive_control"
+    ],
+    "random_control_draws": 5,
+    "random_control_aggregation": "episode-level mean over five prospectively keyed constrained draws",
+    "health_geometry_constraint": "preserve norm and projection onto the action-space pullback H_t^T grad d_health",
+    "health_pullback_definition": "terminal nominal state-transition/action map transposed times the active Ant z-boundary gradient",
+    "control_equivalence_gates": {
+      "preclip_relative_norm_error_max": 1e-08,
+      "preclip_pullback_projection_relative_error_max": 1e-08,
+      "median_postclip_control_over_real_norm_ratio_range": [
+        0.9,
+        1.1
+      ],
+      "p10_postclip_control_over_real_norm_ratio_min": 0.5,
+      "aligned_over_low_gain_median_clae_ratio_min": 2.0
+    },
+    "primary_endpoint": "paired_100_step_rmst_to_actual_health_crossing",
+    "headline_contrast": "health_normal_preserving_random_rmst_minus_measured_real_rmst",
+    "headline_orientation": "positive means measured error reaches the actual health boundary earlier than a typical constrained same-size direction",
+    "primary_family": "two backend-specific headline RMST rows with Holm correction",
+    "positive_control_contrast": "health_normal_preserving_low_gain_rmst_minus_gramian_aligned_positive_control_rmst",
+    "positive_control_role": "endpoint-identifiability diagnostic; failure makes the natural-scale mechanism bridge non-identifying",
+    "binary_incidence_role": "confirmatory only when both compared arm prevalences are in [0.05, 0.95]",
+    "secondary_endpoints": [
+      "actual_crossing_incidence",
+      "minimum_signed_health_margin",
+      "100_step_return",
+      "measured_real_vs_health_normal_preserving_low_gain_rmst"
+    ],
+    "inference_unit": "episode seed",
+    "bootstrap_reps": 5000,
+    "bootstrap_seed": 20260812,
+    "randomization_test_draws": 100000,
+    "randomization_seed": 20261812,
+    "smallest_effect_of_interest_rmst_steps": 5.0,
+    "null_wording_rule": "absence of an effect only if the confidence interval excludes both signs at the five-step RMST threshold; otherwise inconclusive",
+    "no_extension_rule": true
+  },
+  "paths": {
+    "output_root": "runs/iclr27/E12/ant73102_actual_bridge_v1",
+    "capability_summary": "runs/iclr27/E12/ant73102_actual_bridge_v1/capability/capability_summary.json",
+    "capability_episode_table": "runs/iclr27/E12/ant73102_actual_bridge_v1/capability/capability_episode_table.csv",
+    "a0_report": "runs/iclr27/E12/ant73102_actual_bridge_v1/a0/a0_snapshot_force_report.json",
+    "a1_summary": "runs/iclr27/E12/ant73102_actual_bridge_v1/a1/force_calibration_summary.json",
+    "a1_episode_table": "runs/iclr27/E12/ant73102_actual_bridge_v1/a1/force_calibration_episode_table.csv"
+  },
+  "execution_stages": [
+    "commit_and_push_this_preoutcome_lock",
+    "fresh_capability_confirmation",
+    "A0_snapshot_and_force_qualification",
+    "FP32_only_A1_force_calibration",
+    "commit_and_push_force_lock",
+    "implement_and_lock_backend_precheck_and_heldout_outcomes",
+    "backend_precheck",
+    "heldout_actual_endpoint_only_if_all_gates_pass"
+  ],
+  "locked_runtime_files": [
+    {
+      "path": "pyproject.toml",
+      "sha256": "2f6121fc3a69b196198946d4c1a77837cd26e93100487b304452acce89aaf448"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "053facb83ce2c45b93b58cec62e56bca2c4b0361dd78dd746cf1fc8069a84004"
+    },
+    {
+      "path": "src/aep/iclr27/e10.py",
+      "sha256": "8a700b5c11b0e5b36cd13b30c5eb0db9f8d45d3afe710615132319054f7cb314"
+    },
+    {
+      "path": "scripts/run_iclr27_e10_ant_force_calibration.py",
+      "sha256": "4207e917c9958cb95a345cae64794d6aa2ad5c8c1e8811127c5c431938ab1741"
+    },
+    {
+      "path": "src/aep/iclr27/e12.py",
+      "sha256": "70b5c9584bb7ea154cc93294bcdb2fe2c216f330eea418d7c50c89a162e33ee7"
+    },
+    {
+      "path": "scripts/evaluate_iclr27_e12_ant_capability.py",
+      "sha256": "7499153f4f0588084f7affea05844832b38ad9e1d883a22a0f44ecb10498cbaa"
+    },
+    {
+      "path": "scripts/run_iclr27_e12_ant_force_calibration.py",
+      "sha256": "492d515b9b8bfcab32d5370953881f61a31d92285f3cf44a00d089ac7c5920ba"
+    }
+  ]
+}

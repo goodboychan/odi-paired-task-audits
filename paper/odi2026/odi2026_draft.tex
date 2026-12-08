@@ -1,0 +1,457 @@
+\documentclass{article}
+
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[dblblindworkshop,final]{neurips_2026}
+\workshoptitle{On-Device Intelligence: Foundation Models under Real-World Constraints}
+
+\usepackage{cmap}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Same Policy, Different Artifacts: Paired Task Audits for On-Device Neural Control},
+  pdfauthor={Chanseok Kang}}
+
+\graphicspath{{figures/}}
+
+\newcommand{\fp}{\mathrm{FP32}}
+\newcommand{\eff}{\mathrm{eff}}
+\newcommand{\clae}{\mathrm{CLAE}}
+% Link the whole appendix reference without nesting another hyperlink.
+\newcommand{\appref}[1]{\hyperref[#1]{Appendix~\ref*{#1}}}
+
+\title{Same Policy, Different Artifacts:\\
+Paired Task Audits for On-Device Neural Control}
+
+\author{%
+  Chanseok Kang\\
+  LG Electronics\\
+  \texttt{chanseok.kang@lge.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A model labeled ``INT8'' can run as quite different controllers on a device.
+Post-training quantization sets numerical ranges from a few representative
+states, and build records can omit which states were used and how the
+compiler used them. Holding one policy, the Hailo-8 toolchain path, and 1,024
+paired task starts fixed while changing only which states calibrate the model
+yields 96.6\% versus 21.4\% terminal success and a return spread equivalent to
+a difference of about 30\,cm in mean goal distance. Across 70 deployment configurations, every
+device-arm control step runs on a physical Edge TPU or Hailo-8 accelerator in
+simulated tasks. The effect
+recurs prospectively in 7/8 independently trained FetchReach policies, and
+outcome-informed checks at compiler optimization levels 1--3 retain it. On
+the tested path, the compiler reports 64 calibration rows without their
+identities, and at levels 0 and 1 builds given 256 rows match builds given only
+the first 64 in every audited action and task outcome,
+so reordering the same rows changes which rows set the ranges. Neither
+fixed-state action error nor our local diagnostic substitutes for
+complete-task evidence. We use \emph{deployment instance} to denote the exact
+executable bound to its runtime, device, runner, and I/O processing. These
+findings motivate deployment-instance-specific task audits and provenance
+records; application-contract decisions are illustrated retrospectively. Judge a compiled artifact by
+paired task outcomes for its exact deployment instance and application
+contract, not by a checkpoint, precision label, or local proxy.
+\end{abstract}
+
+\section{Introduction}
+
+An executable can depend on a build choice that its ordinary model record omits.
+In one audit whose comparison was fixed before task outcomes were read, we
+supplied the same 256 calibration states in opposite orders. The compiler used
+its documented, configurable default calibration size of 64
+(\texttt{calibset\_size}) and reported 64 entries but not which ones; behavioral probes showed on every audited panel that the executable
+matched an explicit control containing the first 64. Reversal therefore
+selected a different prefix and produced target-success rates of 69.9\% and
+97.1\% on the same starts. This is not a change to the source policy or task; it
+is a change to which representative states set the quantizer's numerical
+ranges.
+
+On-device deployment is often summarized by a model checkpoint, a precision
+label, and a fixed-state error statistic. Post-training quantization (PTQ) adds
+a \emph{calibration set}: a small collection of representative inputs used to
+set an 8-bit quantizer's numerical ranges.
+Calibration rules and data are separate construction inputs.
+
+\begin{table}[t]
+\centering
+\caption{Recommended core deployment-instance qualification record.}
+\label{tab:provenance-record}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.82\linewidth}@{}}
+\toprule
+Category & Fields recorded \\
+\midrule
+Source & Policy, ONNX, and conversion/model-script hashes \\
+Calibration & Pool/rule/seed/order hashes; supplied count; toolchain-reported count; behaviorally inferred subset/count or unknown \\
+Build & Compiler/version/flags; requested/effective level; host accelerator; input layout; executable hash \\
+Execution & Runtime/device; runner; observation/action pre/postprocessing; deterministic mode; action-dump hash \\
+Audit & Task/environment versions; wrappers; reset seeds; horizon; paired endpoint \\
+Decision & Application tolerance and success floor, outcome interval, and evidence status \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+We use \emph{toolchain--device path} for the compiler and its settings, runtime,
+hardware, and runner. Table~\ref{tab:provenance-record} summarizes the
+source-to-decision provenance record that these audits indicate should be kept.
+Two executables can therefore share a source policy, path, and INT8 label while
+implementing different controllers. On our tested Hailo-8 path
+\citep{hailo8Product}, the Hailo Dataflow Compiler (DFC)
+\citep{hailoDfcUserGuide333} selected optimization level 0 on a CPU-only build
+host; this reduced optimization pipeline was not captured in the original build
+record.
+
+Embedded constraints motivate policy distillation or low-bit execution
+\citep{rusu2016policydistillation,kresse2026quantizedcontrollers,
+zhang2026quantvla}. This is especially consequential in our continuous-control
+policies: stepwise perturbations to real-valued actions feed into later states
+and queries, so fixed-state error need not predict task consequence
+\citep{xu2026daptq,zhou2026quantwams}. Fixing simulator and starts isolates this
+deployment shift from physical sim-to-real effects; it does not test physical
+transfer, and qualification remains task-level.
+
+\paragraph{Related work and positioning.}
+Most quantization work asks how to design a better quantizer; we instead ask
+what must be recorded and tested before shipping an executable produced by an
+unchanged vendor path. Classical feedback theory
+studies stability and communication limits
+\citep{delchamps1990quantized,brockett2000quantized,nair2007datarate}, sometimes
+modeling quantization as noise \citep{widrow2008quantizationnoise}.
+PTQ already depends on calibration-set size and distribution
+\citep{hubara2021smallcalibration,shang2024contrastivecalibration}, while
+sensitivity methods allocate precision from model curvature
+\citep{dong2019hawq,dong2020hawqv2}. Quantized
+reinforcement-learning (RL) policies have task-level evaluations
+\citep{krishnan2022quarl}. Recent methods bring hardware, sequential drift, or
+rollout objectives into controller and calibration design
+\citep{kresse2026quantizedcontrollers,xu2026daptq,zhang2026quantvla}.
+QuantWAMs provides a related diagnostic: it uses reachable closed-loop states and
+fixed-intervention rollouts to design a better quantization procedure
+\citep{zhou2026quantwams}. We instead leave vendor construction paths intact
+and ask what evidence is sufficient to qualify the executables they produce.
+
+\paragraph{Claim and evidence.}
+A deployment instance cannot be qualified here from policy identity, the
+precision label, or the tested local fidelity summaries alone. The evidence
+must be tied to complete-task behavior. Two controlled eight-executable
+families each vary only calibration sampling within a fixed toolchain--device
+path, and a prospective replication repeats the
+contrast across eight independently trained policy seeds. Compiler probes show
+that this provenance gap is behaviorally consequential even when the source
+policy and supplied calibration multiset are unchanged. Task-breadth cases and
+deliberately strong local proxies provide secondary scope checks; the proxies
+do not replace task outcomes. Compact controllers provide a controlled feedback
+setting in which starts and outcomes can be paired exactly. The record-and-paired-audit principle
+is not tied to SAC or this network size, but its extension to
+vision--language--action (VLA) and foundation-model controllers remains
+untested.
+
+\section{Paired task audits and provenance}
+
+A source policy and construction recipe, including calibration, produce an
+\emph{executable artifact}: the exact compiled file. A \emph{deployment
+instance} binds it to its runtime, device, runner, and input/output processing.
+An \emph{audit record} links this chain to the task contract and decision
+evidence. To \emph{qualify} means deciding whether this compiled file is good
+enough to ship under that contract---empirical evidence, not formal verification
+or a transferable certificate.
+
+Qualification is application-specific: the task owner supplies an acceptable
+paired-loss tolerance and any required success floor. A qualification would
+then (1) compile and record several INT8 files from one FP32 policy under fixed
+rules; (2) run FP32 and each deployment instance from identical starts; and (3)
+compare paired complete-task bounds with the contract. In use, the contract
+would be fixed before building; construction fields recorded at build time, and
+execution, audit and decision fields during qualification; FP32 and the instance
+run on start blocks not used to choose the artifact; and the decision made by
+the rule below. Changes to construction or execution conditions require renewed
+qualification; contract changes require reassessing the decision against the
+available evidence. We do not run this sequence prospectively here; the
+populated example (\appref{app:optimization-robustness}) is retrospective. Fixed-state errors and
+local scores remain diagnostics: they do not decide qualification, and our tests
+do not validate them as prioritization rules. We do not assign a universal
+qualified/unqualified label to the reported instances.
+
+To illustrate how paired outcomes can inform application-specific
+qualification, we apply the following confidence-bound decision rule
+retrospectively. Let return loss $\Delta R=R_{\fp}-R_d$ have bounds $[L_R,U_R]$ and deployment
+success $p_d$ have $[L_S,U_S]$. For $(\tau,\rho)$: \emph{pass} if
+$U_R\leq\tau$ and $L_S\geq\rho$; \emph{fail} if $L_R>\tau$ or $U_S<\rho$;
+otherwise \emph{indeterminate}. Under nominal
+marginal coverage, the two one-sided 97.5\% bounds provide at least 95\% joint
+coverage by Bonferroni for one fixed artifact. Families require adjustment:
+after family inspection, shipment needs a disjoint paired block or simultaneous
+one-sided bounds, not reused marginal intervals; family spread is a separate
+heterogeneity test; Figure~\ref{fig:qualification-contract} illustrates the rule.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.94\linewidth]{figure_odi_qualification_contract.pdf}
+  \caption{Illustrative confidence-bound classification under
+  $(\tau,\rho)=(0.5,0.95)$. Hailo even-episodes passes, odd-episodes is
+  indeterminate, and fixed-random fails; phase-middle is outside the plotted
+  range and fails both criteria. Dots are point estimates; each rectangle is
+  the Cartesian product of the 95\% marginal intervals for paired return loss
+  and deployment success. These are retrospective illustrations, not
+  prospective shipping decisions.}
+  \label{fig:qualification-contract}
+\end{figure}
+
+Toolchain-reported and behaviorally inferred counts differ: cardinality need not
+identify effective rows. An executable hash pins the file; a canonical action-dump hash
+records fixed-panel behavior. Panel agreement does not prove global functional identity.
+\appref{app:optimization-robustness} gives an abbreviated populated
+example for the full-budget level-3 pair.
+
+\paragraph{Measured error field.}
+Let $\mathcal A=[a_{\min},a_{\max}]$ be the task action box and let
+$C_{\mathcal A}$ clip elementwise onto it. The same-state post-clipping
+device-minus-FP32 action error vector is
+$e_d^{\eff}(s)=C_{\mathcal A}(\pi_d(o(s)))-C_{\mathcal A}(\pi_{\fp}(o(s)))$.
+Here $\pi_d$ and $\pi_{\fp}$ denote the deployed and FP32 controllers, and
+$o(s)$ is the shared observation wrapper applied to simulator state $s$. The
+vector compares executed actions but remains local, missing subsequent
+closed-loop state divergence.
+
+\paragraph{Paired task consequence.}
+FP32 and device arms share reset seeds, horizon, and endpoint; within-start
+return comparison controls baseline difficulty and estimates the total
+deployment-instance effect, not an isolated component. Return, the dense reward
+summed over the episode, is primary and measures the whole route; terminal
+success checks only the endpoint and is supporting.
+
+\paragraph{Local direction diagnostic.}
+Coherent closed-loop amplification energy (CLAE) propagates measured action
+errors through a 20-step closed-loop linearization, keeping their direction and
+timing. It is a diagnostic, not a safety score or a qualification rule;
+\appref{app:local-diagnostic} defines and evaluates it, and
+Section~\ref{sec:results-proxies} tests whether it can replace task outcomes.
+
+\paragraph{Tasks and policies.}
+We evaluate fixed controllers in Gymnasium: Ant walks; FetchPush and FetchReach
+ask a robot arm to push an object or move its gripper to a target
+\citep{towers2024gymnasium,todorov2012mujoco,plappert2018multigoal}.
+Four Walker2d policies trained with proximal policy optimization (PPO) support
+only the local diagnostic in Section~\ref{sec:results-proxies} and
+\appref{app:local-diagnostic}; they are excluded from the 70 complete-task
+configurations \citep{raffin2021stablebaselines3,schulman2017ppo}. Complete-task
+audits use Soft Actor-Critic (SAC) \citep{haarnoja2018sac} or behavior cloning after a
+pre-specified FP32 capability screen.
+
+\paragraph{Artifact construction.}
+For each policy, device files share one ONNX export. Edge TPU uses TensorFlow
+Lite full-integer PTQ and Hailo its Dataflow Compiler, without per-layer
+overrides. The original family, cross-policy, row-order, and breadth Hailo
+artifacts use one CPU-only host running DFC 3.33.1 (the cited public guide is
+release 3.33.0). With no GPU, the compiler's default
+heuristic reduced its optimization effort to level 0 and warned that the path
+was non-production; we did not request this setting. Robustness controls
+explicitly request levels 1--3, bypassing that heuristic so the compiler's
+learned fine-tuning or AdaRound stages run on the same CPU host. A full-budget
+control supplies all 256 rows required by the level-3 AdaRound default. Claims
+stop short of a GPU-host path; the original records omitted the host constraint
+and effective optimization level.
+
+\paragraph{Calibration rules and budgets.}
+The eight FetchReach rules depend only on episode and timestep; task outcomes
+and CLAE do not enter their selection. ``Early'' and ``middle'' use
+steps 0--15 and 16--31 of each 50-step episode. Such phase-restricted panels can
+arise from truncated rollout logs, replay-buffer slices, or fixed-duration
+capture windows; they are stress cases, not prevalence estimates. Exact paths are in
+\appref{app:audit-protocol}.
+
+Calibration budget is provenance, not standardized away. We distinguish rows
+supplied to a converter from toolchain-reported or behaviorally inferred rows.
+The fixed Hailo family pins an evenly spaced 64-row subset; separate probes
+supply all 256 rows or reverse one fixed 256-row multiset. Ant, FetchPush, and
+FetchReach use independently fixed budgets, so their counts are recorded rather
+than treated as a controlled cross-task comparison. Exact sampling contracts
+and task-start blocks are in \appref{app:audit-protocol}.
+
+\paragraph{Physical accelerator in every control step.}
+At every step, the runner sends current observations to the physical accelerator
+and advances the simulator only after actions return. Outcomes never replay
+stored actions. These are step-synchronous device-in-the-loop numerical audits,
+not real-time deadline tests. Matched batch-1 throughput accounting is reported
+in \appref{app:audit-protocol}.
+
+\paragraph{Audit matrix.}
+The 70 complete-task configurations comprise paired Edge TPU/Hailo references
+for Ant (320 starts), FetchPush (512), and FetchReach (512); a 16-artifact
+FetchReach calibration family (1,024); and three rules on two paths for each of
+eight independently trained FetchReach SAC policy seeds (256 per policy). The
+fixed FetchReach family gives TFLite 256
+rows and DFC an explicit evenly spaced 64-row subset; a separate probe supplies
+DFC all 256. \appref{app:audit-protocol} details the audit configurations,
+calibration budgets, and separation of task-start blocks.
+
+\paragraph{Statistical protocol.}
+Primary contrasts and rules are fixed before outcomes. \emph{Locked} means
+written and hashed before outcome access; \emph{outcome-informed} denotes a
+check designed after an earlier result. Return loss is FP32 minus deployment
+return, so positive is worse. The pre-specified Fetch 0.5-return materiality
+reference equals 1\,cm more mean goal distance over 50 steps; it is an
+effect-size reference, not a universal application contract. Brackets are 95\%
+intervals. Family heterogeneity is tested within each path
+\citep{friedman1937use,holm1979simple}, and Hailo early minus middle is the sole
+confirmatory eight-policy contrast; \appref{app:audit-protocol} gives the tests,
+multiplicity and resampling rules.
+
+\section{Results}
+
+\subsection{Same toolchain--device path and policy, different calibration artifacts}
+\label{sec:results-calibration}
+
+In our primary controlled evaluation, only calibration sampling changes while
+holding the source policy, toolchain--device path, task, and paired starts fixed.
+Figure~\ref{fig:task-outcomes}A shows all eight pre-specified artifacts per path;
+paired tests detect within-path heterogeneity after adjustment ($p<0.001$ for
+both). Against the shared FP32 mean return of $-0.663$, Edge TPU's best--worst
+range is 0.4892 [0.460, 0.519], whose interval straddles the pre-specified
+0.5-return materiality reference. Hailo's range is 14.926 [14.318, 15.549]
+(about 30\,cm in mean goal distance), with best/worst terminal success of
+96.6\%/21.4\%.
+
+\textbf{Return and terminal success diverge.} On Edge TPU, the two worst-return rules
+give the two highest success rates, 97.95\% and 97.85\%. On Hailo, the same two
+rules give 21.39\% and 21.97\%. Thus, Edge TPU preserves terminal success despite
+inefficient trajectories, whereas Hailo often fails to finish at the target;
+either metric alone would hide part of this behavior. These are controlled
+within-path calibration-artifact effects, not a causal comparison between vendors.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.82\linewidth]{figure_odi_artifact_task_outcomes.pdf}
+  \caption{Within-path calibration effects recur across independently trained
+  policies. \textbf{A:} 8 artifacts/path, 1,024 starts each; Hailo L0 range=14.93
+  (open: informed L1); points are stacked where they overlap, lines span min--max, and the dashed line
+  marks the 0.5 reference. \textbf{B:} 8 policies, 256 starts each; L0 early--middle
+  mean 8.60 [4.42, 12.51], 7/8 favor early (sign-flip/sign-only
+  $p=.0156/.0703$).}
+  \label{fig:task-outcomes}
+\end{figure}
+\FloatBarrier
+
+\subsection{The difference persists across policies and compiler settings}
+\label{sec:results-breadth}
+
+A prospective follow-up fixes three rules and 256 paired starts for each of
+eight independently trained FetchReach SAC policy seeds; policy seed is the
+top-level inference unit. At level 0, middle underperforms early in 7/8 policies
+(Figure~\ref{fig:task-outcomes}B):
+the policy-mean return contrast is 8.595 [4.422, 12.511] (about 17\,cm), while
+descriptively pooled success is 45.9\% versus 99.0\%. Early and fixed-random
+nearly tie in mean paired return (0.031), indicating a repeated middle-episode
+failure rather than a universal ranking. The gap remains 8.38--8.60 across
+levels 0--3; only level 0 is confirmatory, while informed levels 1--3 are
+positive for all eight policies
+(\appref{app:optimization-robustness}).
+
+\textbf{Compiler-level robustness.} The original Hailo family used the same
+automatically selected level 0 for every artifact. A construction-matched audit
+reproduces all 12{,}288 historical outcome rows exactly; forcing level 1 changes
+every artifact's action field, yet its family range remains 14.567 [13.919, 15.211].
+The level-1-minus-level-0 range change is $-0.360$ [$-0.535$, $-0.205$]; its
+interval is not contained in [$-0.5$, 0.5], so this post-outcome check does not
+establish equivalence.
+
+In an informed, non-independent full-256 check, the family-range point estimate
+falls modestly from 14.969 [14.350, 15.582] at level 0 to 14.420 [13.825, 15.045]
+at default-budget AdaRound level 3. Thus neither level-0 fallback nor AdaRound
+budget clamping alone explains the CPU-path spread.
+
+Separate pre-family audits add Ant, FetchPush, and FetchReach breadth, but
+distinct construction contracts do not estimate a vendor effect
+(\appref{app:secondary-calibration}).
+
+\subsection{What the failing artifacts change}
+\label{sec:results-ranges}
+
+\input{generated/range_coverage}
+
+\subsection{What the record must capture}
+\label{sec:results-records}
+
+\textbf{Row count and identity.} A separate three-rule Edge TPU control gives
+ranges of 0.4886 [0.4408, 0.5378] with 256 rows and 0.4753 [0.4261, 0.5238]
+with matched 64-row sets; its pre-specified early-minus-middle contrast changes
+by only $-0.0368$ [$-0.0660$, $-0.0114$]. On Hailo, historical stride-4 64,
+path-observed contiguous first-64, and all-256 inputs give ranges of 14.926,
+6.732, and 14.969. The Hailo comparison does not isolate row count; records
+therefore need exact count, identity, and order
+(\appref{app:optimization-robustness}).
+
+\textbf{Row order.} Under the audited original order, the full-256 input matches its
+same-order explicit-first-64 control on all actions and outcomes; reversal
+changes the effective prefix. At level 0, reversal
+raises success from 69.9\% to 97.1\% and improves return by 1.232 [1.075, 1.392];
+a disjoint level-1 check attenuates but retains the effect. A locked extension
+finds a material effect in only 1/3 settings, short of its locked 2-of-3
+criterion, despite six exact construction matches. Thus effective-prefix behavior is reproducible,
+but its task consequence is policy- and multiset-dependent
+(\appref{app:audit-protocol}).
+
+\subsection{The tested local proxies do not qualify deployment instances}
+\label{sec:results-proxies}
+
+Matching fixed-state error does not match task outcomes: five outcome-blind,
+scalar-matched pairs, each within 10\% in mean action-error norm and RMSE,
+still differ by 0.081--0.169 in return and by up to 4.98 percentage points in
+terminal success.
+
+CLAE ranks local Walker2d alerts better than action magnitude in selected
+windows, but on fresh data it does not meet its pre-specified prioritization
+criterion. The held-out prediction test also failed; because predictions and
+observations were not always compared at the same horizon, this failure does
+not isolate prediction error. In Ant
+episodes, an error direction constructed to have lower CLAE at a similar
+magnitude returns 327 less on Edge TPU and 931 less on Hailo-8 than the
+measured compiler-error direction. This stress test
+does not compare naturally compiled artifacts; neither metric qualifies deployments
+(\appref{app:local-diagnostic}).
+
+\FloatBarrier
+
+\section{Implications and limitations}
+
+Three tasks and eight FetchReach policy seeds show that these effects can occur,
+not how often they occur. Hailo Ant/FetchPush remain at level 0, and the prospective row-order breadth gate
+failed. The range inspection identifies a restricted output range as a possible
+contributor, not an isolated cause, and leaves the cross-path success gap open. We did not test GPU-host DFC builds, real-time deadlines,
+transfer to physical robots, or foundation-model controllers, and we did not
+measure energy, memory, or tail latency. Qualification covers only the
+measured executable, path, and audited task distribution; changes require
+renewed evidence rather than checkpoint inheritance. This paper focuses on
+controlled deployment case studies and their audit implications.
+Figure~\ref{fig:qualification-contract} and Table~\ref{tab:supp-populated-record}
+are retrospective illustrations; prospective end-to-end validation of the
+qualification workflow is not attempted here and is outside its scope.
+
+\textbf{Code and records.} The scripts, build configurations and per-run records
+behind every reported number will be released publicly at a later date.
+
+\label{odi:main-text-end}
+\phantomsection
+\label{odi:references-start}
+{\small
+\bibliographystyle{plainnat}
+\bibliography{../references}
+}
+
+\clearpage
+\input{odi2026_appendix}
+
+\end{document}

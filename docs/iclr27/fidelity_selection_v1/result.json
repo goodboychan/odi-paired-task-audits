@@ -1,0 +1,4303 @@
+{
+  "analysis_role": "Retrospective artifact-selection sensitivity on an already observed prospective cohort",
+  "locked_before_outcome": false,
+  "source_sha256": {
+    "configs/iclr27_fresh_policy_decision_stage_a_v1.json": "0797ce191f119223a3ffd0b4f9554290959855120f527be4dacc3e91012b67ff",
+    "docs/iclr27/fresh_policy_decision_v1/stage_d_task_execution_v1.json": "528dc5bc49ffe6dceaf27dd60e99bbeada82c00ad14211feef6ef60cfdac8fe8",
+    "docs/iclr27/fresh_policy_decision_v1/stage_d_comparison_v1.json": "cd336f349dc95b343a23baca551062328d7456f398ccbcbbc8757615cfc1073f",
+    "docs/iclr27/fidelity_selection_v1/analysis_plan.json": "62cc7ca85cbee26cd1b22d5d57e9da13f532a25cb3fa3bcf2d1c410201f2854f",
+    "scripts/analyze_fidelity_selection.py": "b180233529b27dc93ab6c1d991653029d5a13c95ed97b690abb28b3cc0ebf55c"
+  },
+  "differential_validation": "Original complete raw comparison and raw paired means/resampling digests reproduced; no rollout.",
+  "tolerance": 0.5,
+  "fixed_comparator": "fixed_random",
+  "summary": [
+    {
+      "scope": "level_0",
+      "method": "minimum_rmse",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.19379568010624665,
+      "mean_oracle_regret_point": 0.05416831353767153,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "minimum_audit_loss",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.1426588571401539,
+      "mean_oracle_regret_point": 0.0030314905715787778,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:episode_head",
+      "policies": 8,
+      "statuses": {
+        "compatible": 5,
+        "degraded": 2,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.4564277730491103,
+      "mean_oracle_regret_point": 0.31680040648053526,
+      "degraded_with_compatible_alternative": 1
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:episode_tail",
+      "policies": 8,
+      "statuses": {
+        "compatible": 5,
+        "degraded": 2,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.38364404724798407,
+      "mean_oracle_regret_point": 0.24401668067940896,
+      "degraded_with_compatible_alternative": 1
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:even_episodes",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.18621254825302788,
+      "mean_oracle_regret_point": 0.04658518168445279,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:odd_episodes",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.2968354666709796,
+      "mean_oracle_regret_point": 0.1572081001024045,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:phase_early",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.18194254145792985,
+      "mean_oracle_regret_point": 0.04231517488935475,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:phase_middle",
+      "policies": 8,
+      "statuses": {
+        "compatible": 0,
+        "degraded": 7,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 10.65276709761416,
+      "mean_oracle_regret_point": 10.513139731045584,
+      "degraded_with_compatible_alternative": 6
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:phase_late",
+      "policies": 8,
+      "statuses": {
+        "compatible": 0,
+        "degraded": 7,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 10.651654372082923,
+      "mean_oracle_regret_point": 10.51202700551435,
+      "degraded_with_compatible_alternative": 6
+    },
+    {
+      "scope": "level_0",
+      "method": "fixed:fixed_random",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.2730686325728937,
+      "mean_oracle_regret_point": 0.13344126600431858,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_0",
+      "method": "holdout_oracle",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.1396273665685751,
+      "mean_oracle_regret_point": 0.0,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "minimum_rmse",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.1848049535192673,
+      "mean_oracle_regret_point": 0.04203913388534303,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "minimum_audit_loss",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 0,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.14687542196609954,
+      "mean_oracle_regret_point": 0.004109602332175264,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:episode_head",
+      "policies": 8,
+      "statuses": {
+        "compatible": 6,
+        "degraded": 2,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.4076099180604944,
+      "mean_oracle_regret_point": 0.2648440984265701,
+      "degraded_with_compatible_alternative": 1
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:episode_tail",
+      "policies": 8,
+      "statuses": {
+        "compatible": 6,
+        "degraded": 2,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.42181361788944227,
+      "mean_oracle_regret_point": 0.279047798255518,
+      "degraded_with_compatible_alternative": 1
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:even_episodes",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 0,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.18492377048151248,
+      "mean_oracle_regret_point": 0.04215795084758818,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:odd_episodes",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.25377031612048495,
+      "mean_oracle_regret_point": 0.11100449648656066,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:phase_early",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.1840482211812643,
+      "mean_oracle_regret_point": 0.04128240154734001,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:phase_middle",
+      "policies": 8,
+      "statuses": {
+        "compatible": 0,
+        "degraded": 8,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 10.72542981473982,
+      "mean_oracle_regret_point": 10.582663995105897,
+      "degraded_with_compatible_alternative": 7
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:phase_late",
+      "policies": 8,
+      "statuses": {
+        "compatible": 0,
+        "degraded": 8,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 10.758934923033031,
+      "mean_oracle_regret_point": 10.616169103399105,
+      "degraded_with_compatible_alternative": 7
+    },
+    {
+      "scope": "level_3",
+      "method": "fixed:fixed_random",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.18858055845162686,
+      "mean_oracle_regret_point": 0.045814738817702594,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "level_3",
+      "method": "holdout_oracle",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 0,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.14276581963392426,
+      "mean_oracle_regret_point": 0.0,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "joint_levels",
+      "method": "minimum_rmse",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 1,
+        "unresolved": 0
+      },
+      "mean_holdout_loss": 0.1848049535192673,
+      "mean_oracle_regret_point": 0.0671454337864786,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "joint_levels",
+      "method": "minimum_audit_loss",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 0,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.1215004884368844,
+      "mean_oracle_regret_point": 0.003840968704095677,
+      "degraded_with_compatible_alternative": 0
+    },
+    {
+      "scope": "joint_levels",
+      "method": "holdout_oracle",
+      "policies": 8,
+      "statuses": {
+        "compatible": 7,
+        "degraded": 0,
+        "unresolved": 1
+      },
+      "mean_holdout_loss": 0.11765951973278872,
+      "mean_oracle_regret_point": 0.0,
+      "degraded_with_compatible_alternative": 0
+    }
+  ],
+  "cohort_contrasts": [
+    {
+      "scope": "level_0",
+      "comparator": "minimum_audit_loss",
+      "mean_loss_difference": 0.051136822966092815,
+      "policy_family_interval": [
+        -9.136625161644454e-05,
+        0.10768838602294238
+      ]
+    },
+    {
+      "scope": "level_0",
+      "comparator": "fixed:fixed_random",
+      "mean_loss_difference": -0.0792729524666469,
+      "policy_family_interval": [
+        -0.20352934599171246,
+        -0.010992990843298965
+      ]
+    },
+    {
+      "scope": "level_3",
+      "comparator": "minimum_audit_loss",
+      "mean_loss_difference": 0.03792953155316774,
+      "policy_family_interval": [
+        -0.00502129181386864,
+        0.10520726998327565
+      ]
+    },
+    {
+      "scope": "level_3",
+      "comparator": "fixed:fixed_random",
+      "mean_loss_difference": -0.0037756049323595963,
+      "policy_family_interval": [
+        -0.013127013727256498,
+        0.0009369364740978351
+      ]
+    },
+    {
+      "scope": "joint_levels",
+      "comparator": "minimum_audit_loss",
+      "mean_loss_difference": 0.0633044650823829,
+      "policy_family_interval": [
+        0.005093465109700287,
+        0.1297978552427285
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "policy": "seed202609201",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_early__level0_calibset256",
+              "rmse": 0.09720848105357179,
+              "audit_mean_loss": 1.4769504316146336,
+              "holdout_mean_loss": 0.9191250399336013,
+              "holdout_family_interval": [
+                0.6778207916585434,
+                1.1775142448569331
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.10374131331823877
+            },
+            "minimum_audit_loss": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level0_calibset256",
+              "rmse": 0.10306015479555179,
+              "audit_mean_loss": 1.397890721900688,
+              "holdout_mean_loss": 0.8153837266153625,
+              "holdout_family_interval": [
+                0.59222618857655,
+                1.0574055232535478
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609201__episode_head__level0_calibset256",
+              "rmse": 0.13273478263515753,
+              "audit_mean_loss": 1.7159507271723822,
+              "holdout_mean_loss": 1.3300880446080723,
+              "holdout_family_interval": [
+                1.012004646538241,
+                1.6843783519644377
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.5147043179927098
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609201__episode_tail__level0_calibset256",
+              "rmse": 0.10481557050347358,
+              "audit_mean_loss": 1.4673775671599336,
+              "holdout_mean_loss": 1.1598555894483888,
+              "holdout_family_interval": [
+                0.8976216169609542,
+                1.4424443963013922
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.34447186283302633
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level0_calibset256",
+              "rmse": 0.10306015479555179,
+              "audit_mean_loss": 1.397890721900688,
+              "holdout_mean_loss": 0.8153837266153625,
+              "holdout_family_interval": [
+                0.59222618857655,
+                1.0574055232535478
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609201__odd_episodes__level0_calibset256",
+              "rmse": 0.11081744961312148,
+              "audit_mean_loss": 1.7844164858635443,
+              "holdout_mean_loss": 1.3593013473830107,
+              "holdout_family_interval": [
+                1.0456863156861527,
+                1.7003933695711473
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.5439176207676482
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_early__level0_calibset256",
+              "rmse": 0.09720848105357179,
+              "audit_mean_loss": 1.4769504316146336,
+              "holdout_mean_loss": 0.9191250399336013,
+              "holdout_family_interval": [
+                0.6778207916585434,
+                1.1775142448569331
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.10374131331823877
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_middle__level0_calibset256",
+              "rmse": 0.18266475699568555,
+              "audit_mean_loss": 10.404037375140303,
+              "holdout_mean_loss": 8.761211739627377,
+              "holdout_family_interval": [
+                7.499667122711127,
+                10.12571249980086
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.945828013012015
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_late__level0_calibset256",
+              "rmse": 0.18254764911146354,
+              "audit_mean_loss": 10.401849199974556,
+              "holdout_mean_loss": 8.759612987586822,
+              "holdout_family_interval": [
+                7.498468672527688,
+                10.123791132246053
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.9442292609714595
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609201__fixed_random__level0_calibset256",
+              "rmse": 0.11416802208778992,
+              "audit_mean_loss": 1.9105669690413727,
+              "holdout_mean_loss": 1.2797900649159082,
+              "holdout_family_interval": [
+                0.9777837519718398,
+                1.6047287986839802
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.4644063383005457
+            },
+            "holdout_oracle": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level0_calibset256",
+              "rmse": 0.10306015479555179,
+              "audit_mean_loss": 1.397890721900688,
+              "holdout_mean_loss": 0.8153837266153625,
+              "holdout_family_interval": [
+                0.59222618857655,
+                1.0574055232535478
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": false
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609201__fixed_random__level3_calibset256",
+              "rmse": 0.09431357273687499,
+              "audit_mean_loss": 1.4171559064194303,
+              "holdout_mean_loss": 0.8755677872310412,
+              "holdout_family_interval": [
+                0.6457922299329595,
+                1.1257252717020145
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.18906844911831722
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level3_calibset256",
+              "rmse": 0.09581648056736529,
+              "audit_mean_loss": 1.2249066714114596,
+              "holdout_mean_loss": 0.686499338112724,
+              "holdout_family_interval": [
+                0.4791856739645133,
+                0.907420334081405
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609201__episode_head__level3_calibset256",
+              "rmse": 0.14019708604165237,
+              "audit_mean_loss": 2.1524643122253577,
+              "holdout_mean_loss": 1.71735319683675,
+              "holdout_family_interval": [
+                1.3530038994904492,
+                2.1139143900784747
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 1.030853858724026
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609201__episode_tail__level3_calibset256",
+              "rmse": 0.11899417260432157,
+              "audit_mean_loss": 2.252576977513183,
+              "holdout_mean_loss": 1.8319017783439708,
+              "holdout_family_interval": [
+                1.4751013983798875,
+                2.2170028224413008
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 1.1454024402312468
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level3_calibset256",
+              "rmse": 0.09581648056736529,
+              "audit_mean_loss": 1.2249066714114596,
+              "holdout_mean_loss": 0.686499338112724,
+              "holdout_family_interval": [
+                0.4791856739645133,
+                0.907420334081405
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609201__odd_episodes__level3_calibset256",
+              "rmse": 0.10032039394410946,
+              "audit_mean_loss": 1.4443914259268196,
+              "holdout_mean_loss": 1.088778555340232,
+              "holdout_family_interval": [
+                0.8164131236809745,
+                1.3924711927218854
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.40227921722750803
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_early__level3_calibset256",
+              "rmse": 0.09541019670616088,
+              "audit_mean_loss": 1.415682423918632,
+              "holdout_mean_loss": 0.880159815610156,
+              "holdout_family_interval": [
+                0.6479226726588062,
+                1.1311680595690448
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.19366047749743198
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_middle__level3_calibset256",
+              "rmse": 0.1747755122814579,
+              "audit_mean_loss": 10.23033575347492,
+              "holdout_mean_loss": 8.703209037042251,
+              "holdout_family_interval": [
+                7.432632162920478,
+                10.037607135027715
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 8.016709698929528
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609201__phase_late__level3_calibset256",
+              "rmse": 0.17500558562355778,
+              "audit_mean_loss": 10.208845403704242,
+              "holdout_mean_loss": 8.805968631400404,
+              "holdout_family_interval": [
+                7.54332916162914,
+                10.155649908166831
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 8.119469293287679
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609201__fixed_random__level3_calibset256",
+              "rmse": 0.09431357273687499,
+              "audit_mean_loss": 1.4171559064194303,
+              "holdout_mean_loss": 0.8755677872310412,
+              "holdout_family_interval": [
+                0.6457922299329595,
+                1.1257252717020145
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.18906844911831722
+            },
+            "holdout_oracle": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level3_calibset256",
+              "rmse": 0.09581648056736529,
+              "audit_mean_loss": 1.2249066714114596,
+              "holdout_mean_loss": 0.686499338112724,
+              "holdout_family_interval": [
+                0.4791856739645133,
+                0.907420334081405
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": false
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609201__fixed_random__level3_calibset256",
+              "rmse": 0.09431357273687499,
+              "audit_mean_loss": 1.4171559064194303,
+              "holdout_mean_loss": 0.8755677872310412,
+              "holdout_family_interval": [
+                0.6457922299329595,
+                1.1257252717020145
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.18906844911831722
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level3_calibset256",
+              "rmse": 0.09581648056736529,
+              "audit_mean_loss": 1.2249066714114596,
+              "holdout_mean_loss": 0.686499338112724,
+              "holdout_family_interval": [
+                0.4791856739645133,
+                0.907420334081405
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609201__even_episodes__level3_calibset256",
+              "rmse": 0.09581648056736529,
+              "audit_mean_loss": 1.2249066714114596,
+              "holdout_mean_loss": 0.686499338112724,
+              "holdout_family_interval": [
+                0.4791856739645133,
+                0.907420334081405
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": false
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            8,
+            4
+          ],
+          "mean_loss_difference": 0.10374131331823958,
+          "family_interval": [
+            0.06480901777579078,
+            0.14983679781515782
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            8,
+            14
+          ],
+          "mean_loss_difference": -0.36066502498230546,
+          "family_interval": [
+            -0.42695806482725573,
+            -0.2976773681944342
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            5
+          ],
+          "mean_loss_difference": 0.1890684491183171,
+          "family_interval": [
+            0.1442849465516888,
+            0.23770699906881868
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            5
+          ],
+          "mean_loss_difference": 0.1890684491183171,
+          "family_interval": [
+            0.1442849465516888,
+            0.23770699906881868
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "aaebb1818fd10c810b1a02e41fac764c544487c9036d0b700737fa5945ba7055"
+    },
+    {
+      "policy": "seed202609202",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level0_calibset256",
+              "rmse": 0.08565860823907046,
+              "audit_mean_loss": 0.15826603648120663,
+              "holdout_mean_loss": 0.14719894284257917,
+              "holdout_family_interval": [
+                0.12940536345144224,
+                0.16523746023603772
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.11005426847122785
+            },
+            "minimum_audit_loss": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level0_calibset256",
+              "rmse": 0.09335766702544615,
+              "audit_mean_loss": 0.02643269300987903,
+              "holdout_mean_loss": 0.037144674371351334,
+              "holdout_family_interval": [
+                0.01812019633352148,
+                0.057794500508534755
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609202__episode_head__level0_calibset256",
+              "rmse": 0.10822616670014751,
+              "audit_mean_loss": 0.18537821128253396,
+              "holdout_mean_loss": 0.1559996032038835,
+              "holdout_family_interval": [
+                0.12667169842246304,
+                0.18890758596703364
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.11885492883253218
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609202__episode_tail__level0_calibset256",
+              "rmse": 0.10694796920116612,
+              "audit_mean_loss": 0.19172437786296978,
+              "holdout_mean_loss": 0.17503076705527565,
+              "holdout_family_interval": [
+                0.14642203292646683,
+                0.20374800276011915
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.13788609268392432
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609202__even_episodes__level0_calibset256",
+              "rmse": 0.09668228789493971,
+              "audit_mean_loss": 0.06675642605803866,
+              "holdout_mean_loss": 0.09535191782593753,
+              "holdout_family_interval": [
+                0.06095021952670441,
+                0.13546450597114812
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0582072434545862
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609202__odd_episodes__level0_calibset256",
+              "rmse": 0.09263733629377384,
+              "audit_mean_loss": 0.054125395737173704,
+              "holdout_mean_loss": 0.04825156643068137,
+              "holdout_family_interval": [
+                0.030216795382122165,
+                0.0667318096204208
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.011106892059330034
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level0_calibset256",
+              "rmse": 0.09335766702544615,
+              "audit_mean_loss": 0.02643269300987903,
+              "holdout_mean_loss": 0.037144674371351334,
+              "holdout_family_interval": [
+                0.01812019633352148,
+                0.057794500508534755
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_middle__level0_calibset256",
+              "rmse": 0.2209506895859741,
+              "audit_mean_loss": 9.328545461069366,
+              "holdout_mean_loss": 7.7917816923444185,
+              "holdout_family_interval": [
+                7.295429477604714,
+                8.286385637353563
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.754637017973067
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_late__level0_calibset256",
+              "rmse": 0.2210964188436488,
+              "audit_mean_loss": 9.332477400814238,
+              "holdout_mean_loss": 7.794710317111165,
+              "holdout_family_interval": [
+                7.298844324019393,
+                8.288832601686545
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.757565642739814
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level0_calibset256",
+              "rmse": 0.08565860823907046,
+              "audit_mean_loss": 0.15826603648120663,
+              "holdout_mean_loss": 0.14719894284257917,
+              "holdout_family_interval": [
+                0.12940536345144224,
+                0.16523746023603772
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.11005426847122785
+            },
+            "holdout_oracle": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level0_calibset256",
+              "rmse": 0.09335766702544615,
+              "audit_mean_loss": 0.02643269300987903,
+              "holdout_mean_loss": 0.037144674371351334,
+              "holdout_family_interval": [
+                0.01812019633352148,
+                0.057794500508534755
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level3_calibset256",
+              "rmse": 0.06418316950967101,
+              "audit_mean_loss": 0.08488422607368618,
+              "holdout_mean_loss": 0.06624651387528013,
+              "holdout_family_interval": [
+                0.054303985597511636,
+                0.07958097403088611
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level3_calibset256",
+              "rmse": 0.06980928028642581,
+              "audit_mean_loss": 0.07585246241003957,
+              "holdout_mean_loss": 0.06839558289991683,
+              "holdout_family_interval": [
+                0.054837697052066696,
+                0.08216325312408289
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.002149069024636699
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609202__episode_head__level3_calibset256",
+              "rmse": 0.07848929984518693,
+              "audit_mean_loss": 0.13832504157671968,
+              "holdout_mean_loss": 0.13638206431295435,
+              "holdout_family_interval": [
+                0.11704995055979846,
+                0.15678370444844916
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07013555043767422
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609202__episode_tail__level3_calibset256",
+              "rmse": 0.10831026552098269,
+              "audit_mean_loss": 0.11142153449749742,
+              "holdout_mean_loss": 0.08797876436083525,
+              "holdout_family_interval": [
+                0.06338479493435367,
+                0.1131450298341965
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.02173225048555512
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609202__even_episodes__level3_calibset256",
+              "rmse": 0.08423632519235076,
+              "audit_mean_loss": 0.16725085699457068,
+              "holdout_mean_loss": 0.13951041123647548,
+              "holdout_family_interval": [
+                0.12169781931630623,
+                0.15809629301167197
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07326389736119535
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609202__odd_episodes__level3_calibset256",
+              "rmse": 0.06812232682518808,
+              "audit_mean_loss": 0.1120518847005897,
+              "holdout_mean_loss": 0.10045617775441501,
+              "holdout_family_interval": [
+                0.08549506318379335,
+                0.1166797030591431
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.03420966387913488
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level3_calibset256",
+              "rmse": 0.06980928028642581,
+              "audit_mean_loss": 0.07585246241003957,
+              "holdout_mean_loss": 0.06839558289991683,
+              "holdout_family_interval": [
+                0.054837697052066696,
+                0.08216325312408289
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.002149069024636699
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_middle__level3_calibset256",
+              "rmse": 0.19101473059305465,
+              "audit_mean_loss": 9.949121288933172,
+              "holdout_mean_loss": 7.888617982107205,
+              "holdout_family_interval": [
+                7.375495006400815,
+                8.393106024401938
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.822371468231925
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_late__level3_calibset256",
+              "rmse": 0.19087097514569812,
+              "audit_mean_loss": 9.953671225871211,
+              "holdout_mean_loss": 7.894817561919806,
+              "holdout_family_interval": [
+                7.383276032461336,
+                8.403835770909579
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 7.828571048044527
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level3_calibset256",
+              "rmse": 0.06418316950967101,
+              "audit_mean_loss": 0.08488422607368618,
+              "holdout_mean_loss": 0.06624651387528013,
+              "holdout_family_interval": [
+                0.054303985597511636,
+                0.07958097403088611
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level3_calibset256",
+              "rmse": 0.06418316950967101,
+              "audit_mean_loss": 0.08488422607368618,
+              "holdout_mean_loss": 0.06624651387528013,
+              "holdout_family_interval": [
+                0.054303985597511636,
+                0.07958097403088611
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609202__fixed_random__level3_calibset256",
+              "rmse": 0.06418316950967101,
+              "audit_mean_loss": 0.08488422607368618,
+              "holdout_mean_loss": 0.06624651387528013,
+              "holdout_family_interval": [
+                0.054303985597511636,
+                0.07958097403088611
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0291018395039288
+            },
+            "minimum_audit_loss": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level0_calibset256",
+              "rmse": 0.09335766702544615,
+              "audit_mean_loss": 0.02643269300987903,
+              "holdout_mean_loss": 0.037144674371351334,
+              "holdout_family_interval": [
+                0.01812019633352148,
+                0.057794500508534755
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609202__phase_early__level0_calibset256",
+              "rmse": 0.09335766702544615,
+              "audit_mean_loss": 0.02643269300987903,
+              "holdout_mean_loss": 0.037144674371351334,
+              "holdout_family_interval": [
+                0.01812019633352148,
+                0.057794500508534755
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            14,
+            8
+          ],
+          "mean_loss_difference": 0.11005426847122765,
+          "family_interval": [
+            0.09241854698151704,
+            0.12659250794889468
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            14,
+            14
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            9
+          ],
+          "mean_loss_difference": -0.0021490690246367505,
+          "family_interval": [
+            -0.00800443574917316,
+            0.0034496678256313736
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            8
+          ],
+          "mean_loss_difference": 0.029101839503928827,
+          "family_interval": [
+            0.012814375829947796,
+            0.04427612891700693
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "4f5e0fae85ba02b98a0b59c510db5fabff8c0f6564ea8993f7685b3c96decf11"
+    },
+    {
+      "policy": "seed202609203",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level0_calibset256",
+              "rmse": 0.06975476971370059,
+              "audit_mean_loss": 0.08081447010752128,
+              "holdout_mean_loss": 0.06299242426007658,
+              "holdout_family_interval": [
+                0.049719133961085335,
+                0.07662254960435497
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level0_calibset256",
+              "rmse": 0.06975476971370059,
+              "audit_mean_loss": 0.08081447010752128,
+              "holdout_mean_loss": 0.06299242426007658,
+              "holdout_family_interval": [
+                0.049719133961085335,
+                0.07662254960435497
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609203__episode_head__level0_calibset256",
+              "rmse": 0.12356919920839111,
+              "audit_mean_loss": 0.27882387499285405,
+              "holdout_mean_loss": 0.23102570808709347,
+              "holdout_family_interval": [
+                0.19927687606494407,
+                0.26564154958845015
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.16803328382701688
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609203__episode_tail__level0_calibset256",
+              "rmse": 0.08306692699332391,
+              "audit_mean_loss": 0.16052330549070806,
+              "holdout_mean_loss": 0.13660068732449107,
+              "holdout_family_interval": [
+                0.1157740943751923,
+                0.16709905856953855
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0736082630644145
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level0_calibset256",
+              "rmse": 0.06975476971370059,
+              "audit_mean_loss": 0.08081447010752128,
+              "holdout_mean_loss": 0.06299242426007658,
+              "holdout_family_interval": [
+                0.049719133961085335,
+                0.07662254960435497
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609203__odd_episodes__level0_calibset256",
+              "rmse": 0.12749070235995452,
+              "audit_mean_loss": 0.20582609294213758,
+              "holdout_mean_loss": 0.13641590235788562,
+              "holdout_family_interval": [
+                0.11082052697572985,
+                0.16526887487440584
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07342347809780904
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_early__level0_calibset256",
+              "rmse": 0.08643509495580738,
+              "audit_mean_loss": 0.10916207681851736,
+              "holdout_mean_loss": 0.11756389303584797,
+              "holdout_family_interval": [
+                0.10018533231323995,
+                0.135635871745139
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.05457146877577139
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_middle__level0_calibset256",
+              "rmse": 0.2236393320619673,
+              "audit_mean_loss": 20.67685804356701,
+              "holdout_mean_loss": 20.955455135802985,
+              "holdout_family_interval": [
+                19.810733602328845,
+                22.105211139104956
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 20.89246271154291
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_late__level0_calibset256",
+              "rmse": 0.21959902175527266,
+              "audit_mean_loss": 20.677429972484497,
+              "holdout_mean_loss": 20.964083546025037,
+              "holdout_family_interval": [
+                19.80636863769307,
+                22.10621364330007
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 20.90109112176496
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609203__fixed_random__level0_calibset256",
+              "rmse": 0.07594168777552637,
+              "audit_mean_loss": 0.16273385164648477,
+              "holdout_mean_loss": 0.15149455117122734,
+              "holdout_family_interval": [
+                0.1365919941696612,
+                0.16614889382194992
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.08850212691115077
+            },
+            "holdout_oracle": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level0_calibset256",
+              "rmse": 0.06975476971370059,
+              "audit_mean_loss": 0.08081447010752128,
+              "holdout_mean_loss": 0.06299242426007658,
+              "holdout_family_interval": [
+                0.049719133961085335,
+                0.07662254960435497
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_early__level3_calibset256",
+              "rmse": 0.06002374465504153,
+              "audit_mean_loss": 0.03804749525590359,
+              "holdout_mean_loss": 0.054233141277753735,
+              "holdout_family_interval": [
+                0.04124464789602871,
+                0.06673514555679685
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.00615638656825767
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level3_calibset256",
+              "rmse": 0.07455011017042382,
+              "audit_mean_loss": 0.036439236526155216,
+              "holdout_mean_loss": 0.048076754709496065,
+              "holdout_family_interval": [
+                0.03118530392881746,
+                0.06586020134508316
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609203__episode_head__level3_calibset256",
+              "rmse": 0.11798745148255511,
+              "audit_mean_loss": 0.1689799429217514,
+              "holdout_mean_loss": 0.10341176453896,
+              "holdout_family_interval": [
+                0.07104904389418769,
+                0.13812008527357147
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.05533500982946394
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609203__episode_tail__level3_calibset256",
+              "rmse": 0.0791203661715279,
+              "audit_mean_loss": 0.15676161365120647,
+              "holdout_mean_loss": 0.08259327786600744,
+              "holdout_family_interval": [
+                0.058962730755988055,
+                0.11085755853720963
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.034516523156511374
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level3_calibset256",
+              "rmse": 0.07455011017042382,
+              "audit_mean_loss": 0.036439236526155216,
+              "holdout_mean_loss": 0.048076754709496065,
+              "holdout_family_interval": [
+                0.03118530392881746,
+                0.06586020134508316
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609203__odd_episodes__level3_calibset256",
+              "rmse": 0.06567026176139679,
+              "audit_mean_loss": 0.1036532773099077,
+              "holdout_mean_loss": 0.08408307701625589,
+              "holdout_family_interval": [
+                0.06609065282819937,
+                0.10355866710733222
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.036006322306759826
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_early__level3_calibset256",
+              "rmse": 0.06002374465504153,
+              "audit_mean_loss": 0.03804749525590359,
+              "holdout_mean_loss": 0.054233141277753735,
+              "holdout_family_interval": [
+                0.04124464789602871,
+                0.06673514555679685
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.00615638656825767
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_middle__level3_calibset256",
+              "rmse": 0.21163813195302017,
+              "audit_mean_loss": 20.424343513065107,
+              "holdout_mean_loss": 20.943073979487504,
+              "holdout_family_interval": [
+                19.83993595036311,
+                22.058376704484367
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 20.89499722477801
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_late__level3_calibset256",
+              "rmse": 0.21165159178592316,
+              "audit_mean_loss": 20.447707403600983,
+              "holdout_mean_loss": 20.99691829021777,
+              "holdout_family_interval": [
+                19.886593173493914,
+                22.119647753396343
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 20.948841535508276
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609203__fixed_random__level3_calibset256",
+              "rmse": 0.06198049284005981,
+              "audit_mean_loss": 0.04571293022817757,
+              "holdout_mean_loss": 0.05169374461058682,
+              "holdout_family_interval": [
+                0.03955893374685666,
+                0.06371836205953468
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0036169899010907516
+            },
+            "holdout_oracle": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level3_calibset256",
+              "rmse": 0.07455011017042382,
+              "audit_mean_loss": 0.036439236526155216,
+              "holdout_mean_loss": 0.048076754709496065,
+              "holdout_family_interval": [
+                0.03118530392881746,
+                0.06586020134508316
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609203__phase_early__level3_calibset256",
+              "rmse": 0.06002374465504153,
+              "audit_mean_loss": 0.03804749525590359,
+              "holdout_mean_loss": 0.054233141277753735,
+              "holdout_family_interval": [
+                0.04124464789602871,
+                0.06673514555679685
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.00615638656825767
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level3_calibset256",
+              "rmse": 0.07455011017042382,
+              "audit_mean_loss": 0.036439236526155216,
+              "holdout_mean_loss": 0.048076754709496065,
+              "holdout_family_interval": [
+                0.03118530392881746,
+                0.06586020134508316
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609203__even_episodes__level3_calibset256",
+              "rmse": 0.07455011017042382,
+              "audit_mean_loss": 0.036439236526155216,
+              "holdout_mean_loss": 0.048076754709496065,
+              "holdout_family_interval": [
+                0.03118530392881746,
+                0.06586020134508316
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            4,
+            4
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            4,
+            14
+          ],
+          "mean_loss_difference": -0.08850212691115075,
+          "family_interval": [
+            -0.10089258867572316,
+            -0.07622404321883182
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            5
+          ],
+          "mean_loss_difference": 0.006156386568257602,
+          "family_interval": [
+            -0.004180037779659206,
+            0.016299775157045567
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            9,
+            15
+          ],
+          "mean_loss_difference": 0.0025393966671669,
+          "family_interval": [
+            -0.002123230369884593,
+            0.007380386157895154
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            5
+          ],
+          "mean_loss_difference": 0.006156386568257602,
+          "family_interval": [
+            -0.004180037779659206,
+            0.016299775157045567
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "f7f7c4787c0b5d98d2ca7e926c9023fa73900558d17e1cf706be746af725f9ed"
+    },
+    {
+      "policy": "seed202609204",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level0_calibset256",
+              "rmse": 0.07934294517541073,
+              "audit_mean_loss": 0.04945628283211832,
+              "holdout_mean_loss": 0.05183052078681984,
+              "holdout_family_interval": [
+                0.01822821726908601,
+                0.09867937093480757
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level0_calibset256",
+              "rmse": 0.07970233016886649,
+              "audit_mean_loss": 0.04728496857123773,
+              "holdout_mean_loss": 0.07608244535945007,
+              "holdout_family_interval": [
+                0.03777015290632673,
+                0.13156561829554286
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.024251924572630222
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609204__episode_head__level0_calibset256",
+              "rmse": 0.07938305726646776,
+              "audit_mean_loss": 0.05611594918772454,
+              "holdout_mean_loss": 0.06069629756174199,
+              "holdout_family_interval": [
+                0.03389152268417755,
+                0.09863414833937821
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008865776774922146
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609204__episode_tail__level0_calibset256",
+              "rmse": 0.07962243157678549,
+              "audit_mean_loss": 0.22022596767143043,
+              "holdout_mean_loss": 0.3224404310542464,
+              "holdout_family_interval": [
+                0.21301642098515502,
+                0.44968175997237825
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.2706099102674266
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609204__even_episodes__level0_calibset256",
+              "rmse": 0.09283833871759023,
+              "audit_mean_loss": 0.07111376031601303,
+              "holdout_mean_loss": 0.08127118495956959,
+              "holdout_family_interval": [
+                0.042410835958198556,
+                0.13524354040372846
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.029440664172749743
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609204__odd_episodes__level0_calibset256",
+              "rmse": 0.08764589065364826,
+              "audit_mean_loss": 0.21124572900426503,
+              "holdout_mean_loss": 0.32080994869886253,
+              "holdout_family_interval": [
+                0.20220122372306862,
+                0.45904243395123057
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.2689794279120427
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level0_calibset256",
+              "rmse": 0.07934294517541073,
+              "audit_mean_loss": 0.04945628283211832,
+              "holdout_mean_loss": 0.05183052078681984,
+              "holdout_family_interval": [
+                0.01822821726908601,
+                0.09867937093480757
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_middle__level0_calibset256",
+              "rmse": 0.1742649946443998,
+              "audit_mean_loss": 9.801532651706175,
+              "holdout_mean_loss": 9.858825283972264,
+              "holdout_family_interval": [
+                9.141825134211167,
+                10.539686063602463
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 9.806994763185443
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_late__level0_calibset256",
+              "rmse": 0.17450942844641365,
+              "audit_mean_loss": 9.80253935851042,
+              "holdout_mean_loss": 9.860751574463334,
+              "holdout_family_interval": [
+                9.150191155038382,
+                10.540901883095426
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 9.808921053676514
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level0_calibset256",
+              "rmse": 0.07970233016886649,
+              "audit_mean_loss": 0.04728496857123773,
+              "holdout_mean_loss": 0.07608244535945007,
+              "holdout_family_interval": [
+                0.03777015290632673,
+                0.13156561829554286
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.024251924572630222
+            },
+            "holdout_oracle": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level0_calibset256",
+              "rmse": 0.07934294517541073,
+              "audit_mean_loss": 0.04945628283211832,
+              "holdout_mean_loss": 0.05183052078681984,
+              "holdout_family_interval": [
+                0.01822821726908601,
+                0.09867937093480757
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level3_calibset256",
+              "rmse": 0.07173045829925348,
+              "audit_mean_loss": 0.033219450039476295,
+              "holdout_mean_loss": 0.048061941604242216,
+              "holdout_family_interval": [
+                0.015140333775375466,
+                0.09584899831438269
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008272696645825535
+            },
+            "minimum_audit_loss": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level3_calibset256",
+              "rmse": 0.07173045829925348,
+              "audit_mean_loss": 0.033219450039476295,
+              "holdout_mean_loss": 0.048061941604242216,
+              "holdout_family_interval": [
+                0.015140333775375466,
+                0.09584899831438269
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008272696645825535
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609204__episode_head__level3_calibset256",
+              "rmse": 0.08550183737261782,
+              "audit_mean_loss": 0.055300253163962365,
+              "holdout_mean_loss": 0.044442947313821465,
+              "holdout_family_interval": [
+                0.007741993065311214,
+                0.09378774534153143
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.004653702355404785
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609204__episode_tail__level3_calibset256",
+              "rmse": 0.086008979745306,
+              "audit_mean_loss": 0.170492649196466,
+              "holdout_mean_loss": 0.2502246116044563,
+              "holdout_family_interval": [
+                0.16671592092162654,
+                0.3443807690923533
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.21043536664603962
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609204__even_episodes__level3_calibset256",
+              "rmse": 0.08881525354885376,
+              "audit_mean_loss": 0.060764977858057664,
+              "holdout_mean_loss": 0.05798673909100955,
+              "holdout_family_interval": [
+                0.02031605309567655,
+                0.1103523649791063
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.01819749413259287
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609204__odd_episodes__level3_calibset256",
+              "rmse": 0.0867011228051275,
+              "audit_mean_loss": 0.15333463075838127,
+              "holdout_mean_loss": 0.2116126108669763,
+              "holdout_family_interval": [
+                0.1399053800348859,
+                0.2987041836119335
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.17182336590855962
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level3_calibset256",
+              "rmse": 0.07199544218920427,
+              "audit_mean_loss": 0.033857437423810796,
+              "holdout_mean_loss": 0.03978924495841668,
+              "holdout_family_interval": [
+                0.008636641488791792,
+                0.08415039730745096
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_middle__level3_calibset256",
+              "rmse": 0.17446344723209228,
+              "audit_mean_loss": 9.785340294509101,
+              "holdout_mean_loss": 9.722825956794368,
+              "holdout_family_interval": [
+                9.002819531389719,
+                10.399335454635994
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 9.683036711835951
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_late__level3_calibset256",
+              "rmse": 0.17435264879841364,
+              "audit_mean_loss": 9.782241623632592,
+              "holdout_mean_loss": 9.737767839593063,
+              "holdout_family_interval": [
+                9.018000834066521,
+                10.412743337251472
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 9.697978594634646
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level3_calibset256",
+              "rmse": 0.07173045829925348,
+              "audit_mean_loss": 0.033219450039476295,
+              "holdout_mean_loss": 0.048061941604242216,
+              "holdout_family_interval": [
+                0.015140333775375466,
+                0.09584899831438269
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008272696645825535
+            },
+            "holdout_oracle": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level3_calibset256",
+              "rmse": 0.07199544218920427,
+              "audit_mean_loss": 0.033857437423810796,
+              "holdout_mean_loss": 0.03978924495841668,
+              "holdout_family_interval": [
+                0.008636641488791792,
+                0.08415039730745096
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level3_calibset256",
+              "rmse": 0.07173045829925348,
+              "audit_mean_loss": 0.033219450039476295,
+              "holdout_mean_loss": 0.048061941604242216,
+              "holdout_family_interval": [
+                0.015140333775375466,
+                0.09584899831438269
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008272696645825535
+            },
+            "minimum_audit_loss": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609204__fixed_random__level3_calibset256",
+              "rmse": 0.07173045829925348,
+              "audit_mean_loss": 0.033219450039476295,
+              "holdout_mean_loss": 0.048061941604242216,
+              "holdout_family_interval": [
+                0.015140333775375466,
+                0.09584899831438269
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.008272696645825535
+            },
+            "holdout_oracle": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609204__phase_early__level3_calibset256",
+              "rmse": 0.07199544218920427,
+              "audit_mean_loss": 0.033857437423810796,
+              "holdout_mean_loss": 0.03978924495841668,
+              "holdout_family_interval": [
+                0.008636641488791792,
+                0.08415039730745096
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            8,
+            14
+          ],
+          "mean_loss_difference": -0.02425192457263014,
+          "family_interval": [
+            -0.038113202692152466,
+            -0.010951939990522588
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            8,
+            14
+          ],
+          "mean_loss_difference": -0.02425192457263014,
+          "family_interval": [
+            -0.038113202692152466,
+            -0.010951939990522588
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "f32e12f8777bec516bb66d6cbf04b8325eb1259d34cc64c6d231bdd4c7127c0e"
+    },
+    {
+      "policy": "seed202609205",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609205__fixed_random__level0_calibset256",
+              "rmse": 0.0569878482665981,
+              "audit_mean_loss": 0.011054230812673324,
+              "holdout_mean_loss": 0.0816493384639894,
+              "holdout_family_interval": [
+                0.022162242430073816,
+                0.15710519586634444
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07202484370495897
+            },
+            "minimum_audit_loss": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level0_calibset256",
+              "rmse": 0.06623632621075642,
+              "audit_mean_loss": -0.006314615626185162,
+              "holdout_mean_loss": 0.009624494759030435,
+              "holdout_family_interval": [
+                -0.025647757181755756,
+                0.05327615322053716
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_head__level0_calibset256",
+              "rmse": 0.07277485840760034,
+              "audit_mean_loss": 0.048374392957172545,
+              "holdout_mean_loss": 0.1428796961251814,
+              "holdout_family_interval": [
+                0.07366504524064768,
+                0.2235176028509171
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.13325520136615096
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level0_calibset256",
+              "rmse": 0.06623632621075642,
+              "audit_mean_loss": -0.006314615626185162,
+              "holdout_mean_loss": 0.009624494759030435,
+              "holdout_family_interval": [
+                -0.025647757181755756,
+                0.05327615322053716
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609205__even_episodes__level0_calibset256",
+              "rmse": 0.08514550963325479,
+              "audit_mean_loss": 0.03763985311724394,
+              "holdout_mean_loss": 0.07769905833218448,
+              "holdout_family_interval": [
+                0.010636884059740533,
+                0.16471758797531066
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.06807456357315404
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609205__odd_episodes__level0_calibset256",
+              "rmse": 0.0725839604050717,
+              "audit_mean_loss": 0.04417059531661609,
+              "holdout_mean_loss": 0.08230492939471157,
+              "holdout_family_interval": [
+                0.03509752326993189,
+                0.1425156781934546
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07268043463568113
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_early__level0_calibset256",
+              "rmse": 0.05978925890368516,
+              "audit_mean_loss": -0.0032792108538399374,
+              "holdout_mean_loss": 0.05420916209832411,
+              "holdout_family_interval": [
+                0.001795473477664771,
+                0.12161978444244333
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.04458466733929368
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_middle__level0_calibset256",
+              "rmse": 0.20666293133675953,
+              "audit_mean_loss": 12.975268747536349,
+              "holdout_mean_loss": 13.969481036703137,
+              "holdout_family_interval": [
+                13.181235616187713,
+                14.764873817948153
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 13.959856541944106
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_late__level0_calibset256",
+              "rmse": 0.2033242594355897,
+              "audit_mean_loss": 12.96932225206799,
+              "holdout_mean_loss": 13.989524921456908,
+              "holdout_family_interval": [
+                13.199290493216646,
+                14.783797133423507
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 13.979900426697878
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609205__fixed_random__level0_calibset256",
+              "rmse": 0.0569878482665981,
+              "audit_mean_loss": 0.011054230812673324,
+              "holdout_mean_loss": 0.0816493384639894,
+              "holdout_family_interval": [
+                0.022162242430073816,
+                0.15710519586634444
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07202484370495897
+            },
+            "holdout_oracle": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level0_calibset256",
+              "rmse": 0.06623632621075642,
+              "audit_mean_loss": -0.006314615626185162,
+              "holdout_mean_loss": 0.009624494759030435,
+              "holdout_family_interval": [
+                -0.025647757181755756,
+                0.05327615322053716
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_early__level3_calibset256",
+              "rmse": 0.05375099419332989,
+              "audit_mean_loss": 0.0532156323367771,
+              "holdout_mean_loss": 0.13341705967803894,
+              "holdout_family_interval": [
+                0.06484041665777777,
+                0.21917782839889802
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.05413897816464534
+            },
+            "minimum_audit_loss": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level3_calibset256",
+              "rmse": 0.07391388804101097,
+              "audit_mean_loss": 0.04145963408747544,
+              "holdout_mean_loss": 0.07927808151339359,
+              "holdout_family_interval": [
+                0.03170128885976822,
+                0.13757997087693472
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_head__level3_calibset256",
+              "rmse": 0.069172918615623,
+              "audit_mean_loss": 0.05168520683025748,
+              "holdout_mean_loss": 0.1602235008579192,
+              "holdout_family_interval": [
+                0.08625560725658835,
+                0.24972811894651392
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.08094541934452561
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level3_calibset256",
+              "rmse": 0.07391388804101097,
+              "audit_mean_loss": 0.04145963408747544,
+              "holdout_mean_loss": 0.07927808151339359,
+              "holdout_family_interval": [
+                0.03170128885976822,
+                0.13757997087693472
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609205__even_episodes__level3_calibset256",
+              "rmse": 0.07179465121921963,
+              "audit_mean_loss": 0.06146938972988898,
+              "holdout_mean_loss": 0.20524589004430321,
+              "holdout_family_interval": [
+                0.10505259974185127,
+                0.3310728407123289
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.1259678085309096
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609205__odd_episodes__level3_calibset256",
+              "rmse": 0.07286242545694709,
+              "audit_mean_loss": 0.06749739835420707,
+              "holdout_mean_loss": 0.10288619948965871,
+              "holdout_family_interval": [
+                0.05408302623246876,
+                0.1651904966241271
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.023608117976265122
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_early__level3_calibset256",
+              "rmse": 0.05375099419332989,
+              "audit_mean_loss": 0.0532156323367771,
+              "holdout_mean_loss": 0.13341705967803894,
+              "holdout_family_interval": [
+                0.06484041665777777,
+                0.21917782839889802
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.05413897816464534
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_middle__level3_calibset256",
+              "rmse": 0.20195916726070864,
+              "audit_mean_loss": 13.556177007420692,
+              "holdout_mean_loss": 14.199128961478605,
+              "holdout_family_interval": [
+                13.42769774219276,
+                14.980588033137428
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 14.119850879965211
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_late__level3_calibset256",
+              "rmse": 0.2014664310874604,
+              "audit_mean_loss": 13.820131337437294,
+              "holdout_mean_loss": 14.24794984510668,
+              "holdout_family_interval": [
+                13.483148275499634,
+                15.027853285832505
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 14.168671763593286
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609205__fixed_random__level3_calibset256",
+              "rmse": 0.05387574373972028,
+              "audit_mean_loss": 0.04344545753140765,
+              "holdout_mean_loss": 0.13794137174483548,
+              "holdout_family_interval": [
+                0.06448614905272851,
+                0.2328357495262838
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.058663290231441886
+            },
+            "holdout_oracle": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level3_calibset256",
+              "rmse": 0.07391388804101097,
+              "audit_mean_loss": 0.04145963408747544,
+              "holdout_mean_loss": 0.07927808151339359,
+              "holdout_family_interval": [
+                0.03170128885976822,
+                0.13757997087693472
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609205__phase_early__level3_calibset256",
+              "rmse": 0.05375099419332989,
+              "audit_mean_loss": 0.0532156323367771,
+              "holdout_mean_loss": 0.13341705967803894,
+              "holdout_family_interval": [
+                0.06484041665777777,
+                0.21917782839889802
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.1237925649190085
+            },
+            "minimum_audit_loss": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level0_calibset256",
+              "rmse": 0.06623632621075642,
+              "audit_mean_loss": -0.006314615626185162,
+              "holdout_mean_loss": 0.009624494759030435,
+              "holdout_family_interval": [
+                -0.025647757181755756,
+                0.05327615322053716
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609205__episode_tail__level0_calibset256",
+              "rmse": 0.06623632621075642,
+              "audit_mean_loss": -0.006314615626185162,
+              "holdout_mean_loss": 0.009624494759030435,
+              "holdout_family_interval": [
+                -0.025647757181755756,
+                0.05327615322053716
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            14,
+            2
+          ],
+          "mean_loss_difference": 0.07202484370495886,
+          "family_interval": [
+            0.04434913938401344,
+            0.10485308243410318
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            14,
+            14
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            3
+          ],
+          "mean_loss_difference": 0.05413897816464537,
+          "family_interval": [
+            0.02866283199072266,
+            0.08477682299195666
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            9,
+            15
+          ],
+          "mean_loss_difference": -0.00452431206679649,
+          "family_interval": [
+            -0.01846223536136407,
+            0.008659702264220566
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            2
+          ],
+          "mean_loss_difference": 0.12379256491900859,
+          "family_interval": [
+            0.08827849379401481,
+            0.16727041869740333
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "ff81a54e48cf87416e26117b059ad673e3c66aaedcc52d6acfb9b4335a4d09e8"
+    },
+    {
+      "policy": "seed202609206",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609206__episode_tail__level0_calibset256",
+              "rmse": 0.08291493785790797,
+              "audit_mean_loss": 0.13916729645109296,
+              "holdout_mean_loss": 0.1196403189077793,
+              "holdout_family_interval": [
+                0.08722156584322524,
+                0.16097237890147947
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.14752608280694665
+            },
+            "minimum_audit_loss": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level0_calibset256",
+              "rmse": 0.10200681832883304,
+              "audit_mean_loss": 0.009305963655501926,
+              "holdout_mean_loss": -0.027885763899167342,
+              "holdout_family_interval": [
+                -0.0528727055660055,
+                0.003302366413362358
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609206__episode_head__level0_calibset256",
+              "rmse": 0.11220990501204946,
+              "audit_mean_loss": 0.762334984513785,
+              "holdout_mean_loss": 0.5008769718628184,
+              "holdout_family_interval": [
+                0.4002547437437471,
+                0.6184803657499115
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.5287627357619857
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609206__episode_tail__level0_calibset256",
+              "rmse": 0.08291493785790797,
+              "audit_mean_loss": 0.13916729645109296,
+              "holdout_mean_loss": 0.1196403189077793,
+              "holdout_family_interval": [
+                0.08722156584322524,
+                0.16097237890147947
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.14752608280694665
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level0_calibset256",
+              "rmse": 0.10200681832883304,
+              "audit_mean_loss": 0.009305963655501926,
+              "holdout_mean_loss": -0.027885763899167342,
+              "holdout_family_interval": [
+                -0.0528727055660055,
+                0.003302366413362358
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609206__odd_episodes__level0_calibset256",
+              "rmse": 0.08668569337236408,
+              "audit_mean_loss": 0.08769884036898937,
+              "holdout_mean_loss": 0.05433234745796079,
+              "holdout_family_interval": [
+                0.02460951317700715,
+                0.09334238591543285
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.08221811135712813
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_early__level0_calibset256",
+              "rmse": 0.17827492538209158,
+              "audit_mean_loss": 0.023746813215167265,
+              "holdout_mean_loss": 0.017294863403985058,
+              "holdout_family_interval": [
+                -0.015945608218446587,
+                0.04973031460648337
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0451806273031524
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_middle__level0_calibset256",
+              "rmse": 0.13278397823364865,
+              "audit_mean_loss": 0.4741895585014459,
+              "holdout_mean_loss": 0.47264607696717936,
+              "holdout_family_interval": [
+                0.41902234047099024,
+                0.5280097814510605
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.5005318408663467
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_late__level0_calibset256",
+              "rmse": 0.1340780326772015,
+              "audit_mean_loss": 0.47635900992535446,
+              "holdout_mean_loss": 0.4712237766163016,
+              "holdout_family_interval": [
+                0.41768781257332865,
+                0.5260003227815426
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.49910954051546896
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609206__fixed_random__level0_calibset256",
+              "rmse": 0.14653481090114284,
+              "audit_mean_loss": 0.293906062363354,
+              "holdout_mean_loss": 0.19246093542847623,
+              "holdout_family_interval": [
+                0.15708815091872932,
+                0.23802242770322124
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.22034669932764356
+            },
+            "holdout_oracle": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level0_calibset256",
+              "rmse": 0.10200681832883304,
+              "audit_mean_loss": 0.009305963655501926,
+              "holdout_mean_loss": -0.027885763899167342,
+              "holdout_family_interval": [
+                -0.0528727055660055,
+                0.003302366413362358
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_early__level3_calibset256",
+              "rmse": 0.06715147840361724,
+              "audit_mean_loss": 0.16330156806508772,
+              "holdout_mean_loss": 0.10700610300834337,
+              "holdout_family_interval": [
+                0.0883370817627041,
+                0.1314141078862242
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0741543011237484
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level3_calibset256",
+              "rmse": 0.08639101131868498,
+              "audit_mean_loss": 0.07600680288290562,
+              "holdout_mean_loss": 0.03285180188459497,
+              "holdout_family_interval": [
+                -0.008520213761217012,
+                0.0885287921783689
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609206__episode_head__level3_calibset256",
+              "rmse": 0.07986384666533812,
+              "audit_mean_loss": 0.29035695508321424,
+              "holdout_mean_loss": 0.1541202959152699,
+              "holdout_family_interval": [
+                0.10382460057033593,
+                0.21115171953334066
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.12126849403067494
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609206__episode_tail__level3_calibset256",
+              "rmse": 0.07874786543053276,
+              "audit_mean_loss": 0.09142927871102068,
+              "holdout_mean_loss": 0.04051198650617691,
+              "holdout_family_interval": [
+                0.021308820809579198,
+                0.06267087316128958
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.007660184621581946
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level3_calibset256",
+              "rmse": 0.08639101131868498,
+              "audit_mean_loss": 0.07600680288290562,
+              "holdout_mean_loss": 0.03285180188459497,
+              "holdout_family_interval": [
+                -0.008520213761217012,
+                0.0885287921783689
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609206__odd_episodes__level3_calibset256",
+              "rmse": 0.07761045734959704,
+              "audit_mean_loss": 0.16508777796599516,
+              "holdout_mean_loss": 0.10807470820083978,
+              "holdout_family_interval": [
+                0.08687208911023175,
+                0.13412352222532548
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07522290631624481
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_early__level3_calibset256",
+              "rmse": 0.06715147840361724,
+              "audit_mean_loss": 0.16330156806508772,
+              "holdout_mean_loss": 0.10700610300834337,
+              "holdout_family_interval": [
+                0.0883370817627041,
+                0.1314141078862242
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0741543011237484
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_middle__level3_calibset256",
+              "rmse": 0.13519217268959696,
+              "audit_mean_loss": 0.5608602289602587,
+              "holdout_mean_loss": 0.5589418550468062,
+              "holdout_family_interval": [
+                0.5054494902170993,
+                0.614434849422401
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.5260900531622112
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_late__level3_calibset256",
+              "rmse": 0.13511224671049948,
+              "audit_mean_loss": 0.5624472911905741,
+              "holdout_mean_loss": 0.5596955495090732,
+              "holdout_family_interval": [
+                0.5059892673067712,
+                0.6152722219044896
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.5268437476244783
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609206__fixed_random__level3_calibset256",
+              "rmse": 0.07009849293334769,
+              "audit_mean_loss": 0.15102994677244347,
+              "holdout_mean_loss": 0.10966819788422817,
+              "holdout_family_interval": [
+                0.09415728356163658,
+                0.12843662162483951
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0768163959996332
+            },
+            "holdout_oracle": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level3_calibset256",
+              "rmse": 0.08639101131868498,
+              "audit_mean_loss": 0.07600680288290562,
+              "holdout_mean_loss": 0.03285180188459497,
+              "holdout_family_interval": [
+                -0.008520213761217012,
+                0.0885287921783689
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609206__phase_early__level3_calibset256",
+              "rmse": 0.06715147840361724,
+              "audit_mean_loss": 0.16330156806508772,
+              "holdout_mean_loss": 0.10700610300834337,
+              "holdout_family_interval": [
+                0.0883370817627041,
+                0.1314141078862242
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.1348918669075107
+            },
+            "minimum_audit_loss": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level0_calibset256",
+              "rmse": 0.10200681832883304,
+              "audit_mean_loss": 0.009305963655501926,
+              "holdout_mean_loss": -0.027885763899167342,
+              "holdout_family_interval": [
+                -0.0528727055660055,
+                0.003302366413362358
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609206__even_episodes__level0_calibset256",
+              "rmse": 0.10200681832883304,
+              "audit_mean_loss": 0.009305963655501926,
+              "holdout_mean_loss": -0.027885763899167342,
+              "holdout_family_interval": [
+                -0.0528727055660055,
+                0.003302366413362358
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            2,
+            4
+          ],
+          "mean_loss_difference": 0.14752608280694657,
+          "family_interval": [
+            0.12264231671121636,
+            0.17403732703904107
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            2,
+            14
+          ],
+          "mean_loss_difference": -0.07282061652069705,
+          "family_interval": [
+            -0.09790670161424629,
+            -0.0496248301881857
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            5
+          ],
+          "mean_loss_difference": 0.0741543011237484,
+          "family_interval": [
+            0.0368883600485266,
+            0.10548796135322946
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            9,
+            15
+          ],
+          "mean_loss_difference": -0.0026620948758849195,
+          "family_interval": [
+            -0.009211878547103135,
+            0.005184264932680344
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            4
+          ],
+          "mean_loss_difference": 0.13489186690751073,
+          "family_interval": [
+            0.11412636984100036,
+            0.15491336732324706
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "879e2527b891c5bed0f1eee0e18a0e3d23d670a3d6fd5e27ab30407e5158376b"
+    },
+    {
+      "policy": "seed202609207",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609207__episode_head__level0_calibset256",
+              "rmse": 0.13143905109418638,
+              "audit_mean_loss": 1.0553093775219318,
+              "holdout_mean_loss": 1.0188261904631306,
+              "holdout_family_interval": [
+                0.8407004466005774,
+                1.201117772655076
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.9147264190001227
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609207__episode_tail__level0_calibset256",
+              "rmse": 0.11384600860082558,
+              "audit_mean_loss": 0.48171687091712817,
+              "holdout_mean_loss": 0.43810556757939434,
+              "holdout_family_interval": [
+                0.3776922708904444,
+                0.5045767580443189
+              ],
+              "holdout_status": "unresolved",
+              "oracle_regret_point": 0.33400579611638653
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609207__even_episodes__level0_calibset256",
+              "rmse": 0.07787675785428609,
+              "audit_mean_loss": 0.2792890113983056,
+              "holdout_mean_loss": 0.2478248323581495,
+              "holdout_family_interval": [
+                0.18738439578709115,
+                0.31415043387600033
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.1437250608951417
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609207__odd_episodes__level0_calibset256",
+              "rmse": 0.07503338577833986,
+              "audit_mean_loss": 0.206164340557785,
+              "holdout_mean_loss": 0.20957962575576342,
+              "holdout_family_interval": [
+                0.1733442908727259,
+                0.2515797443832427
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.10547985429275561
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level0_calibset256",
+              "rmse": 0.08488490909903673,
+              "audit_mean_loss": 0.17435789971049018,
+              "holdout_mean_loss": 0.19454309384138951,
+              "holdout_family_interval": [
+                0.16018664615603584,
+                0.23334855400930063
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.09044332237838171
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_middle__level0_calibset256",
+              "rmse": 0.143772279507154,
+              "audit_mean_loss": 7.0896498141147895,
+              "holdout_mean_loss": 6.37810465284757,
+              "holdout_family_interval": [
+                5.347948836263,
+                7.4416606657260065
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 6.274004881384562
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_late__level0_calibset256",
+              "rmse": 0.14496213786190115,
+              "audit_mean_loss": 7.089699809445405,
+              "holdout_mean_loss": 6.429529626253126,
+              "holdout_family_interval": [
+                5.403151464903377,
+                7.499616898604133
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 6.325429854790118
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level3_calibset256",
+              "rmse": 0.05855343897695526,
+              "audit_mean_loss": 0.14426528920718928,
+              "holdout_mean_loss": 0.14545717863003804,
+              "holdout_family_interval": [
+                0.11072321426799006,
+                0.18507168220607198
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level3_calibset256",
+              "rmse": 0.05855343897695526,
+              "audit_mean_loss": 0.14426528920718928,
+              "holdout_mean_loss": 0.14545717863003804,
+              "holdout_family_interval": [
+                0.11072321426799006,
+                0.18507168220607198
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609207__episode_head__level3_calibset256",
+              "rmse": 0.09067113433037967,
+              "audit_mean_loss": 0.859072221450214,
+              "holdout_mean_loss": 0.8304796572105069,
+              "holdout_family_interval": [
+                0.6589444841699202,
+                1.00890148435431
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.6850224785804688
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609207__episode_tail__level3_calibset256",
+              "rmse": 0.07654351178351473,
+              "audit_mean_loss": 0.34855745961525975,
+              "holdout_mean_loss": 0.26793668594555176,
+              "holdout_family_interval": [
+                0.20643228128570315,
+                0.3354402610054163
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.12247950731551371
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609207__even_episodes__level3_calibset256",
+              "rmse": 0.07316155545956635,
+              "audit_mean_loss": 0.30305968410552364,
+              "holdout_mean_loss": 0.24283653239910583,
+              "holdout_family_interval": [
+                0.18255477035771045,
+                0.3103258099616839
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.09737935376906778
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609207__odd_episodes__level3_calibset256",
+              "rmse": 0.07352758175104508,
+              "audit_mean_loss": 0.195340279878111,
+              "holdout_mean_loss": 0.2069902038366066,
+              "holdout_family_interval": [
+                0.16848828634568844,
+                0.2500513780028453
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.06153302520656856
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level3_calibset256",
+              "rmse": 0.05855343897695526,
+              "audit_mean_loss": 0.14426528920718928,
+              "holdout_mean_loss": 0.14545717863003804,
+              "holdout_family_interval": [
+                0.11072321426799006,
+                0.18507168220607198
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_middle__level3_calibset256",
+              "rmse": 0.1297326027671501,
+              "audit_mean_loss": 6.961315970945422,
+              "holdout_mean_loss": 6.430263915080797,
+              "holdout_family_interval": [
+                5.3976538658234565,
+                7.534729565798161
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 6.284806736450759
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_late__level3_calibset256",
+              "rmse": 0.1295242352235637,
+              "audit_mean_loss": 6.956759648455081,
+              "holdout_mean_loss": 6.460924340067983,
+              "holdout_family_interval": [
+                5.42238777697102,
+                7.573026326648039
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 6.315467161437945
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level3_calibset256",
+              "rmse": 0.06376225837016095,
+              "audit_mean_loss": 0.16835681360301813,
+              "holdout_mean_loss": 0.17101500781340015,
+              "holdout_family_interval": [
+                0.13640166938067266,
+                0.21061422000883126
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.025557829183362107
+            },
+            "holdout_oracle": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level3_calibset256",
+              "rmse": 0.05855343897695526,
+              "audit_mean_loss": 0.14426528920718928,
+              "holdout_mean_loss": 0.14545717863003804,
+              "holdout_family_interval": [
+                0.11072321426799006,
+                0.18507168220607198
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609207__phase_early__level3_calibset256",
+              "rmse": 0.05855343897695526,
+              "audit_mean_loss": 0.14426528920718928,
+              "holdout_mean_loss": 0.14545717863003804,
+              "holdout_family_interval": [
+                0.11072321426799006,
+                0.18507168220607198
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.041357407167030236
+            },
+            "minimum_audit_loss": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "holdout_oracle": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609207__fixed_random__level0_calibset256",
+              "rmse": 0.06780982109454704,
+              "audit_mean_loss": 0.09351962223971533,
+              "holdout_mean_loss": 0.1040997714630078,
+              "holdout_family_interval": [
+                0.06951762879586852,
+                0.1434717072508973
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            14,
+            14
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            14,
+            14
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            9
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            9,
+            15
+          ],
+          "mean_loss_difference": -0.02555782918336226,
+          "family_interval": [
+            -0.02883934672683716,
+            -0.022398270719799735
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            9,
+            14
+          ],
+          "mean_loss_difference": 0.04135740716703008,
+          "family_interval": [
+            0.034750734635605816,
+            0.047884165485033346
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "b84ac4bb192e7c938c16b4c7f0c85efae062554b0460f8e48cb38cf313222088"
+    },
+    {
+      "policy": "seed202609208",
+      "scopes": [
+        {
+          "scope": "level_0",
+          "role": "primary",
+          "candidate_indices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level0_calibset256",
+              "rmse": 0.09753773960080638,
+              "audit_mean_loss": 0.12940671644054558,
+              "holdout_mean_loss": 0.06382908419211958,
+              "holdout_family_interval": [
+                0.03288206025562484,
+                0.10609717443800634
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "minimum_audit_loss": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level0_calibset256",
+              "rmse": 0.09753773960080638,
+              "audit_mean_loss": 0.12940671644054558,
+              "holdout_mean_loss": 0.06382908419211958,
+              "holdout_family_interval": [
+                0.03288206025562484,
+                0.10609717443800634
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:episode_head": {
+              "index": 0,
+              "exact_ties": 1,
+              "cell": "seed202609208__episode_head__level0_calibset256",
+              "rmse": 0.11680713352223233,
+              "audit_mean_loss": 0.22964845385663252,
+              "holdout_mean_loss": 0.2110296724809609,
+              "holdout_family_interval": [
+                0.18293264422204444,
+                0.2417206089687053
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.14720058828884133
+            },
+            "fixed:episode_tail": {
+              "index": 2,
+              "exact_ties": 1,
+              "cell": "seed202609208__episode_tail__level0_calibset256",
+              "rmse": 0.12734868021651588,
+              "audit_mean_loss": 0.8197518755302088,
+              "holdout_mean_loss": 0.7078545218552665,
+              "holdout_family_interval": [
+                0.5613155749354967,
+                0.8667051853556162
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.6440254376631469
+            },
+            "fixed:even_episodes": {
+              "index": 4,
+              "exact_ties": 1,
+              "cell": "seed202609208__even_episodes__level0_calibset256",
+              "rmse": 0.11435959660284024,
+              "audit_mean_loss": 0.17633151786677817,
+              "holdout_mean_loss": 0.13706300557211024,
+              "holdout_family_interval": [
+                0.11441516771463667,
+                0.16261962016410975
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07323392137999066
+            },
+            "fixed:odd_episodes": {
+              "index": 6,
+              "exact_ties": 1,
+              "cell": "seed202609208__odd_episodes__level0_calibset256",
+              "rmse": 0.09905768476863831,
+              "audit_mean_loss": 0.21037060580014827,
+              "holdout_mean_loss": 0.1636880658889607,
+              "holdout_family_interval": [
+                0.11652906327139369,
+                0.22119033629826512
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.09985898169684113
+            },
+            "fixed:phase_early": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level0_calibset256",
+              "rmse": 0.09753773960080638,
+              "audit_mean_loss": 0.12940671644054558,
+              "holdout_mean_loss": 0.06382908419211958,
+              "holdout_family_interval": [
+                0.03288206025562484,
+                0.10609717443800634
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 10,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_middle__level0_calibset256",
+              "rmse": 0.2284106347305392,
+              "audit_mean_loss": 18.462540966134544,
+              "holdout_mean_loss": 17.034631162648342,
+              "holdout_family_interval": [
+                16.084256594028002,
+                17.992628698950316
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 16.970802078456224
+            },
+            "fixed:phase_late": {
+              "index": 12,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_late__level0_calibset256",
+              "rmse": 0.25044272403244566,
+              "audit_mean_loss": 18.1277359280223,
+              "holdout_mean_loss": 16.943798227150694,
+              "holdout_family_interval": [
+                16.020129319431653,
+                17.901094980646707
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 16.879969142958576
+            },
+            "fixed:fixed_random": {
+              "index": 14,
+              "exact_ties": 1,
+              "cell": "seed202609208__fixed_random__level0_calibset256",
+              "rmse": 0.11780172125780086,
+              "audit_mean_loss": 0.23528178175670078,
+              "holdout_mean_loss": 0.15177301093851112,
+              "holdout_family_interval": [
+                0.12454603396093863,
+                0.18680901848636394
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.08794392674639154
+            },
+            "holdout_oracle": {
+              "index": 8,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level0_calibset256",
+              "rmse": 0.09753773960080638,
+              "audit_mean_loss": 0.12940671644054558,
+              "holdout_mean_loss": 0.06382908419211958,
+              "holdout_family_interval": [
+                0.03288206025562484,
+                0.10609717443800634
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "level_3",
+          "role": "primary",
+          "candidate_indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609208__fixed_random__level3_calibset256",
+              "rmse": 0.07020755556476461,
+              "audit_mean_loss": 0.11108566065779443,
+              "holdout_mean_loss": 0.04844990284940078,
+              "holdout_family_interval": [
+                0.03172020204421935,
+                0.06988916227711874
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.004522259461950055
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609208__even_episodes__level3_calibset256",
+              "rmse": 0.08058584806744953,
+              "audit_mean_loss": 0.04861122123046131,
+              "holdout_mean_loss": 0.0663826963743906,
+              "holdout_family_interval": [
+                0.047348233209543455,
+                0.09105906940675619
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.02245505298693988
+            },
+            "fixed:episode_head": {
+              "index": 1,
+              "exact_ties": 1,
+              "cell": "seed202609208__episode_head__level3_calibset256",
+              "rmse": 0.07993575572584583,
+              "audit_mean_loss": 0.15652717096498586,
+              "holdout_mean_loss": 0.11446591749777321,
+              "holdout_family_interval": [
+                0.08711946293666555,
+                0.14309573417460558
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.07053827411032249
+            },
+            "fixed:episode_tail": {
+              "index": 3,
+              "exact_ties": 1,
+              "cell": "seed202609208__episode_tail__level3_calibset256",
+              "rmse": 0.10857514446398953,
+              "audit_mean_loss": 0.793461629937758,
+              "holdout_mean_loss": 0.7340837569751463,
+              "holdout_family_interval": [
+                0.5834733413983438,
+                0.9011526845652714
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 0.6901561135876956
+            },
+            "fixed:even_episodes": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609208__even_episodes__level3_calibset256",
+              "rmse": 0.08058584806744953,
+              "audit_mean_loss": 0.04861122123046131,
+              "holdout_mean_loss": 0.0663826963743906,
+              "holdout_family_interval": [
+                0.047348233209543455,
+                0.09105906940675619
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.02245505298693988
+            },
+            "fixed:odd_episodes": {
+              "index": 7,
+              "exact_ties": 1,
+              "cell": "seed202609208__odd_episodes__level3_calibset256",
+              "rmse": 0.08301971220685903,
+              "audit_mean_loss": 0.16419942014625633,
+              "holdout_mean_loss": 0.12728099645889504,
+              "holdout_family_interval": [
+                0.09666265602591831,
+                0.16350370893185998
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.08335335307144431
+            },
+            "fixed:phase_early": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level3_calibset256",
+              "rmse": 0.07300473790511283,
+              "audit_mean_loss": 0.09734246103072486,
+              "holdout_mean_loss": 0.04392764338745073,
+              "holdout_family_interval": [
+                0.02826766971638413,
+                0.06411799704053485
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            },
+            "fixed:phase_middle": {
+              "index": 11,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_middle__level3_calibset256",
+              "rmse": 0.20969886368329385,
+              "audit_mean_loss": 18.124282843110567,
+              "holdout_mean_loss": 17.357376830881027,
+              "holdout_family_interval": [
+                16.331936736135294,
+                18.374962883209445
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 17.313449187493575
+            },
+            "fixed:phase_late": {
+              "index": 13,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_late__level3_calibset256",
+              "rmse": 0.20965158707497245,
+              "audit_mean_loss": 18.133195836064992,
+              "holdout_mean_loss": 17.367437326449465,
+              "holdout_family_interval": [
+                16.348809746716512,
+                18.37824850193463
+              ],
+              "holdout_status": "degraded",
+              "oracle_regret_point": 17.323509683062014
+            },
+            "fixed:fixed_random": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609208__fixed_random__level3_calibset256",
+              "rmse": 0.07020755556476461,
+              "audit_mean_loss": 0.11108566065779443,
+              "holdout_mean_loss": 0.04844990284940078,
+              "holdout_family_interval": [
+                0.03172020204421935,
+                0.06988916227711874
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.004522259461950055
+            },
+            "holdout_oracle": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level3_calibset256",
+              "rmse": 0.07300473790511283,
+              "audit_mean_loss": 0.09734246103072486,
+              "holdout_mean_loss": 0.04392764338745073,
+              "holdout_family_interval": [
+                0.02826766971638413,
+                0.06411799704053485
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        },
+        {
+          "scope": "joint_levels",
+          "role": "secondary",
+          "candidate_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "choices": {
+            "minimum_rmse": {
+              "index": 15,
+              "exact_ties": 1,
+              "cell": "seed202609208__fixed_random__level3_calibset256",
+              "rmse": 0.07020755556476461,
+              "audit_mean_loss": 0.11108566065779443,
+              "holdout_mean_loss": 0.04844990284940078,
+              "holdout_family_interval": [
+                0.03172020204421935,
+                0.06988916227711874
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.004522259461950055
+            },
+            "minimum_audit_loss": {
+              "index": 5,
+              "exact_ties": 1,
+              "cell": "seed202609208__even_episodes__level3_calibset256",
+              "rmse": 0.08058584806744953,
+              "audit_mean_loss": 0.04861122123046131,
+              "holdout_mean_loss": 0.0663826963743906,
+              "holdout_family_interval": [
+                0.047348233209543455,
+                0.09105906940675619
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.02245505298693988
+            },
+            "holdout_oracle": {
+              "index": 9,
+              "exact_ties": 1,
+              "cell": "seed202609208__phase_early__level3_calibset256",
+              "rmse": 0.07300473790511283,
+              "audit_mean_loss": 0.09734246103072486,
+              "holdout_mean_loss": 0.04392764338745073,
+              "holdout_family_interval": [
+                0.02826766971638413,
+                0.06411799704053485
+              ],
+              "holdout_status": "compatible",
+              "oracle_regret_point": 0.0
+            }
+          },
+          "family_has_compatible_member": true
+        }
+      ],
+      "contrasts": [
+        {
+          "scope": "level_0",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            8,
+            8
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_0",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            8,
+            14
+          ],
+          "mean_loss_difference": -0.08794392674639172,
+          "family_interval": [
+            -0.10062573763863236,
+            -0.07390224500474539
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            5
+          ],
+          "mean_loss_difference": -0.017932793524989808,
+          "family_interval": [
+            -0.029530982964728628,
+            -0.006130071015016247
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "level_3",
+          "comparator": "fixed:fixed_random",
+          "selected_indices": [
+            15,
+            15
+          ],
+          "mean_loss_difference": 0.0,
+          "family_interval": [
+            0.0,
+            0.0
+          ],
+          "materially_worse": false
+        },
+        {
+          "scope": "joint_levels",
+          "comparator": "minimum_audit_loss",
+          "selected_indices": [
+            15,
+            5
+          ],
+          "mean_loss_difference": -0.017932793524989808,
+          "family_interval": [
+            -0.029530982964728628,
+            -0.006130071015016247
+          ],
+          "materially_worse": false
+        }
+      ],
+      "shared_resampling_sha256": "f2b2fe6841b5e4df6bff5ecc3027404259ebf76d073999d6d521d69205370ebd"
+    }
+  ],
+  "retrospective_prediction_outcomes": {
+    "S1": true,
+    "S2": false
+  },
+  "limitations": [
+    "Positive selector-minus-comparator loss means RMSE selection has lower task return.",
+    "Carry original within-policy complete-artifact-family holdout intervals and tolerance; compatible/degraded/unresolved are uncertain reference labels, not truth.",
+    "RMSE versus audit selection in every scope; RMSE versus designated fixed rule within each level. Shared paired holdout episode bootstrap, original replicate/RNG contract; alpha allocated over all these contrasts within each policy. Conditional on fixed panel and audit selections; no uncertainty over their recollection.",
+    "Policy means are top-level units. Reuse original policy-bootstrap seed and replicate count, but allocate original alpha over the complete new contrast family. Approximate descriptive intervals; no population error-control claim.",
+    "Selected holdout mean loss minus hindsight minimum; point summary only, biased by hindsight selection.",
+    "Panel-conditional argmin only; no claim that the minimum's true RMSE differs significantly from alternatives.",
+    "No new training, compilation, device rollout, cohort expansion or threshold adjustment.",
+    "No changing metric, comparator, scope or tie rule after inspecting selection results.",
+    "No holdout input to an implementable selector.",
+    "No calling retrospective selection prospective or turning uncertain holdout into ground truth.",
+    "No editing pinned scripts, original evidence, manuscript framing or headline automatically."
+  ]
+}

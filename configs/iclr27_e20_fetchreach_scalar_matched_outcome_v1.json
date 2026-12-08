@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e20_fetchreach_scalar_matched_outcome_v1",
+  "lock_date": "2026-08-03",
+  "status": "locked_before_fresh_selected_pair_task_outcomes",
+  "scope": {
+    "role": "fresh actual-task bridge for an outcome-blind selected pair of scalar-matched real compiled artifacts",
+    "primary_estimand": "paired 50-step dense-return difference between the outcome-blind selected Hailo episode-head and phase-early artifacts",
+    "claim_role": "test whether two real same-policy artifacts with closely matched scalar fidelity but distinct measured directions have different full-episode FetchReach performance",
+    "no_extension_after_outcome_access": true,
+    "prohibited_interpretations": [
+      "the selected contrast isolates error direction as its only causal component",
+      "a lower or higher CLAE artifact is the safer full-episode artifact",
+      "one selected pair establishes prevalence over policies, calibrations, backends, or tasks",
+      "a null pair proves that direction never affects actual task outcomes",
+      "a detected simulator return difference establishes physical-robot safety",
+      "supporting FP32 or secondary endpoints may rescue a missed primary artifact-pair contrast",
+      "the candidate family, seeds, horizon, threshold, or endpoints may be changed after outcome access"
+    ]
+  },
+  "outcome_access_disclosure": {
+    "fresh_selected_pair_outcomes_accessed": false,
+    "known_results": [
+      "E18 FP32 and reference EdgeTPU/Hailo outcomes on a disjoint seed block",
+      "E20 fixed-state action metrics for all 16 fresh calibration variants",
+      "the outcome-blind E20 pair-selection decision"
+    ],
+    "use_boundary": "known results fix context only; no task return, success, or distance from either selected artifact has been observed"
+  },
+  "outcome_blind_precheck": {
+    "summary_path": "docs/iclr27/E20/2026-08-03_calibration_match_precheck/e20_calibration_match_summary.json",
+    "summary_sha256": "0c0b6155350e990e7a0994b083f0271ae203c4ee512130a541be6c165a5d39e8",
+    "decision": "pass_pair_selected",
+    "eligible_pair_count": 5,
+    "pair_count": 120,
+    "selected_candidate_a": "hailo.episode_head",
+    "selected_candidate_b": "hailo.phase_early",
+    "selection_tier": "same_runtime",
+    "common_state_count": 800,
+    "mean_l2_symmetric_ratio": 1.020137678104744,
+    "action_rmse_symmetric_ratio": 1.0346254735926048,
+    "median_l2_symmetric_ratio": 1.1652400165932078,
+    "median_cosine": 0.20316227182650765,
+    "fraction_cosine_lt_0p3": 0.515,
+    "repeatability_max_abs": 0.0,
+    "outcome_files_read": []
+  },
+  "policy": {
+    "environment": "FetchReachDense-v4",
+    "kind": "sac",
+    "training_role": "fixed 50k-step SAC controller previously capability-qualified in E18",
+    "model_path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "model_sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "normalization_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+    "normalization_sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+    "action_scale_path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+    "action_scale_sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+    "input_contract": "raw flattened observation plus desired goal with identity external normalization"
+  },
+  "environment": {
+    "id": "FetchReachDense-v4",
+    "episode_cap": 50,
+    "action_dim": 4,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0],
+    "success_distance_m": 0.05
+  },
+  "artifacts": {
+    "hailo_episode_head": {
+      "source_candidate_id": "hailo.episode_head",
+      "runtime": "hailo_hef",
+      "calibration_rule": "episode_head",
+      "effective_l2_mean_on_selection_panel": 0.1383230218587778,
+      "effective_action_rmse_on_selection_panel": 0.0745351502980547,
+      "local_model_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/compiled/episode_head/hailo/aep_e20_episode_head.hef",
+      "model_sha256": "1e41242ad5d2a8a67fb12cae3380462443a6764b626e447b4b8448fa75759f23",
+      "host": "chans@192.168.50.151",
+      "remote_repo": "/home/chans/workspace/AEP_E20",
+      "remote_python": "python3",
+      "remote_model_path": "/home/chans/workspace/AEP_E20/runs/iclr27/E20/fetchreach_calibration_match_v1/compiled/episode_head/hailo/aep_e20_episode_head.hef",
+      "remote_work_dir": "/tmp/aep_e20_fetchreach/online",
+      "remote_runner_path": "/home/chans/workspace/AEP_E20/scripts/run_hailo_backend_action_dump.py",
+      "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+      "batch_size": 64,
+      "interface": "pcie"
+    },
+    "hailo_phase_early": {
+      "source_candidate_id": "hailo.phase_early",
+      "runtime": "hailo_hef",
+      "calibration_rule": "phase_early",
+      "effective_l2_mean_on_selection_panel": 0.13559250366652498,
+      "effective_action_rmse_on_selection_panel": 0.07711596517642082,
+      "local_model_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/compiled/phase_early/hailo/aep_e20_phase_early.hef",
+      "model_sha256": "ac5ff820f78728a7d3727a2dd5d9b8bae44b79e100e21c5a3e07f4da86318bf5",
+      "host": "chans@192.168.50.151",
+      "remote_repo": "/home/chans/workspace/AEP_E20",
+      "remote_python": "python3",
+      "remote_model_path": "/home/chans/workspace/AEP_E20/runs/iclr27/E20/fetchreach_calibration_match_v1/compiled/phase_early/hailo/aep_e20_phase_early.hef",
+      "remote_work_dir": "/tmp/aep_e20_fetchreach/online",
+      "remote_runner_path": "/home/chans/workspace/AEP_E20/scripts/run_hailo_backend_action_dump.py",
+      "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+      "batch_size": 64,
+      "interface": "pcie"
+    }
+  },
+  "evaluation": {
+    "seed_start": 102101,
+    "seed_count": 512,
+    "episode_cap": 50,
+    "paired_reset_seed": true,
+    "condition_order": ["fp32", "hailo_episode_head", "hailo_phase_early"],
+    "repeatability_probe_count": 64,
+    "repeatability_max_abs_action_difference": 1e-09,
+    "no_seed_replacement": true,
+    "failure_handling": "retain every native termination and report any non-finite execution as a locked stop; never replace or extend"
+  },
+  "primary_inference": {
+    "endpoint": "undiscounted FetchReachDense-v4 dense reward accumulated over the fixed 50-step episode",
+    "candidate_pair": ["hailo_episode_head", "hailo_phase_early"],
+    "contrast": "return_hailo_episode_head_minus_return_hailo_phase_early",
+    "positive_direction": "positive means episode-head has higher task return than phase-early",
+    "statistical_unit": "reset episode seed",
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260820,
+    "sign_flip_draws": 200000,
+    "sign_flip_seed": 20261820,
+    "alpha": 0.05,
+    "multiplicity": "one two-sided primary contrast; no Holm adjustment",
+    "detection_rule": "paired bootstrap interval excludes zero in the same direction as a two-sided sign-flip p <= 0.05",
+    "practical_threshold_return": 0.5,
+    "practical_threshold_rationale": "0.5 dense-return units equal a one-centimeter average goal-distance difference over 50 steps and match E17/E18",
+    "practical_rule": "practically separated only when the complete 95% interval lies outside [-0.5,+0.5]",
+    "absence_rule": "bounded within the practical band only when the complete interval lies inside (-0.5,+0.5)",
+    "otherwise_rule": "inconclusive or detected below/crossing the practical threshold",
+    "secondary_bootstrap_seed": 20262820
+  },
+  "secondary_endpoints": {
+    "supporting_fp32": "fresh FP32 return and success provide context but are outside the single primary pair contrast",
+    "final_goal_distance": "paired phase-early minus episode-head final distance; positive favors episode-head",
+    "minimum_goal_distance": "paired phase-early minus episode-head minimum distance; positive favors episode-head",
+    "mean_goal_distance": "paired phase-early minus episode-head mean post-step distance; positive favors episode-head",
+    "terminal_success": "paired episode-head minus phase-early terminal-success indicator",
+    "ever_success": "paired episode-head minus phase-early ever-success indicator",
+    "action_saturation": "paired phase-early minus episode-head applied-action saturation fraction",
+    "multiplicity": "supporting FP32 and secondary task endpoints cannot rescue or redefine the single artifact-pair return contrast"
+  },
+  "paths": {
+    "outcome_dir": "runs/iclr27/E20/fetchreach_calibration_match_v1/outcomes",
+    "result_doc_dir": "docs/iclr27/E20/2026-08-03_scalar_matched_results"
+  },
+  "execution_order": [
+    "commit_and_push_outcome_blind_precheck_selected_pair_and_this_exact_lock",
+    "verify_local_and_remote_artifact_and_runner_hashes",
+    "run_all_512_fp32_episodes",
+    "run_all_512_hailo_episode_head_episodes",
+    "run_all_512_hailo_phase_early_episodes",
+    "run_only_the_locked_pair_return_and_secondary_analysis",
+    "report_without_candidate_seed_horizon_endpoint_threshold_or_sample_extension"
+  ],
+  "fixed_inputs": [
+    {
+      "path": "docs/iclr27/E20/2026-08-03_calibration_match_precheck/e20_calibration_match_summary.json",
+      "sha256": "0c0b6155350e990e7a0994b083f0271ae203c4ee512130a541be6c165a5d39e8"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+      "sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+      "sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+      "sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003"
+    }
+  ],
+  "locked_runtime_files": [
+    {
+      "path": "src/aep/iclr27/e20_outcome.py",
+      "sha256": "8fef1ab6f946ab1eed83ed6b1bffb0f28bd1a2ccbf876964255bbcbe098356de"
+    },
+    {
+      "path": "scripts/run_iclr27_e20_fetchreach_scalar_matched_outcome.py",
+      "sha256": "03c3040b9e82eb42cfe455a7bf9bc42ff5cd00582f20da9d66a00f2aa5481258"
+    },
+    {
+      "path": "scripts/analyze_iclr27_e20_fetchreach_scalar_matched_outcome.py",
+      "sha256": "dd54c63dd87da4bcde4ade057d882b3a34f44578f0032d5bfa751e46ed9cf042"
+    },
+    {
+      "path": "src/aep/iclr27/e18.py",
+      "sha256": "6c6db870cf6b6bbb0cd72bdb81820f956be7e193a7d403210b22f0a3bfdc19f4"
+    },
+    {
+      "path": "scripts/run_iclr27_e18_fetchreach_full_episode.py",
+      "sha256": "ffccc60f88f0b4b2b90e40a2223b1224a38b44515b5f9eaf2bfd574b5ffae4d6"
+    },
+    {
+      "path": "scripts/run_online_backend_rollout_sanity.py",
+      "sha256": "8efdc8a0fe0a09c05cb49ff9943c89d28594d820a2d9fb6184fa9adc544b964e"
+    },
+    {
+      "path": "scripts/run_hailo_backend_action_dump.py",
+      "sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    {
+      "path": "scripts/run_fetch_goal_measured_error_injection.py",
+      "sha256": "7106209dfd432af4f754ba6642335120676fc4a1f75b11a6799499722cef62e3"
+    },
+    {
+      "path": "src/aep/iclr27/e12_outcome.py",
+      "sha256": "d7f00a7f5bf961659de4cbb43bfe0a1e7774f8b56b5c194cb62b2f2c4dfba9ac"
+    },
+    {
+      "path": "src/aep/robotics/__init__.py",
+      "sha256": "86e9cf5a79a306426fa58832918307e019e1770522c4abe35548994ecab9565d"
+    },
+    {
+      "path": "src/aep/robotics/fetchpush.py",
+      "sha256": "4ffa92f50f81c26f8942b4c397a616e1848d0e9eb2d9a904cd6768caa87e6a29"
+    }
+  ]
+}

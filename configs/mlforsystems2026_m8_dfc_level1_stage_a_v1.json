@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "experiment_id": "mlforsystems2026_m8_dfc_level1_robustness_v1",
+  "lock_date": "2026-08-23",
+  "status": "stage_a_amended_before_matched_level0_level1_compilation",
+  "scope": {
+    "question": "Do the headline Hailo calibration-family and cross-policy return contrasts persist under a matched DFC level-0 versus level-1 factorial that holds an exact 2D-to-4D calibration reshape fixed?",
+    "task_outcomes_authorized": false,
+    "claim_role": "optimization-level robustness audit of previously observed level-0 task outcomes, with the 4D construction path controlled explicitly",
+    "no_artifact_or_condition_extension": true,
+    "prohibited_interpretations": [
+      "M8 is independent of the known level-0 E21 or E23 outcomes",
+      "the optimization-level intervention is verified unless source, derived calibration, model-script, command, version, and host provenance gates all pass",
+      "fixed-state fidelity predicts the task-outcome direction",
+      "a CPU-forced level-1 result establishes behavior on every GPU-enabled DFC path",
+      "new rules, policies, endpoints, thresholds, or reset seeds may be selected after level-1 task outcomes are opened"
+    ]
+  },
+  "outcome_access_disclosure": {
+    "level1_task_outcomes_accessed": false,
+    "level0_task_outcomes_known": true,
+    "known_results": [
+      "the complete E21 level-0 eight-rule Hailo family, including its observed best and worst rules",
+      "the E23 level-0 eight-policy phase-early versus phase-middle primary contrast",
+      "the M7 fixed-state matched-level-0 versus forced-level-1 action comparison"
+    ],
+    "selection_boundary": "The complete original eight-rule family is retained. The cross-policy audit repeats the original phase-early versus phase-middle primary contrast. Each fixed calibration input is rebuilt at both requested levels. No cohort or level is selected from M8 task outcomes.",
+    "preflight_amendment": "A pre-outcome single-cell compile showed that Bias Correction fails on the historical 2D calibration shape. M8 therefore applies the exact M7 2D-to-4D reshape and compiles both requested levels for every cell before any task outcome."
+  },
+  "source_manifests": {
+    "single_policy_family": {
+      "path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/calibration_family_manifest.json",
+      "sha256": "2cf3eecd27daa0b411c4c99677a7fbedbdf74622b52f24031a3011e1665f1874"
+    },
+    "cross_policy_family": {
+      "path": "docs/iclr27/E23/2026-08-03_panel_lock/e23_preartifact_manifest.json",
+      "sha256": "808254e9a638e32dacf9fad39ac9fad8a753c6e4f6a89060a6794e96e5be1e48"
+    }
+  },
+  "single_policy_family": {
+    "policy_seed": 9500,
+    "family_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/family",
+    "variants": [
+      "episode_head",
+      "episode_tail",
+      "even_episodes",
+      "odd_episodes",
+      "phase_early",
+      "phase_middle",
+      "phase_late",
+      "fixed_random"
+    ]
+  },
+  "cross_policy_replication": {
+    "policy_seeds": [9510, 9511, 9512, 9513, 9514, 9515, 9516, 9517],
+    "variants": ["phase_early", "phase_middle"]
+  },
+  "compile_contract": {
+    "expected_base_cell_count": 24,
+    "expected_artifact_count": 48,
+    "expected_consumed_rows": 64,
+    "expected_dfc_version": "3.33.1",
+    "hw_arch": "hailo8",
+    "calibration_transform": "numpy.asarray(source, dtype=float32).reshape(row_count, 1, 1, 13)",
+    "model_scripts": {
+      "level0": {
+        "path": "data/mlforsystems2026/m7_dfc_optimization_level/provenance/model_scripts/force_level0_cpu.alls",
+        "sha256": "ebc1ea2ede1d186219e0acbc03702e30e307a78255324fed0d8af4d3f79193d6",
+        "optimization_level": 0,
+        "compression_level": 0,
+        "expected_bias_correction": "skipped"
+      },
+      "level1": {
+        "path": "configs/mlforsystems2026_m8_dfc_level1.alls",
+        "sha256": "a056094e3846e550b5f28ee1281604ffa034ccc05dbd5a33d3938ace7d6362c6",
+        "optimization_level": 1,
+        "compression_level": 0,
+        "expected_bias_correction": "completed"
+      }
+    },
+    "required_level1_completion_log": "Model Optimization Algorithm Bias Correction is done",
+    "required_isolation": "Within each base cell, source ONNX, source HAR, exact derived 4D calibration file, parser settings, DFC version, hardware architecture, and compression level are fixed; the requested optimization level is the only intended difference."
+  },
+  "paths": {
+    "compile_root": "runs/mlforsystems2026/M8/dfc_level1_robustness_v1/stage_a_compile"
+  }
+}

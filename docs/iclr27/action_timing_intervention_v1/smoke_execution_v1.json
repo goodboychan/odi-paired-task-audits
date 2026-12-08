@@ -1,0 +1,333 @@
+{
+  "created_utc": "2026-09-09T01:19:35.877697+00:00",
+  "source_sha256": {
+    "scripts/run_fresh_policy_stage_a.py": "39774085cdb79e1c305565d629452b437ff778ee727cbe0fd24dbfb3d83229b2",
+    "src/aep/robotics/__init__.py": "86e9cf5a79a306426fa58832918307e019e1770522c4abe35548994ecab9565d",
+    "src/aep/robotics/fetchpush.py": "4ffa92f50f81c26f8942b4c397a616e1848d0e9eb2d9a904cd6768caa87e6a29",
+    "scripts/export_mujoco_sac_actor_onnx.py": "0f874b1a6d565806df9a821fd35ce0f2e0aeb5f89be1099b88ee81b32bb7c311",
+    "src/aep/gate0/policy_artifacts.py": "5a13982fcda6d730cc2bcffd6772a0ee38653cd36b03b9aaa84086537002e8c4",
+    "scripts/train_fetch_goal_sac_controller.py": "2cbe73fed71b59f151c994f065b9bdf8ff698a58b602fac28796e2113958dea1",
+    "src/aep/iclr27/e20.py": "2ec5e6abcb4d3c82e58ee6557b40ec86ed53961e781e665b774b1cb4193f1513",
+    "scripts/run_fresh_policy_stage_b.py": "b0c285fb01e38f2481c9e965c10f1901e066b7dea6f21b031528af7074d1e65f",
+    "scripts/run_fresh_policy_task.py": "033d10f6c3d2c387d5367a8cf1beeb067e38fbb7f1217ae88548c88853e74462",
+    "scripts/remote/raspberrypi_hailo/fresh_policy_task_server_v1.py": "044da7d713a41d45a1176f800b9138d63bc5c977e17695762a8c145be18ee302",
+    "scripts/analyze_fresh_policy_task.py": "812ae58e604af6e75b8c293a4f62647bc765f2c6562e4dcd296415b47a53e688",
+    "scripts/remote/raspberrypi_hailo/fresh_policy_fingerprint_v1.py": "d7f1e99fa420ac818c4b69d64a9fa7d159793748b83938febe6246883bba6f2f",
+    "scripts/run_fresh_policy_fingerprint.py": "8c0850c90421de01f3144c3a7c8154e6b8700dddca79acc841e4d262a26a1eca",
+    "scripts/run_iclr27_e23_outcome.py": "87804370961159cb027f7de1f146d2e90aa4ac1b410a30969e1d132dbaf5da08",
+    "configs/iclr27_fresh_policy_decision_stage_a_v1.json": "0797ce191f119223a3ffd0b4f9554290959855120f527be4dacc3e91012b67ff",
+    "docs/iclr27/fresh_policy_decision_v1/stage_c_fingerprint_audit_v2.json": "cff5d4faae396ce49bf33c00d99ac5e82d0d56ed971cd78696682c2c8b30c9e0",
+    "data/iclr27/fresh_policy_decision_v1/fingerprint_bundle_v2/plan.json": "8b5d55074479db5b085e7eb9dde0fb14c528020dc2da491f3158686065be5211",
+    "data/iclr27/fresh_policy_decision_v1/fingerprint_cohort_v2/result.json": "56b0ea54c28d6e102c74949534c869329a435e4c17784a53448f50a93152c5b5",
+    "data/iclr27/fresh_policy_decision_v1/fingerprint_smoke_v2/result.json": "e1226a25204c3ac703a7618b2a167f829b1d6be9575a27e6911da234f81ceb79",
+    "data/iclr27/fresh_policy_decision_v1/task_bundle_v1/server_plan.json": "8b7c61e23d4c5830c30c63428a7f8778e0417eabf8a1b5a484393b32ee3f483e",
+    "scripts/remote/udoo_bolt/fresh_policy_compile_v2.py": "23049d8e064324de08cc394c52ca945713def7573181b8a1d4550b0a96707007",
+    "configs/iclr27_action_timing_intervention_v1.json": "f1ad02ab320544e575bf4458295691996c2b1eb5ec7da9c24052c148aadcb08a",
+    "docs/iclr27/fresh_policy_decision_v1/stage_d_task_execution_v1.json": "528dc5bc49ffe6dceaf27dd60e99bbeada82c00ad14211feef6ef60cfdac8fe8",
+    "docs/iclr27/fidelity_selection_v1/result.json": "3a1364f10d2ad91803df3a9ef2acf28eed36cefdb3c26a2e4d5eba82bb300cce",
+    "scripts/run_action_timing_intervention.py": "ec063b7092fe6a0b3ca0dc3c292a6e7f6a6f645301a53bae4ab35f6ac470635c",
+    "data/iclr27/fresh_policy_decision_v1/task_smoke_v1/result.json": "d0db3335dcdc2d4d98443d136a60423f2e95f259efdff4a5a55edc0d84c861b1"
+  },
+  "bundle": "data/iclr27/action_timing_intervention_v1/smoke_bundle_v1",
+  "server_plan_sha256": "4b3e0ed0d4f967501e5d686c045f485033db70e749007c5767fa3cee30c977d8",
+  "transport": {
+    "host": "hailo",
+    "remote_root": "/home/chans/workspace/AEP/runs/iclr27/fresh_policy_decision_v1/iclr27_action_timing_intervention_v1"
+  },
+  "timeouts": {
+    "rpc_seconds": 30,
+    "kill_after_seconds": 5,
+    "local_grace_seconds": 30,
+    "worker_seconds": {
+      "smoke": 600,
+      "audit": 1800,
+      "holdout": 7200
+    }
+  },
+  "schedule": {
+    "early": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "middle": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "dispersed": [
+      4,
+      5,
+      9,
+      13,
+      15,
+      24,
+      29,
+      38,
+      39,
+      48
+    ]
+  },
+  "historical_smoke": "data/iclr27/fresh_policy_decision_v1/task_smoke_v1",
+  "candidate_cells": [
+    {
+      "id": "seed202609201__phase_early__level0_calibset256",
+      "hef_sha256": "4f7007b160a9afac34d6f874f928c19d8cabd5bfd33e31487802b4da4b6b391d",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609201__phase_early__level3_calibset256",
+      "hef_sha256": "1502fe3f07b3f890f05d126b58a2f7c73e008a6d97083b29189097b260035453",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609201__phase_middle__level0_calibset256",
+      "hef_sha256": "b416e8876cc09799791ea71c64e7fdfd96b801308a232f6679effb4fb0a151f4",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609201__phase_middle__level3_calibset256",
+      "hef_sha256": "89b6a4c908a1740e72b2ae0707fe4f5a7e3f4126bc6174e6ed98cb3a24cc7668",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609202__phase_early__level0_calibset256",
+      "hef_sha256": "803326d5c9993be4c798399e31994f74eb3711838586aad2a655664dd5ad9045",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609202__phase_early__level3_calibset256",
+      "hef_sha256": "267f7cb16f8106bef4586e969bd5e7e85cd74d9a7d88638c604f7936adc2b1f2",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609202__phase_middle__level0_calibset256",
+      "hef_sha256": "0793b958682985fca0997b44118bed3bbc7fdf0ab1ae13500b019b568d5c1fa6",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609202__phase_middle__level3_calibset256",
+      "hef_sha256": "b607d43cbe79f660170a4e9149aa9179e4c4bc13e267dea8b4746fc4ad81126e",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609203__phase_early__level0_calibset256",
+      "hef_sha256": "0634b01f5629806043b362ac1329429c604bafa409f675f8a7a0bc37b9e0497c",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609203__phase_early__level3_calibset256",
+      "hef_sha256": "ba4dddbe3683259e772c52c223cd943a22289da9981d4c672f71207856c5be44",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609203__phase_middle__level0_calibset256",
+      "hef_sha256": "da6b9b38b619d464270a0fd055042303e729765984f6490a719c0fb95e978246",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609203__phase_middle__level3_calibset256",
+      "hef_sha256": "9ae927489eea9057519b21bdc82012d4d1c0bda41713ebcedf2e37b751299339",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609204__phase_early__level0_calibset256",
+      "hef_sha256": "868a9c44e0ed6736eb767e192a51ee657cdff315a555940655bb41f83035cdde",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609204__phase_early__level3_calibset256",
+      "hef_sha256": "80800cb3509be401b306f39d53333018d6f9d215affed955df0cb506a6e2d4b8",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609204__phase_middle__level0_calibset256",
+      "hef_sha256": "97362276b187cdee790c2e29703fcfd77ad11a1fbc3804b3f84ad36be07d500a",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609204__phase_middle__level3_calibset256",
+      "hef_sha256": "cd94eb091e93d1cc21b0967857b9fd5be4c5425eb12c10fb15148bf9c12e4d9f",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609205__phase_early__level0_calibset256",
+      "hef_sha256": "6433c89c93d37f4f8c074c4f2719ab1d46ae57e5984e14d72ae6c530200a1498",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609205__phase_early__level3_calibset256",
+      "hef_sha256": "1a20d6b1fbd6b859ad0c62276e5bf9f665e39fa2f6f440d88c4408e1ff8825ee",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609205__phase_middle__level0_calibset256",
+      "hef_sha256": "935294d0c3781a71b923da4b0be186526b638d6f34ce7c39328cc6907771b146",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609205__phase_middle__level3_calibset256",
+      "hef_sha256": "838d6b2ea57105ae55ff67de5651c7b872e3256c6f1130ba9830f3d5d59a270e",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609206__phase_early__level0_calibset256",
+      "hef_sha256": "f1de82e0f3fb48377583d80ccc9dbe81c09f93a1c139ce247b722e6fe880a925",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609206__phase_early__level3_calibset256",
+      "hef_sha256": "5712f63e27159836d4cdbe58e34b5198b2f9858a9622b785086c8bc33cb938f5",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609206__phase_middle__level0_calibset256",
+      "hef_sha256": "c444776eb2cf8b7296e97da875fbbe49fc97691fa446cfaaa2ab115cda28a952",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609206__phase_middle__level3_calibset256",
+      "hef_sha256": "e8250131b7cec9923db68720c866e893777eb505e20882f9a38f89a7d08a087a",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609207__phase_early__level0_calibset256",
+      "hef_sha256": "f27c23d84252848f3726e7bfaccf1fae1f855be9ee6f736c6504e3e379c04a2a",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609207__phase_early__level3_calibset256",
+      "hef_sha256": "463e53fb0cd49fc1974ec24238d697954744d7d47d2bec9eeed07c38fd393910",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609207__phase_middle__level0_calibset256",
+      "hef_sha256": "4a19039deac34e628f4df63a0b9f5720d5767fa74c9814d329a42a7bb4b28212",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609207__phase_middle__level3_calibset256",
+      "hef_sha256": "ad775c941a26c7c51fcf38fcaafe966118933b5a4342e5ea141ff8845fcf581e",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609208__phase_early__level0_calibset256",
+      "hef_sha256": "944df5297f17c7eb04f4ac065734547c14243b6d381ad6e8707939e1c792c3f4",
+      "spec": "level0_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609208__phase_early__level3_calibset256",
+      "hef_sha256": "98896bf5904b2110e77009fc4a698791485e52d5757de80e6f43f73646bf5ef1",
+      "spec": "level3_calibset256",
+      "variant": "phase_early"
+    },
+    {
+      "id": "seed202609208__phase_middle__level0_calibset256",
+      "hef_sha256": "e578f4cd62f4985a6b96ef650c3a96d74ddae1b9a43ea2c14bc4fd63a068c817",
+      "spec": "level0_calibset256",
+      "variant": "phase_middle"
+    },
+    {
+      "id": "seed202609208__phase_middle__level3_calibset256",
+      "hef_sha256": "757a2d95fc5c87dcbd91671e140f1fcd7827ae7fdd560b5d4e3251be46d18896",
+      "spec": "level3_calibset256",
+      "variant": "phase_middle"
+    }
+  ],
+  "cohort_authorized": false,
+  "smoke_authorized": true,
+  "differential": "Historical disposable raw traces and pre/post fingerprints, not merely file hashes",
+  "smoke_arms": [
+    [
+      "disposable__episode_head__level0_calibset256",
+      "artifact"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "fp32"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "early_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "middle_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "dispersed_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "early_injection"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "artifact"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "fp32"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "early_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "middle_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "dispersed_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "early_injection"
+    ]
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "config_path": "configs/mlforsystems2026_m10_calibration_budget_stage_b_v1.json",
+  "config_sha256": "fe15237aa4b7fb8a19ccb18774db604c10138ccd8268546348634d8b43ff4246",
+  "created_utc": "2026-08-24T00:58:20.651823+00:00",
+  "episode_table_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_b_task/outcomes/m10_calibration_budget_episode_table.csv",
+  "episode_table_sha256": "9f5081d9881245dee26a5d9e037486d8147a3ba808149ec28ddd052c44d249ce",
+  "experiment_id": "mlforsystems2026_m10_calibration_budget_v1",
+  "interpretation_boundary": "M10 supplies the full 256-row representative set, so no learned stage is clamped and level 3 runs AdaRound at its production default. It remains a CPU DFC 3.33.1 result on one policy family, it is outcome-informed rather than an independent replication, and the calibset-64 arms consume the head block of the 256-row set rather than the stride-4 subsample the earlier families used.",
+  "outcome_summary_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_b_task/outcomes/m10_task_outcome_summary.json",
+  "outcome_summary_sha256": "4a470d5261e50b06fd3a487207f503329bbd7be7e46a08bb7875e40c452bd74e",
+  "primary": {
+    "holm_adjusted_p": {
+      "level0_calibset256": 0.0,
+      "level3_calibset256": 0.0
+    },
+    "multiplicity": "Holm adjustment across the two full-budget headline tests",
+    "results": {
+      "level0_calibset256": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -0.8747241035826901,
+          "episode_tail": -0.7911873632896351,
+          "even_episodes": -0.7773875839034973,
+          "fixed_random": -0.8051630002635332,
+          "odd_episodes": -0.9928349520709341,
+          "phase_early": -0.8141845790338016,
+          "phase_late": -15.628310445078416,
+          "phase_middle": -15.746492263676556
+        },
+        "best_minus_worst_mean_return_range": 14.969104679773059,
+        "best_variant": "even_episodes",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 3934.134114583332,
+        "holm_p": 0.0,
+        "selection_aware_range_bootstrap_95_ci": [
+          14.350014846690375,
+          15.581983500658751
+        ],
+        "success": true,
+        "success_rule": "Holm p <= 0.05 and selection-aware range-bootstrap lower bound > 0.5",
+        "terminal_success_by_variant": {
+          "episode_head": 0.94921875,
+          "episode_tail": 0.9765625,
+          "even_episodes": 0.9716796875,
+          "fixed_random": 0.970703125,
+          "odd_episodes": 0.9228515625,
+          "phase_early": 0.96484375,
+          "phase_late": 0.2197265625,
+          "phase_middle": 0.2138671875
+        },
+        "worst_variant": "phase_middle"
+      },
+      "level3_calibset256": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -0.9723179486234832,
+          "episode_tail": -0.8797862287158477,
+          "even_episodes": -0.8259574391241147,
+          "fixed_random": -0.856117197888753,
+          "odd_episodes": -0.9383699208430152,
+          "phase_early": -0.8464295777435442,
+          "phase_late": -15.23786677429375,
+          "phase_middle": -15.24553925856086
+        },
+        "best_minus_worst_mean_return_range": 14.419581819436747,
+        "best_variant": "even_episodes",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 3817.16015625,
+        "holm_p": 0.0,
+        "selection_aware_range_bootstrap_95_ci": [
+          13.825032416362461,
+          15.04466065584767
+        ],
+        "success": true,
+        "success_rule": "Holm p <= 0.05 and selection-aware range-bootstrap lower bound > 0.5",
+        "terminal_success_by_variant": {
+          "episode_head": 0.916015625,
+          "episode_tail": 0.9580078125,
+          "even_episodes": 0.9619140625,
+          "fixed_random": 0.953125,
+          "odd_episodes": 0.9267578125,
+          "phase_early": 0.955078125,
+          "phase_late": 0.23046875,
+          "phase_middle": 0.2294921875
+        },
+        "worst_variant": "phase_middle"
+      }
+    },
+    "specs": [
+      "level0_calibset256",
+      "level3_calibset256"
+    ]
+  },
+  "schema_version": 1,
+  "secondary": {
+    "all_build_specs": {
+      "level0_calibset256": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -0.8747241035826901,
+          "episode_tail": -0.7911873632896351,
+          "even_episodes": -0.7773875839034973,
+          "fixed_random": -0.8051630002635332,
+          "odd_episodes": -0.9928349520709341,
+          "phase_early": -0.8141845790338016,
+          "phase_late": -15.628310445078416,
+          "phase_middle": -15.746492263676556
+        },
+        "best_minus_worst_mean_return_range": 14.969104679773059,
+        "best_variant": "even_episodes",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 3934.134114583332,
+        "selection_aware_range_bootstrap_95_ci": [
+          14.350014846690375,
+          15.581983500658751
+        ],
+        "terminal_success_by_variant": {
+          "episode_head": 0.94921875,
+          "episode_tail": 0.9765625,
+          "even_episodes": 0.9716796875,
+          "fixed_random": 0.970703125,
+          "odd_episodes": 0.9228515625,
+          "phase_early": 0.96484375,
+          "phase_late": 0.2197265625,
+          "phase_middle": 0.2138671875
+        },
+        "worst_variant": "phase_middle"
+      },
+      "level0_calibset64": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -2.2005273106114838,
+          "episode_tail": -0.9144086249597899,
+          "even_episodes": -2.739988349040568,
+          "fixed_random": -1.4834223972247988,
+          "odd_episodes": -2.2080903437104995,
+          "phase_early": -2.1779514718990765,
+          "phase_late": -7.6333231020101335,
+          "phase_middle": -7.646068751249204
+        },
+        "best_minus_worst_mean_return_range": 6.731660126289414,
+        "best_variant": "episode_tail",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 4599.086588541664,
+        "selection_aware_range_bootstrap_95_ci": [
+          6.548997819403532,
+          6.905883120015783
+        ],
+        "terminal_success_by_variant": {
+          "episode_head": 0.6357421875,
+          "episode_tail": 0.970703125,
+          "even_episodes": 0.58984375,
+          "fixed_random": 0.7587890625,
+          "odd_episodes": 0.6611328125,
+          "phase_early": 0.6806640625,
+          "phase_late": 0.0390625,
+          "phase_middle": 0.0380859375
+        },
+        "worst_variant": "phase_middle"
+      },
+      "level3_calibset256": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -0.9723179486234832,
+          "episode_tail": -0.8797862287158477,
+          "even_episodes": -0.8259574391241147,
+          "fixed_random": -0.856117197888753,
+          "odd_episodes": -0.9383699208430152,
+          "phase_early": -0.8464295777435442,
+          "phase_late": -15.23786677429375,
+          "phase_middle": -15.24553925856086
+        },
+        "best_minus_worst_mean_return_range": 14.419581819436747,
+        "best_variant": "even_episodes",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 3817.16015625,
+        "selection_aware_range_bootstrap_95_ci": [
+          13.825032416362461,
+          15.04466065584767
+        ],
+        "terminal_success_by_variant": {
+          "episode_head": 0.916015625,
+          "episode_tail": 0.9580078125,
+          "even_episodes": 0.9619140625,
+          "fixed_random": 0.953125,
+          "odd_episodes": 0.9267578125,
+          "phase_early": 0.955078125,
+          "phase_late": 0.23046875,
+          "phase_middle": 0.2294921875
+        },
+        "worst_variant": "phase_middle"
+      },
+      "level3_calibset64": {
+        "artifact_count": 8,
+        "artifact_mean_returns": {
+          "episode_head": -2.262149445013797,
+          "episode_tail": -0.989307474379379,
+          "even_episodes": -2.741214480575125,
+          "fixed_random": -1.4684509249496474,
+          "odd_episodes": -2.2825447036353403,
+          "phase_early": -2.1542440882033165,
+          "phase_late": -7.6118769378884314,
+          "phase_middle": -7.623739326189431
+        },
+        "best_minus_worst_mean_return_range": 6.634431851810051,
+        "best_variant": "episode_tail",
+        "episode_count": 1024,
+        "friedman_raw_p": 0.0,
+        "friedman_statistic": 4373.995768229164,
+        "selection_aware_range_bootstrap_95_ci": [
+          6.443897287236531,
+          6.8270503373814995
+        ],
+        "terminal_success_by_variant": {
+          "episode_head": 0.671875,
+          "episode_tail": 0.958984375,
+          "even_episodes": 0.5810546875,
+          "fixed_random": 0.7529296875,
+          "odd_episodes": 0.6708984375,
+          "phase_early": 0.6123046875,
+          "phase_late": 0.0283203125,
+          "phase_middle": 0.0283203125
+        },
+        "worst_variant": "phase_middle"
+      }
+    },
+    "bimodality_check": {
+      "by_build_spec": {
+        "level0_calibset256": {
+          "artifact_count": 6,
+          "artifact_mean_returns": {
+            "episode_head": -0.8747241035826905,
+            "episode_tail": -0.7911873632896356,
+            "even_episodes": -0.7773875839034987,
+            "fixed_random": -0.8051630002635342,
+            "odd_episodes": -0.9928349520709342,
+            "phase_early": -0.8141845790338017
+          },
+          "best_minus_worst_mean_return_range": 0.21544736816743548,
+          "best_variant": "even_episodes",
+          "episode_count": 1024,
+          "friedman_raw_p": 2.161565841120079e-54,
+          "friedman_statistic": 261.20758928571377,
+          "material_at_practical_threshold": false,
+          "selection_aware_range_bootstrap_95_ci": [
+            0.17377778987624729,
+            0.2604034423968749
+          ],
+          "worst_variant": "odd_episodes"
+        },
+        "level0_calibset64": {
+          "artifact_count": 6,
+          "artifact_mean_returns": {
+            "episode_head": -2.2005273106114833,
+            "episode_tail": -0.9144086249597901,
+            "even_episodes": -2.7399883490405665,
+            "fixed_random": -1.4834223972248008,
+            "odd_episodes": -2.208090343710502,
+            "phase_early": -2.177951471899077
+          },
+          "best_minus_worst_mean_return_range": 1.8255797240807765,
+          "best_variant": "episode_tail",
+          "episode_count": 1024,
+          "friedman_raw_p": 4.595915235159107e-232,
+          "friedman_statistic": 1083.670200892855,
+          "material_at_practical_threshold": true,
+          "selection_aware_range_bootstrap_95_ci": [
+            1.692164029326682,
+            1.9564631161632078
+          ],
+          "worst_variant": "even_episodes"
+        },
+        "level3_calibset256": {
+          "artifact_count": 6,
+          "artifact_mean_returns": {
+            "episode_head": -0.972317948623483,
+            "episode_tail": -0.8797862287158467,
+            "even_episodes": -0.8259574391241131,
+            "fixed_random": -0.8561171978887525,
+            "odd_episodes": -0.9383699208430163,
+            "phase_early": -0.8464295777435435
+          },
+          "best_minus_worst_mean_return_range": 0.14636050949936985,
+          "best_variant": "even_episodes",
+          "episode_count": 1024,
+          "friedman_raw_p": 7.509646379923772e-28,
+          "friedman_statistic": 137.06863839285506,
+          "material_at_practical_threshold": false,
+          "selection_aware_range_bootstrap_95_ci": [
+            0.09974873879414635,
+            0.1955823588240449
+          ],
+          "worst_variant": "episode_head"
+        },
+        "level3_calibset64": {
+          "artifact_count": 6,
+          "artifact_mean_returns": {
+            "episode_head": -2.2621494450137973,
+            "episode_tail": -0.9893074743793782,
+            "even_episodes": -2.741214480575127,
+            "fixed_random": -1.4684509249496487,
+            "odd_episodes": -2.282544703635338,
+            "phase_early": -2.154244088203317
+          },
+          "best_minus_worst_mean_return_range": 1.751907006195749,
+          "best_variant": "episode_tail",
+          "episode_count": 1024,
+          "friedman_raw_p": 8.654490627533354e-235,
+          "friedman_statistic": 1096.2544642857138,
+          "material_at_practical_threshold": true,
+          "selection_aware_range_bootstrap_95_ci": [
+            1.6268585135740175,
+            1.8769780073774736
+          ],
+          "worst_variant": "even_episodes"
+        }
+      },
+      "excluded_rules": [
+        "phase_middle",
+        "phase_late"
+      ],
+      "material_at_any_spec": true,
+      "practical_threshold_return": 0.5
+    },
+    "contrasts": {
+      "calibset256_level": {
+        "ci_95": [
+          0.040643483042480597,
+          0.11633150323395176
+        ],
+        "episode_count": 1024,
+        "from": "level0_calibset256",
+        "mean": 0.07848749313821618,
+        "range_change": -0.549522860336312,
+        "standard_error": 0.019308168416191623,
+        "to": "level3_calibset256"
+      },
+      "calibset64_level": {
+        "ci_95": [
+          -0.03496017868582106,
+          0.0025234211535832794
+        ],
+        "episode_count": 1024,
+        "from": "level0_calibset64",
+        "mean": -0.016218378766118893,
+        "range_change": -0.09722827447936311,
+        "standard_error": 0.009562142816174578,
+        "to": "level3_calibset64"
+      },
+      "level0_budget": {
+        "ci_95": [
+          -1.3402129103845775,
+          -1.0164130746638096
+        ],
+        "episode_count": 1024,
+        "from": "level0_calibset64",
+        "mean": -1.1783129925241935,
+        "range_change": 8.237444553483645,
+        "standard_error": 0.08260199890835912,
+        "to": "level0_calibset256"
+      },
+      "level3_budget": {
+        "ci_95": [
+          -1.2412435374389001,
+          -0.9259707038008165
+        ],
+        "episode_count": 1024,
+        "from": "level3_calibset64",
+        "mean": -1.0836071206198583,
+        "range_change": 7.785149967626696,
+        "standard_error": 0.08042674327502132,
+        "to": "level3_calibset256"
+      }
+    }
+  },
+  "status": "both_full_budget_headlines_persist"
+}

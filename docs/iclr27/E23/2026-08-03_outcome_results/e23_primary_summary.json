@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-08-03T14:12:15.607349+00:00",
+  "episode_table_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/outcomes_v1/e23_fetchreach_policy_artifact_episode_table.csv",
+  "episode_table_sha256": "1479108ef72cfbacab56cdaf66ee21024013e681264c5c37c6fb9e1daaeff21e",
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "inference_config_path": "configs/iclr27_e23_policy_inference_v1.json",
+  "inference_config_sha256": "7cba1fa447dad40e868da96fc8320ddaf2022b799ead2a8afd497c6f69f27e95",
+  "interpretation": "cross-policy calibration-support replication succeeds under the locked rule",
+  "outcome_summary_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/outcomes_v1/e23_outcome_summary.json",
+  "outcome_summary_sha256": "fef80767cbbc5b1a60c105b21390f7192d2f905709c7f473927d86491f38dd5e",
+  "policy_contrasts_path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_primary_policy_contrasts.csv",
+  "policy_contrasts_sha256": "b10787035056312ade87e62351bcaccf76121841420eb4fec1d794bd1c51b722",
+  "primary": {
+    "exact_two_sided_sign_flip_p": 0.015625,
+    "mean_return_contrast": 8.595223235929172,
+    "median_return_contrast": 9.17684329352137,
+    "policy_bootstrap_95_ci": [
+      4.42240130379734,
+      12.510736697098498
+    ],
+    "policy_count": 8,
+    "practical_threshold_return": 0.5,
+    "success": true,
+    "success_rule": "two-sided sign-flip p <= alpha, policy-bootstrap lower bound > 0, and median policy contrast > practical threshold"
+  },
+  "schema_version": 1,
+  "scope": "The independently trained policy is the top-level unit. This family tests one E21/E22-informed calibration-support contrast and does not validate CLAE as a general full-episode selector.",
+  "status": "primary_success"
+}

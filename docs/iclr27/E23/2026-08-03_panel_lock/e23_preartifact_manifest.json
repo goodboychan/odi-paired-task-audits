@@ -1,0 +1,488 @@
+{
+  "backend_artifacts_created": false,
+  "backend_outcomes_accessed": false,
+  "calibration_selection_arrays_read": [
+    "state_id",
+    "episode_id",
+    "t",
+    "observation",
+    "pi_fp32"
+  ],
+  "capability_summary_path": "docs/iclr27/E23/2026-08-03_capability/e23_capability_summary.json",
+  "capability_summary_sha256": "6b615ccf10ef79aa49e62dec94be17a306143d7202ab9b580d579402452f53d7",
+  "config_path": "configs/iclr27_e23_fetchreach_cross_policy_v1.json",
+  "config_sha256": "cc3c60bcbd8426ca22e05033b88327983ad8624cb995cf08e4246622d25e071e",
+  "created_utc": "2026-08-03T09:42:00.240215+00:00",
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "git_commit_before_preparation": "7e8216d79f9999ca748ef35dc680806acff32fee",
+  "next_action": "commit exact policy, source, panel, and calibration-input hashes; then lock backend compilation before creating artifacts",
+  "panel_checks": [
+    {
+      "name": "fixed_calibration_variants",
+      "pass": true
+    },
+    {
+      "name": "panel_state_count",
+      "pass": true
+    },
+    {
+      "name": "representative_support",
+      "pass": true
+    },
+    {
+      "name": "disjoint_seed_blocks",
+      "pass": true
+    },
+    {
+      "name": "policy_level_inference",
+      "pass": true
+    },
+    {
+      "name": "primary_backend_and_contrast",
+      "pass": true
+    }
+  ],
+  "policies": [
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/calibration_panel/states.npz",
+      "calibration_states_sha256": "b03ac77417daa4477ae3dc5c101d7c83f33a41ef239802e885745908af559f3a",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/measurement_panel/states.npz",
+      "measurement_states_sha256": "3cd7e2a91945e97141405098f8e0d32bad6e231c9d8a0abb0196169b464c6e63",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9510/controller/sb3_sac_model.zip",
+      "policy_seed": 9510,
+      "policy_sha256": "0f5a8312e15342af734b2565d26b983fc9768974d38ac8d61033535f141e4bdc",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "9a7c20ba079579119d1bfc086938aeeb657ed2dd2fa1adb5c9e35f6eedf0e9fe",
+        "sac_actor_onnx_export_summary.json": "2fdf923bef5660b6aeda1b31bf25b5364897eb1cf377ccde8536caa92a900748",
+        "sac_actor_reference_outputs.npz": "ed96a94afc5387889e702285e11b7df7c2cd32dbcf7c7f64da8d98623f2080ba",
+        "sac_actor_tanh.onnx": "5ad6ce076e1538f63a5ec185cdfc14e8cb6fb6a67f1b57b5de1821c926dacc54"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "d32c8e3cc0fc132b85f90564bd6e7d45d5d7719b427e89a2ac848e2489426d63",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "25286be676c5363102eadcabbf4ddea40d19603290a1cf69881c647eb38c3a97",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "0b9f139f21db2e189c11c994bbaab5a2fdec720f6236ab1cda8600a6cd8054ba",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "0344206b32e20e423862025d4e1b5d872a636b400a1b702d28ecd9e87979a7d7",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "b110bdefd206d6c947e6629ccd49e7b90e2580f6bce3f14e86ae68fa6e5ba885",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "27e9cc520f38ec5d978cbe4146dc34878f1fa6ee2a2776bfd43e9d87a52dbf8e",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9510/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/calibration_panel/states.npz",
+      "calibration_states_sha256": "bbf2633241b7252c54c0b4b7cc529b764898c83471d4c8d6d4e9a5085d6bc984",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/measurement_panel/states.npz",
+      "measurement_states_sha256": "1e0f1375c4db3381a245781cf86f25c3560436e026dfdb2c26c0a5e47b11bc71",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9511/controller/sb3_sac_model.zip",
+      "policy_seed": 9511,
+      "policy_sha256": "97bfb2027d756de9a2039524a27ff367a1451163f99f6a638540f8273ba4050a",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "bac4f9d142bace56351c039fa7177c2a27daa2ac18d5de7f4f05f61bf6053edd",
+        "sac_actor_onnx_export_summary.json": "4e70fa8a21c93e0a51872bdc19c3d4b9f6e59141b3aaa1532d4c7a359ac69b13",
+        "sac_actor_reference_outputs.npz": "e534bc1cb8e979e2d1c4246745d0d318ed2e27cf6c0fddbaaae4c95ba8fa0df5",
+        "sac_actor_tanh.onnx": "0ea87b71f127692aacc0eb49d24b6261db577c6b3d0ff6a1bd2877fc813a2cad"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "3bcce0891d234a04aca60e6b65b44134d5a8c61d1db92d63839877a97cfb971a",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "18f1df0ed9113e1bcd7b6bbf8f35fd67c7382b8ff90e41a1b1de884c1fa72a7d",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "ef834c8feca0e650988e249104e3ca651314c3db8c1b516145d72772c0b1c0de",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "10bfe7404499d6c7837f45f9a09890a06dc8789c698a22105e655ea6bf03c2da",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "ae8d6c1cec03621215cac89a8c08221eff667122b566ec0971ba2eb032c72bfe",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "00460e9f86d272f6de6727a9c58e42f02322dba0505b027ad9bdfc37301593b0",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9511/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/calibration_panel/states.npz",
+      "calibration_states_sha256": "a518b61dc547d23f391502160d1de2f543f53353f91b15580f7ff181ca9027a1",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/measurement_panel/states.npz",
+      "measurement_states_sha256": "186f87d0b7cf6dc20266ee2fad9d78c81a000bbacd9a6f3fcf61237549e631b2",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9512/controller/sb3_sac_model.zip",
+      "policy_seed": 9512,
+      "policy_sha256": "367b046cd8beceba6a171352fcbc55d064ae82c6609115be9848594b08f7b29b",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "3a8dc3fb74312bab177baa78b966d2226966de5029a3b364fdde81e09c06a5ff",
+        "sac_actor_onnx_export_summary.json": "8a257d6c7a1b6ed4832a3c4f748d1994f3a108860bbe35111b1d2d0e1029a277",
+        "sac_actor_reference_outputs.npz": "1727bedf15f4f524473555ab480abb57d2590a79edecab553aadd3b4a345c85d",
+        "sac_actor_tanh.onnx": "825054f3f141e1e67aaff49e95d3cef2f2d0565c3417ff642df0c67db6b308f6"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "9a5aced10b74ae6d3fe37265598656432e912392e8947d58d998e118211fb27e",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "6b3a123f23d02d017bd88bd3b80b80a5f7ff3ff511531ce78d031b4a3f36e356",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "0e2fde376db5a6ba7b6aee9bf85c85cbfb7f127bbb48c94a052d03225322124c",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "636becce73628721b3b79280c9c3e4d22d2fe3f260d90b28670c43c3b9524d07",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "c3eccac17e893658da0d1f40a3c644fcbfdf237c5386c366076c43420fbe3a6b",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "279255713a0cb4195ad3c0c349bde6ce6841484d66909562ff81953008ecd5b6",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9512/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/calibration_panel/states.npz",
+      "calibration_states_sha256": "051b2b93f0e89c65b0dc1d836ed4c721c9c043d877e4570d8039143925b14c49",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/measurement_panel/states.npz",
+      "measurement_states_sha256": "f1e36ac623e671205df422aab4449c885dd8bf26f0e09a0e0aebc0afcd8c024c",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9513/controller/sb3_sac_model.zip",
+      "policy_seed": 9513,
+      "policy_sha256": "bf1cbc7cf5d75ebb28539dd62f07634cb1c98293632405638ace5819c5aed53d",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "3ac5ed6987eaa9c1ac1ec7eb82040c3477e5da7b482754f01307c84949129ece",
+        "sac_actor_onnx_export_summary.json": "bad6b983f5c836a410106f5c302ce22e5af4fc4255007a3889875812b1e0a0ff",
+        "sac_actor_reference_outputs.npz": "5cf4792ef9123a150f52f2344ad0c69ee064af1ab5191f98ae26ca96335d8895",
+        "sac_actor_tanh.onnx": "2b5a0d5ca98b735176c7bb072ebbe4255fb775bcc8277d8b0a61f610189694bf"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "83c156bea7ff95cc82fcced60348127059d9511bc55277425d8e97f2b1a195ed",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "63ec55c1c2d0ec6c4ab40da58faed2b2bc2e3a162e11dd28e411db0f9e42f79a",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "9b5e1d8ecfa7d3856b4a3b7eb31894953c255dd8b7566695243e0070012a957e",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "8a5f327dbd19685039ecf0ffba6ca7cf5c5736dfe77a10fc5d4c4b090ddb772a",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "eedda3f13f94207dae1e8dab55e92a34596b1d2ff0ef77927b93ff3db7a9e6ac",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "8908c53ed6862978f464ba8e2a434a03f0b63bf69483f9628214fe4153a73640",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9513/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/calibration_panel/states.npz",
+      "calibration_states_sha256": "8959bd77c94946053c401555dd86dec390e2cea9dd2a429a0fd51aad2439d058",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/measurement_panel/states.npz",
+      "measurement_states_sha256": "1da57b299c8d5dad6f8c40960f9814c708070a2cd13742c4d45b587ce923196c",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9514/controller/sb3_sac_model.zip",
+      "policy_seed": 9514,
+      "policy_sha256": "b649c8e7b32e0a970d1a7fae9d46aa4ad68e1c1435bdb18dfaca42ef7be23030",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "19328c8ecbf9ad920a3657857ec927b1462bc98b40bba260a26b230b3a2261e7",
+        "sac_actor_onnx_export_summary.json": "0f8bdc39e7fc47da858c5a171ffd4c50331c78a2b673ce85888da40365f70888",
+        "sac_actor_reference_outputs.npz": "44dc886b620adbf8db4cd40554636e3300d86e6c59bc88f92f37f3c989a228f4",
+        "sac_actor_tanh.onnx": "41c801fd69f4f670dd77431814b0d62f1bd2b13940de4925c4120c83c8cf5d00"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "f41685d08ae1da977eb15bab6242d1dbe1552c516afe27f2db3fda80022b2394",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "9965db5353a4df0c40833350a5a0cd7017d523b3967f4722647ad53e6b17b945",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "db780c4e71ef26281c12d49ae71e66a77be2254c2506ac8e2e2f2d54afdb66fc",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "f801bc05428b0d3f3839e33fcd8e3b640df9afd4c0662ecac09b6b7d8291f2dc",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "c0e8db2bde1ff3e09b640ded7c3592129c0cfa83169d9038928b8a138aa317ce",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "36a3bb90085a1c9e10a15ea0a0267dde7a2251296b65dd61e0752a836b3e2639",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9514/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/calibration_panel/states.npz",
+      "calibration_states_sha256": "4781b5558e5506359684780a46be9bbacd5faa0a4aab053e29dee3278bbda6e3",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/measurement_panel/states.npz",
+      "measurement_states_sha256": "c19190907550bd2fc1a3376f0642b0e622e0f59a447ffa8a4f449da2dadd4041",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9515/controller/sb3_sac_model.zip",
+      "policy_seed": 9515,
+      "policy_sha256": "b5e42ae6677bfcbd436f7fca27608d5e77eb307e3ee819cb2b6530ba89a0d7f2",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "5f82f2316c01f38e0b0017135011fc2d278791bb31cd9bcba7bfcd1d0f457f99",
+        "sac_actor_onnx_export_summary.json": "2f06db16257265b4a2d6ad0104f0f32f9b5733b839d0f634ebbd1806042a6bd6",
+        "sac_actor_reference_outputs.npz": "2ef7156a8dde6656fd96e314de1c90d92f1d20347298cb041211b03d94e0a975",
+        "sac_actor_tanh.onnx": "f920bc7fb0b1a164ad208cf5de23398d49a8e569bef09159806d672a51c7cfd0"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "39f328e20925fe1779de6e27168869f2d62a82ed012d1ead6e8297f84bd4cf0b",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "51c40b7fad6e813db0849af06d44d96542ab3c98ea588cc74d9cf1f2dab7e3dc",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "edb62cc02ce8953c48483a9bfb9cc23474c4e2ec2a1397e27110e080e0328623",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "c0a5a1ed93af89a6b22a461ee211b2b2b5917ec9a9193a792d11ed5b70446fc4",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "d82ef36343931584448846fe24a2971812a5b2799e86b88540f55492a086167c",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "796d59df5522cf47417e945a5be99a7325544648ec331f049690864251549b47",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9515/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/calibration_panel/states.npz",
+      "calibration_states_sha256": "3a34f88080c6dbc13323831673ecb205d0485a0b358e4d0f830e28d9d306f5cf",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/measurement_panel/states.npz",
+      "measurement_states_sha256": "d61af0e71cf47dfe775800b02bd7fbaae8ecaa696aaf3d767c656f0e6a7476fd",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9516/controller/sb3_sac_model.zip",
+      "policy_seed": 9516,
+      "policy_sha256": "c7b108f92fe73b95508b5b5f85b6aa57db8478a77797ed6b9bad5932628471a9",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "11b9f0275336a5b11e32e1436891f3c8f01fad344a60b9e2a511ad01a6d4db71",
+        "sac_actor_onnx_export_summary.json": "c89179cbeef135f4c0c3d2d4d31da6fea145a0b572cb60dee30439033db89c2f",
+        "sac_actor_reference_outputs.npz": "d3d1714446d770f153023c13819ade07112f139d3d045581d8993e4685f7cfb7",
+        "sac_actor_tanh.onnx": "4ffdb6aab6a6c6ee75a30d0edc55ce341cff99f2b9ece8a2d6e7e303f2e02622"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "cfdc496044f2c724bc3641c7d099093f64249ca4179f8f42b3ee2cb3f001b66b",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "d4207a4b733236e79c7fdfc112f73e7e3e241eb2acb42bdfdffaecfb825608e2",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "b72ccd7217c60fcadd448372a45df45a24030b7f7809606b30e52a8897c4c79f",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "5a3d1b89f63107af88a3a8e017074a64d3b18640bb13a98902fc44c982ccf9df",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "ad0dd073362fab5355218ec3a93c0a532fe7bec91d32eb8d91296d8a61a0918a",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "07e8f788c5dc120aa98adf1c94b75f6202fc241c073f98a018a74fbc5dd11488",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9516/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    },
+    {
+      "calibration_seed_start": 121101,
+      "calibration_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/calibration_panel/states.npz",
+      "calibration_states_sha256": "d2891ea8af94519c9a08863f294ce033ca3df786902556fe8d247b6620e40191",
+      "measurement_seed_start": 122101,
+      "measurement_states_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/measurement_panel/states.npz",
+      "measurement_states_sha256": "1698ea9390f1a290ea4dfedef642cbbc02b56da986049e1ea29ce2629ba00b57",
+      "policy_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies/seed9517/controller/sb3_sac_model.zip",
+      "policy_seed": 9517,
+      "policy_sha256": "00a8407ed43df64c3d96e2ea55263e8518c110a9361915f4cce4cf6b6a9f2085",
+      "source_dir": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/source",
+      "source_hashes": {
+        "action_scale.json": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003",
+        "normalization.json": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c",
+        "policy_manifest.json": "51b667a623a0688bda1e53110f0c0b6e507cdbde5759419b90db701393b22e2b",
+        "sac_actor_onnx_export_summary.json": "4278266f25eeb1a0c205c86289234d27ef2fae5b6fbcb70a5fe587f3162ded1b",
+        "sac_actor_reference_outputs.npz": "284a7efe056bdaa8056d992fa5301124294800b58f808eeed8167ea583424ad5",
+        "sac_actor_tanh.onnx": "5f0a408e122d264eb265a8c0c7ccfe190ff045c254107b9815cd1248a4067b8e"
+      },
+      "variants": [
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_early/dfc64_observations.npy",
+          "dfc64_observations_sha256": "57b338999530c6d41b5c40e01005adf6d451b382242dac86f72d1a794c1d8863",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_early/reference_inputs.npz",
+          "reference_inputs_sha256": "5beb9f0c418e0bc5660799802cec7a129a5406975f162fab133f8c4247966de7",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_early/selection.json",
+          "selection_sha256": "7edbdbe63fce3792fe21014a28ac60ddefcdd8abec13d0674ea61cf53419e540",
+          "variant_id": "phase_early"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_middle/dfc64_observations.npy",
+          "dfc64_observations_sha256": "a8e48c1725f15808d0fb658e306e443867ec14ca2bac4968b48f62ad075eac2f",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_middle/reference_inputs.npz",
+          "reference_inputs_sha256": "fb142533b8cf617a684e6951dd731dbc89c81a37e3f5626717fa48187eeff45d",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/phase_middle/selection.json",
+          "selection_sha256": "16bae6a2aca6c7dada3379775eac0eed0b1d72cd3c4734520765ebae573eaf5f",
+          "variant_id": "phase_middle"
+        },
+        {
+          "dfc64_observations_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/fixed_random/dfc64_observations.npy",
+          "dfc64_observations_sha256": "30de18365dafc2401cdcec0197211cd15b44c0c26bb603e96754b03106e3a2f0",
+          "reference_inputs_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/fixed_random/reference_inputs.npz",
+          "reference_inputs_sha256": "850bdf1151c865a0a3f91125b6599105b0d395eff05ca353b55cb5b80e8996a2",
+          "selection_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/preartifact/seed9517/variants/fixed_random/selection.json",
+          "selection_sha256": "fec9f4a33d1747cbca6352e1d81289726e20dcfd6a8dfa4f700d5eae8c43d788",
+          "variant_id": "fixed_random"
+        }
+      ]
+    }
+  ],
+  "pretraining_checks": [
+    {
+      "name": "fixed_policy_seed_family",
+      "pass": true
+    },
+    {
+      "name": "fixed_training_budget",
+      "pass": true
+    },
+    {
+      "name": "minimum_policy_replication",
+      "pass": true
+    },
+    {
+      "name": "all_qualified_policies_included",
+      "pass": true
+    },
+    {
+      "name": "no_seed_replacement_or_extension",
+      "pass": true
+    },
+    {
+      "name": "fixed_calibration_family",
+      "pass": true
+    },
+    {
+      "name": "policy_is_inference_unit",
+      "pass": true
+    },
+    {
+      "name": "stage_prohibits_backend_outcomes",
+      "pass": true
+    }
+  ],
+  "qualified_policy_count": 8,
+  "qualified_policy_seeds": [
+    9510,
+    9511,
+    9512,
+    9513,
+    9514,
+    9515,
+    9516,
+    9517
+  ],
+  "schema_version": 1,
+  "stage": "outcome_blind_policy_export_panel_and_calibration_preparation",
+  "status": "prepared_pending_commit_and_artifact_lock",
+  "task_outcome_files_read_for_selection": []
+}

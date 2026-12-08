@@ -1,0 +1,35 @@
+{
+  "artifact_compilation_authorized": true,
+  "backend_outcomes_authorized": false,
+  "calibration_variants": [
+    "phase_early",
+    "phase_middle",
+    "fixed_random"
+  ],
+  "created_utc": "2026-08-03T09:43:43Z",
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "output_root": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo",
+  "panel_manifest_path": "docs/iclr27/E23/2026-08-03_panel_lock/e23_preartifact_manifest.json",
+  "panel_manifest_sha256": "808254e9a638e32dacf9fad39ac9fad8a753c6e4f6a89060a6794e96e5be1e48",
+  "qualified_policy_seeds": [
+    9510,
+    9511,
+    9512,
+    9513,
+    9514,
+    9515,
+    9516,
+    9517
+  ],
+  "schema_version": 1,
+  "stage": "post_panel_preartifact_compilation_authorization",
+  "toolchain": {
+    "compiler_host_alias": "udoo-bolt",
+    "edgetpu_compiler": "/home/chanseok/workspace/meta_calibration/tools/edgetpu_compiler/usr/bin/edgetpu_compiler",
+    "edgetpu_compiler_version": "16.0.384591198",
+    "hailo_dfc": "/home/chanseok/workspace/meta_calibration/.venvs/hailo-dfc-py310/bin/hailo",
+    "hailo_dfc_version": "3.33.1",
+    "tensorflow_version": "2.21.0",
+    "tflite_python": "/home/chanseok/workspace/AEP/.venv_mujoco/bin/python"
+  }
+}

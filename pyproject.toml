@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aep"
+version = "0.0.0"
+description = "Closed-loop amplification analysis for measured policy-quantization errors."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+  "numpy==2.4.6",
+  "pandas==3.0.3",
+  "pyyaml==6.0.3",
+  "scipy==1.17.1",
+]
+
+[project.optional-dependencies]
+layer1 = [
+  "pyarrow==24.0.0",
+]
+backend = [
+  "pyarrow==24.0.0",
+]
+onnx = [
+  "onnx==1.22.0",
+  "onnxruntime==1.27.0",
+]
+mujoco-rl = [
+  "gymnasium[mujoco]==1.2.3",
+  "onnx==1.22.0",
+  "stable-baselines3==2.8.0",
+  "torch==2.12.0",
+]
+robotics-rl = [
+  "gymnasium-robotics>=1.4,<1.5",
+]
+mjx = [
+  "jax>=0.7,<0.9",
+  "mujoco-mjx>=3.3,<3.5",
+]
+dev = [
+  "gymnasium==1.2.3",
+  "pyarrow==24.0.0",
+  "pytest==9.1.0",
+  "reportlab==5.0.0",
+  "ruff==0.15.22",
+]
+
+[dependency-groups]
+dev = [
+  "gymnasium==1.2.3",
+  "pyarrow==24.0.0",
+  "pytest==9.1.0",
+  "reportlab==5.0.0",
+  "ruff==0.15.22",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "requires_local_artifacts(paths): requires experiment inputs under gitignored runs/ paths",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["F"]
+
+[tool.uv]
+required-version = "==0.11.11"

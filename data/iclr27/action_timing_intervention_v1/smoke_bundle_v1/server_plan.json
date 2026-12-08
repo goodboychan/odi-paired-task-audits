@@ -1,0 +1,1236 @@
+{
+  "server": "fresh_policy_task_server_v1.py",
+  "server_sha256": "044da7d713a41d45a1176f800b9138d63bc5c977e17695762a8c145be18ee302",
+  "helper": "fresh_policy_fingerprint_v1.py",
+  "files": {
+    "fresh_policy_fingerprint_v1.py": "d7f1e99fa420ac818c4b69d64a9fa7d159793748b83938febe6246883bba6f2f",
+    "fresh_policy_task_server_v1.py": "044da7d713a41d45a1176f800b9138d63bc5c977e17695762a8c145be18ee302",
+    "hefs/disposable__episode_head__level0_calibset256.hef": "e9aca116e4060796ebeeda4f15e6724599a2ab9a685ded6702b8ecc602302fa7",
+    "hefs/disposable__episode_head__level3_calibset256.hef": "9e300111b8e98650b2057c2b38b9ef1df03f5cc6d23d4f0de64dbd7c886c17ee"
+  },
+  "environment": {
+    "device_identify": "Executing on device: 0001:01:00.0\nIdentifying board\nControl Protocol Version: 2\nFirmware Version: 4.20.0 (release,app,extended context switch buffer)\nLogger Version: 0\nBoard Name: Hailo-8\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\nDevice Architecture: HAILO8\nSerial Number: <N/A>\nPart Number: <N/A>\nProduct Name: <N/A>\n\n",
+    "executable": "/usr/bin/python3",
+    "hostname": "raspberrypi-hailo",
+    "packages": [
+      [
+        "Babel",
+        "2.10.3"
+      ],
+      [
+        "Flask",
+        "2.2.2"
+      ],
+      [
+        "Jinja2",
+        "3.1.2"
+      ],
+      [
+        "Mako",
+        "1.2.4.dev0"
+      ],
+      [
+        "Markdown",
+        "3.4.1"
+      ],
+      [
+        "MarkupSafe",
+        "2.1.2"
+      ],
+      [
+        "Pillow",
+        "9.4.0"
+      ],
+      [
+        "PyGObject",
+        "3.42.2"
+      ],
+      [
+        "PyJWT",
+        "2.6.0"
+      ],
+      [
+        "PyOpenGL",
+        "3.1.6"
+      ],
+      [
+        "PyQt5",
+        "5.15.9"
+      ],
+      [
+        "PyQt5-sip",
+        "12.11.1"
+      ],
+      [
+        "PyYAML",
+        "6.0"
+      ],
+      [
+        "Pygments",
+        "2.14.0"
+      ],
+      [
+        "RTIMULib",
+        "7.2.1"
+      ],
+      [
+        "Send2Trash",
+        "1.8.1b0"
+      ],
+      [
+        "Werkzeug",
+        "2.2.2"
+      ],
+      [
+        "argcomplete",
+        "2.0.0"
+      ],
+      [
+        "asgiref",
+        "3.6.0"
+      ],
+      [
+        "astroid",
+        "2.14.2"
+      ],
+      [
+        "asttokens",
+        "2.2.1"
+      ],
+      [
+        "attrs",
+        "22.2.0"
+      ],
+      [
+        "av",
+        "12.3.0"
+      ],
+      [
+        "beautifulsoup4",
+        "4.11.2"
+      ],
+      [
+        "blinker",
+        "1.5"
+      ],
+      [
+        "certifi",
+        "2022.9.24"
+      ],
+      [
+        "chardet",
+        "5.1.0"
+      ],
+      [
+        "charset-normalizer",
+        "3.0.1"
+      ],
+      [
+        "click",
+        "8.1.3"
+      ],
+      [
+        "colorama",
+        "0.4.6"
+      ],
+      [
+        "colorzero",
+        "2.0"
+      ],
+      [
+        "contextlib2",
+        "0.6.0.post1"
+      ],
+      [
+        "cryptography",
+        "38.0.4"
+      ],
+      [
+        "cryptography",
+        "38.0.4"
+      ],
+      [
+        "cupshelpers",
+        "1.0"
+      ],
+      [
+        "dbus-python",
+        "1.3.2"
+      ],
+      [
+        "dill",
+        "0.3.6"
+      ],
+      [
+        "distlib",
+        "0.3.6"
+      ],
+      [
+        "distro",
+        "1.8.0"
+      ],
+      [
+        "docutils",
+        "0.19"
+      ],
+      [
+        "filelock",
+        "3.9.0"
+      ],
+      [
+        "future",
+        "0.18.2"
+      ],
+      [
+        "gpiozero",
+        "2.0.1"
+      ],
+      [
+        "hailort",
+        "4.20.0"
+      ],
+      [
+        "html5lib",
+        "1.1"
+      ],
+      [
+        "idna",
+        "3.3"
+      ],
+      [
+        "importlib-metadata",
+        "4.12.0"
+      ],
+      [
+        "isort",
+        "5.6.4"
+      ],
+      [
+        "itsdangerous",
+        "2.1.2"
+      ],
+      [
+        "jedi",
+        "0.18.2"
+      ],
+      [
+        "jsonpointer",
+        "2.3"
+      ],
+      [
+        "jsonschema",
+        "4.10.3"
+      ],
+      [
+        "lazy-object-proxy",
+        "1.9.0"
+      ],
+      [
+        "lgpio",
+        "0.2.2.0"
+      ],
+      [
+        "libarchive-c",
+        "2.9"
+      ],
+      [
+        "libevdev",
+        "0.5"
+      ],
+      [
+        "logilab-common",
+        "1.9.8"
+      ],
+      [
+        "lxml",
+        "4.9.2"
+      ],
+      [
+        "mccabe",
+        "0.7.0"
+      ],
+      [
+        "meson",
+        "1.5.1"
+      ],
+      [
+        "more-itertools",
+        "8.10.0"
+      ],
+      [
+        "mypy",
+        "1.0.1"
+      ],
+      [
+        "mypy-extensions",
+        "0.4.3"
+      ],
+      [
+        "netaddr",
+        "0.8.0"
+      ],
+      [
+        "netifaces",
+        "0.11.0"
+      ],
+      [
+        "numpy",
+        "1.24.2"
+      ],
+      [
+        "oauthlib",
+        "3.2.2"
+      ],
+      [
+        "olefile",
+        "0.46"
+      ],
+      [
+        "parso",
+        "0.8.3"
+      ],
+      [
+        "pexpect",
+        "4.8.0"
+      ],
+      [
+        "pgzero",
+        "1.2"
+      ],
+      [
+        "picamera2",
+        "0.3.31"
+      ],
+      [
+        "pidng",
+        "4.0.9"
+      ],
+      [
+        "piexif",
+        "1.1.3"
+      ],
+      [
+        "pigpio",
+        "1.78"
+      ],
+      [
+        "pip",
+        "23.0.1"
+      ],
+      [
+        "platformdirs",
+        "2.6.0"
+      ],
+      [
+        "psutil",
+        "5.9.4"
+      ],
+      [
+        "ptyprocess",
+        "0.7.0"
+      ],
+      [
+        "pyOpenSSL",
+        "23.0.0"
+      ],
+      [
+        "pycairo",
+        "1.20.1"
+      ],
+      [
+        "pycryptodomex",
+        "3.11.0"
+      ],
+      [
+        "pycups",
+        "2.0.1"
+      ],
+      [
+        "pygame",
+        "2.1.2"
+      ],
+      [
+        "pyinotify",
+        "0.9.6"
+      ],
+      [
+        "pylint",
+        "2.16.2"
+      ],
+      [
+        "pyrsistent",
+        "0.18.1"
+      ],
+      [
+        "pyserial",
+        "3.5"
+      ],
+      [
+        "pysmbc",
+        "1.0.23"
+      ],
+      [
+        "python-apt",
+        "2.6.0"
+      ],
+      [
+        "python-dotenv",
+        "0.21.0"
+      ],
+      [
+        "python-prctl",
+        "1.8.1"
+      ],
+      [
+        "pytz",
+        "2022.7.1"
+      ],
+      [
+        "pyudev",
+        "0.24.0"
+      ],
+      [
+        "reportlab",
+        "3.6.12"
+      ],
+      [
+        "requests",
+        "2.28.1"
+      ],
+      [
+        "requests-oauthlib",
+        "1.3.0"
+      ],
+      [
+        "responses",
+        "0.18.0"
+      ],
+      [
+        "rfc3987",
+        "1.3.8"
+      ],
+      [
+        "roman",
+        "3.3"
+      ],
+      [
+        "rpi-lgpio",
+        "0.6"
+      ],
+      [
+        "sense-hat",
+        "2.6.0"
+      ],
+      [
+        "setuptools",
+        "66.1.1"
+      ],
+      [
+        "simplejpeg",
+        "1.8.1"
+      ],
+      [
+        "simplejson",
+        "3.18.3"
+      ],
+      [
+        "six",
+        "1.16.0"
+      ],
+      [
+        "smbus2",
+        "0.4.2"
+      ],
+      [
+        "soupsieve",
+        "2.3.2"
+      ],
+      [
+        "spidev",
+        "3.5"
+      ],
+      [
+        "ssh-import-id",
+        "5.10"
+      ],
+      [
+        "thonny",
+        "4.1.4"
+      ],
+      [
+        "toml",
+        "0.10.2"
+      ],
+      [
+        "tomlkit",
+        "0.11.7"
+      ],
+      [
+        "tqdm",
+        "4.64.1"
+      ],
+      [
+        "twython",
+        "3.8.2"
+      ],
+      [
+        "types-D3DShot",
+        "0.1"
+      ],
+      [
+        "types-DateTimeRange",
+        "1.2"
+      ],
+      [
+        "types-Deprecated",
+        "1.2"
+      ],
+      [
+        "types-Flask-Cors",
+        "3.0"
+      ],
+      [
+        "types-Flask-SQLAlchemy",
+        "2.5"
+      ],
+      [
+        "types-JACK-Client",
+        "0.5"
+      ],
+      [
+        "types-Markdown",
+        "3.4"
+      ],
+      [
+        "types-Pillow",
+        "9.3"
+      ],
+      [
+        "types-PyAutoGUI",
+        "0.9"
+      ],
+      [
+        "types-PyMySQL",
+        "1.0"
+      ],
+      [
+        "types-PyScreeze",
+        "0.1"
+      ],
+      [
+        "types-PyYAML",
+        "6.0"
+      ],
+      [
+        "types-Pygments",
+        "2.13"
+      ],
+      [
+        "types-SQLAlchemy",
+        "1.4.43"
+      ],
+      [
+        "types-Send2Trash",
+        "1.8"
+      ],
+      [
+        "types-aiofiles",
+        "22.1"
+      ],
+      [
+        "types-annoy",
+        "1.17"
+      ],
+      [
+        "types-appdirs",
+        "1.4"
+      ],
+      [
+        "types-aws-xray-sdk",
+        "2.10"
+      ],
+      [
+        "types-babel",
+        "2.11"
+      ],
+      [
+        "types-backports.ssl-match-hostname",
+        "3.7"
+      ],
+      [
+        "types-beautifulsoup4",
+        "4.11"
+      ],
+      [
+        "types-bleach",
+        "5.0"
+      ],
+      [
+        "types-boto",
+        "2.49"
+      ],
+      [
+        "types-braintree",
+        "4.17"
+      ],
+      [
+        "types-cachetools",
+        "5.2"
+      ],
+      [
+        "types-caldav",
+        "0.10"
+      ],
+      [
+        "types-certifi",
+        "2021.10.8"
+      ],
+      [
+        "types-cffi",
+        "1.15"
+      ],
+      [
+        "types-chardet",
+        "5.0"
+      ],
+      [
+        "types-chevron",
+        "0.14"
+      ],
+      [
+        "types-click-spinner",
+        "0.1"
+      ],
+      [
+        "types-colorama",
+        "0.4"
+      ],
+      [
+        "types-commonmark",
+        "0.9"
+      ],
+      [
+        "types-console-menu",
+        "0.7"
+      ],
+      [
+        "types-contextvars",
+        "2.4"
+      ],
+      [
+        "types-croniter",
+        "1.3"
+      ],
+      [
+        "types-cryptography",
+        "3.3"
+      ],
+      [
+        "types-dateparser",
+        "1.1"
+      ],
+      [
+        "types-decorator",
+        "5.1"
+      ],
+      [
+        "types-dj-database-url",
+        "1.0"
+      ],
+      [
+        "types-docopt",
+        "0.6"
+      ],
+      [
+        "types-docutils",
+        "0.19"
+      ],
+      [
+        "types-editdistance",
+        "0.6"
+      ],
+      [
+        "types-emoji",
+        "2.1"
+      ],
+      [
+        "types-entrypoints",
+        "0.4"
+      ],
+      [
+        "types-first",
+        "2.0"
+      ],
+      [
+        "types-flake8-2020",
+        "1.7"
+      ],
+      [
+        "types-flake8-bugbear",
+        "22.10.27"
+      ],
+      [
+        "types-flake8-builtins",
+        "2.0"
+      ],
+      [
+        "types-flake8-docstrings",
+        "1.6"
+      ],
+      [
+        "types-flake8-plugin-utils",
+        "1.3"
+      ],
+      [
+        "types-flake8-rst-docstrings",
+        "0.2"
+      ],
+      [
+        "types-flake8-simplify",
+        "0.19"
+      ],
+      [
+        "types-flake8-typing-imports",
+        "1.14"
+      ],
+      [
+        "types-fpdf2",
+        "2.5"
+      ],
+      [
+        "types-gdb",
+        "12.1"
+      ],
+      [
+        "types-google-cloud-ndb",
+        "1.11"
+      ],
+      [
+        "types-hdbcli",
+        "2.14"
+      ],
+      [
+        "types-html5lib",
+        "1.1"
+      ],
+      [
+        "types-httplib2",
+        "0.21"
+      ],
+      [
+        "types-humanfriendly",
+        "10.0"
+      ],
+      [
+        "types-invoke",
+        "1.7"
+      ],
+      [
+        "types-jmespath",
+        "1.0"
+      ],
+      [
+        "types-jsonschema",
+        "4.17"
+      ],
+      [
+        "types-keyboard",
+        "0.13"
+      ],
+      [
+        "types-ldap3",
+        "2.9"
+      ],
+      [
+        "types-mock",
+        "4.0"
+      ],
+      [
+        "types-mypy-extensions",
+        "0.4"
+      ],
+      [
+        "types-mysqlclient",
+        "2.1"
+      ],
+      [
+        "types-oauthlib",
+        "3.2"
+      ],
+      [
+        "types-openpyxl",
+        "3.0"
+      ],
+      [
+        "types-opentracing",
+        "2.4"
+      ],
+      [
+        "types-paho-mqtt",
+        "1.6"
+      ],
+      [
+        "types-paramiko",
+        "2.11"
+      ],
+      [
+        "types-parsimonious",
+        "0.10"
+      ],
+      [
+        "types-passlib",
+        "1.7"
+      ],
+      [
+        "types-passpy",
+        "1.0"
+      ],
+      [
+        "types-peewee",
+        "3.15"
+      ],
+      [
+        "types-pep8-naming",
+        "0.13"
+      ],
+      [
+        "types-playsound",
+        "1.3"
+      ],
+      [
+        "types-polib",
+        "1.1"
+      ],
+      [
+        "types-prettytable",
+        "3.4"
+      ],
+      [
+        "types-protobuf",
+        "3.20"
+      ],
+      [
+        "types-psutil",
+        "5.9"
+      ],
+      [
+        "types-psycopg2",
+        "2.9"
+      ],
+      [
+        "types-pyOpenSSL",
+        "22.1"
+      ],
+      [
+        "types-pyRFC3339",
+        "1.1"
+      ],
+      [
+        "types-pyaudio",
+        "0.2"
+      ],
+      [
+        "types-pycurl",
+        "7.45"
+      ],
+      [
+        "types-pyfarmhash",
+        "0.3"
+      ],
+      [
+        "types-pyflakes",
+        "2.5"
+      ],
+      [
+        "types-pyinstaller",
+        "5.6"
+      ],
+      [
+        "types-pynput",
+        "1.7"
+      ],
+      [
+        "types-pysftp",
+        "0.2"
+      ],
+      [
+        "types-pytest-lazy-fixture",
+        "0.6"
+      ],
+      [
+        "types-python-crontab",
+        "2.6"
+      ],
+      [
+        "types-python-dateutil",
+        "2.8"
+      ],
+      [
+        "types-python-gflags",
+        "3.1"
+      ],
+      [
+        "types-python-jose",
+        "3.3"
+      ],
+      [
+        "types-python-nmap",
+        "0.7"
+      ],
+      [
+        "types-python-slugify",
+        "6.1"
+      ],
+      [
+        "types-pytz",
+        "2022.6"
+      ],
+      [
+        "types-pyvmomi",
+        "7.0"
+      ],
+      [
+        "types-pywin32",
+        "304"
+      ],
+      [
+        "types-redis",
+        "4.3"
+      ],
+      [
+        "types-regex",
+        "2022.10.31"
+      ],
+      [
+        "types-requests",
+        "2.28"
+      ],
+      [
+        "types-retry",
+        "0.9"
+      ],
+      [
+        "types-setuptools",
+        "65.5"
+      ],
+      [
+        "types-simplejson",
+        "3.17"
+      ],
+      [
+        "types-singledispatch",
+        "3.7"
+      ],
+      [
+        "types-six",
+        "1.16"
+      ],
+      [
+        "types-slumber",
+        "0.7"
+      ],
+      [
+        "types-stdlib-list",
+        "0.8"
+      ],
+      [
+        "types-stripe",
+        "3.5"
+      ],
+      [
+        "types-tabulate",
+        "0.9"
+      ],
+      [
+        "types-termcolor",
+        "1.1"
+      ],
+      [
+        "types-toml",
+        "0.10"
+      ],
+      [
+        "types-toposort",
+        "1.7"
+      ],
+      [
+        "types-tqdm",
+        "4.64"
+      ],
+      [
+        "types-tree-sitter",
+        "0.20"
+      ],
+      [
+        "types-tree-sitter-languages",
+        "1.5"
+      ],
+      [
+        "types-ttkthemes",
+        "3.2"
+      ],
+      [
+        "types-typed-ast",
+        "1.5"
+      ],
+      [
+        "types-tzlocal",
+        "4.2"
+      ],
+      [
+        "types-ujson",
+        "5.5"
+      ],
+      [
+        "types-urllib3",
+        "1.26"
+      ],
+      [
+        "types-vobject",
+        "0.9"
+      ],
+      [
+        "types-waitress",
+        "2.1"
+      ],
+      [
+        "types-whatthepatch",
+        "1.0"
+      ],
+      [
+        "types-xmltodict",
+        "0.13"
+      ],
+      [
+        "types-xxhash",
+        "3.0"
+      ],
+      [
+        "types-zxcvbn",
+        "4.4"
+      ],
+      [
+        "typing_extensions",
+        "4.4.0"
+      ],
+      [
+        "uritemplate",
+        "4.1.1"
+      ],
+      [
+        "urllib3",
+        "1.26.12"
+      ],
+      [
+        "uv",
+        "0.11.15"
+      ],
+      [
+        "videodev2",
+        "0.0.4"
+      ],
+      [
+        "virtualenv",
+        "20.17.1+ds"
+      ],
+      [
+        "webcolors",
+        "1.11.1"
+      ],
+      [
+        "webencodings",
+        "0.5.1"
+      ],
+      [
+        "wheel",
+        "0.38.4"
+      ],
+      [
+        "wrapt",
+        "1.14.1"
+      ],
+      [
+        "zipp",
+        "1.0.0"
+      ]
+    ],
+    "platform": "Linux-6.12.96+rpt-rpi-2712-aarch64-with-glibc2.36",
+    "python": "3.11.2 (main, May 12 2026, 05:17:27) [GCC 12.2.0]",
+    "python_sha256": "304aa87a76ebb13fd22d253ac157f14980ff2cdb23e6274f3b045571405e07dc",
+    "runtime_files": {
+      "/usr/lib/python3/dist-packages/hailo_platform/__init__.py": "4aa0fb03ce5efd83f454dd8b91770e288d3b99ba0aff9ed8f35e08be0f688eb1",
+      "/usr/lib/python3/dist-packages/hailo_platform/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/common/logger/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "/usr/lib/python3/dist-packages/hailo_platform/common/logger/logger.py": "5a716405ad6a2e7d15412b7ce0b7a5fee6ef93aef0ef8dcced378441893b3202",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/__init__.py": "21b4f01400c60b703ce7942a1afd461aab3b68eb9457cef597f74e8531053632",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/control_object.py": "676b69b27c1917eb883c0a1a3c4017474f89f7ba2cf58aa4be929d522b6ed942",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/ethernet_utils.py": "b56bf4b28d2e6131607f5978ce87a30b6d19e0a9364b595728033b0c0c5a4b27",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailo_controller/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailo_controller/hailo_control_protocol.py": "f29f4dc803fc49f7ec3aa25511185181214f02751d672665c5b3c93117cf7b00",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailo_controller/i2c_slaves.py": "6943f01d74970d49752e1f48f3a06b1098e7f2db6a485879fd782637bcee25b5",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailo_controller/power_measurement.py": "d9b224b23e34daee9c0de8d94a370ab153be1c950f3f4d93017c89c631d0e04a",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailort/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hailort/pyhailort.py": "a1e3a60060486ca282990aa54a7780409a5003108faedc064a88992bd36c5726",
+      "/usr/lib/python3/dist-packages/hailo_platform/drivers/hw_object.py": "287df267087679024146ecbb9e265aeb4fa51301c1e606960b92f3353643fb04",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/_pyhailort.cpython-311-aarch64-linux-gnu.so": "5e71f77b54ff76e8bca7dd0d5c78fbbd8e58a9b19af107e539eac084eab3c097",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/control_object.py": "d8a9207f5ca2564f63787000cd7d5e2010cefc1118397383345f5abb4e89b913",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/ethernet_utils.py": "42a3f371976375ed6f1d17fcd7edc0303fac545c2cc4b89ecf07a4a045442db6",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/hailo_control_protocol.py": "940da1b0941069e7284a446c356395cf356bffe625d4e2bc714b7f676d22f940",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/hw_object.py": "3939e1876eb937918fc85413a4a1acde0615c0852f08be6914379f007c70023a",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/i2c_slaves.py": "b81da72901e1a191060fa89f7894d877cbc561a0bb491b6ad388926e21087999",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/power_measurement.py": "173fbf05a59f6cc441e1c54ce4a6178d27f14e593bb46c30e317300253d80d8c",
+      "/usr/lib/python3/dist-packages/hailo_platform/pyhailort/pyhailort.py": "e615e08510daf61296d6048e2ed9b2e4f9415b80b2ca327d33fc002690b3ce3b",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/base_utils.py": "bb0f527aac37c3295e405ecc4cdce865d863dadecd76c85fb8c2011fc25b6fda",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/hailo_device_utils.py": "95a50cda8d4a1f46684fe493e56b7ffb5d8f222c7b508db04a6176e8d5634676",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/hailocli_commands.py": "9fdc95338bf7f36a954c19953c0d4413e8e6219cf8364e43b91ccca39b48578b",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/main.py": "19e4f092c6d4009350a4807751daf74e11de08c788050d59f1bba71eb4b77f2c",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/hailocli/version_action.py": "8f10e65d3f3dc39d65353caa1252f8fcb7088e61e71e77421429679e484407c9",
+      "/usr/lib/python3/dist-packages/hailo_platform/tools/udp_rate_limiter.py": "3d4c55446bfc49e6aecba6aee0feefeff3caa3b33c12e4960e1e327371237803"
+    }
+  },
+  "runtime_log_pattern": "hailort(\\.\\d+)?\\.log",
+  "smoke_cells": [
+    {
+      "id": "disposable__episode_head__level0_calibset256",
+      "group": "disposable",
+      "variant": "episode_head",
+      "spec": "level0_calibset256",
+      "hef": "hefs/disposable__episode_head__level0_calibset256.hef",
+      "hef_sha256": "e9aca116e4060796ebeeda4f15e6724599a2ab9a685ded6702b8ecc602302fa7",
+      "panel": "panels/disposable.npy",
+      "panel_sha256": "0a3eb237a1efd7a6ca9a5ad3838727a42742fbae5f1eb47abfdd108702f370ea",
+      "io": {
+        "obs_dim": 13,
+        "action_dim": 4,
+        "input_shape": [
+          1,
+          1,
+          13
+        ],
+        "output_shape": [
+          4
+        ],
+        "normalization": {
+          "actor_input_key": "observation",
+          "in_graph": false,
+          "input_dim": 13,
+          "input_key": "observation",
+          "mode": "identity",
+          "raw_input_key": "sim_state",
+          "type": "external"
+        },
+        "action_scale": {
+          "action_dim": 4,
+          "action_scaling_in_graph": true,
+          "bounds": [
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ]
+          ],
+          "clip_in_graph": false,
+          "measurement_output": "deterministic_env_action",
+          "output_mode": "tanh_in_graph_action_scaled",
+          "tanh_in_graph": true,
+          "type": "sac_tanh_scaled_in_graph"
+        },
+        "observation_semantics": "float32 observation[10] followed by desired_goal[3]; deterministic SAC mean, in-graph tanh and action scaling, external environment clipping; exact exported contract verified before freeze",
+        "external_clip": true,
+        "input_dtype": "float32",
+        "output_dtype": "float32",
+        "row_batch_size": 1,
+        "interface": "PCIe",
+        "quantized_streams": false
+      },
+      "source_panel": "data/iclr27/fresh_policy_decision_v1/compile_bundle_v2/sources/disposable/fidelity.npz",
+      "source_panel_sha256": "6b353be585c3a0f22c9f70c591be101cabb7893efa5467928c00d968b2ad4506"
+    },
+    {
+      "id": "disposable__episode_head__level3_calibset256",
+      "group": "disposable",
+      "variant": "episode_head",
+      "spec": "level3_calibset256",
+      "hef": "hefs/disposable__episode_head__level3_calibset256.hef",
+      "hef_sha256": "9e300111b8e98650b2057c2b38b9ef1df03f5cc6d23d4f0de64dbd7c886c17ee",
+      "panel": "panels/disposable.npy",
+      "panel_sha256": "0a3eb237a1efd7a6ca9a5ad3838727a42742fbae5f1eb47abfdd108702f370ea",
+      "io": {
+        "obs_dim": 13,
+        "action_dim": 4,
+        "input_shape": [
+          1,
+          1,
+          13
+        ],
+        "output_shape": [
+          4
+        ],
+        "normalization": {
+          "actor_input_key": "observation",
+          "in_graph": false,
+          "input_dim": 13,
+          "input_key": "observation",
+          "mode": "identity",
+          "raw_input_key": "sim_state",
+          "type": "external"
+        },
+        "action_scale": {
+          "action_dim": 4,
+          "action_scaling_in_graph": true,
+          "bounds": [
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ],
+            [
+              -1.0,
+              1.0
+            ]
+          ],
+          "clip_in_graph": false,
+          "measurement_output": "deterministic_env_action",
+          "output_mode": "tanh_in_graph_action_scaled",
+          "tanh_in_graph": true,
+          "type": "sac_tanh_scaled_in_graph"
+        },
+        "observation_semantics": "float32 observation[10] followed by desired_goal[3]; deterministic SAC mean, in-graph tanh and action scaling, external environment clipping; exact exported contract verified before freeze",
+        "external_clip": true,
+        "input_dtype": "float32",
+        "output_dtype": "float32",
+        "row_batch_size": 1,
+        "interface": "PCIe",
+        "quantized_streams": false
+      },
+      "source_panel": "data/iclr27/fresh_policy_decision_v1/compile_bundle_v2/sources/disposable/fidelity.npz",
+      "source_panel_sha256": "6b353be585c3a0f22c9f70c591be101cabb7893efa5467928c00d968b2ad4506"
+    }
+  ],
+  "cohort_cells": [],
+  "permission_names": {},
+  "call_counts": {
+    "smoke": 1700
+  }
+}

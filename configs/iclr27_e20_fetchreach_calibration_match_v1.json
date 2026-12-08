@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e20_fetchreach_calibration_match_v1",
+  "lock_date": "2026-08-03",
+  "status": "locked_before_fresh_artifact_compilation_or_task_outcome",
+  "scope": {
+    "question": "Can a bounded family of newly compiled FetchReach artifacts provide a fresh pair with matched scalar fidelity, distinct error direction, and different actual task performance?",
+    "stage_authorized_by_this_config": "calibration preparation, compilation, repeated fixed-state action dumps, and outcome-blind pair selection only",
+    "outcome_authorization": "No full-episode task outcome may be accessed unless one pair passes every gate, its selection result is committed, and a separate exact outcome lock is committed and pushed.",
+    "known_outcomes": "E18 reference EdgeTPU and Hailo outcomes are known, but neither reference artifact is a candidate in E20.",
+    "prohibited_interpretations": [
+      "candidate selection establishes that direction alone causes a task effect",
+      "a cross-runtime pair isolates a compiler or hardware component",
+      "a stopped precheck is evidence of equal task behavior",
+      "the family may be expanded or thresholds relaxed after fixed-state actions are inspected"
+    ]
+  },
+  "policy": {
+    "environment": "FetchReachDense-v4",
+    "model_path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "model_sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "capability_reference": "E18 FP32 terminal success 1.0 on the locked 128-seed capability block",
+    "measurement_panel_seed": 19602,
+    "measurement_panel_episodes": 16,
+    "measurement_panel_states": 800
+  },
+  "paths": {
+    "calibration_source_states": "runs/fetchreach_robotics_pc/seed9500/state_panel/states.npz",
+    "source_onnx": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/sac_actor_tanh.onnx",
+    "source_manifest": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/policy_manifest.json",
+    "normalization": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+    "action_scale": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+    "family_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/family",
+    "measurement_panel_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel",
+    "measurement_states": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+    "compile_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/compiled",
+    "edgetpu_dump_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/dumps/edgetpu",
+    "hailo_dump_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/dumps/hailo",
+    "precheck_output_dir": "docs/iclr27/E20/2026-08-03_calibration_match_precheck"
+  },
+  "calibration_family": {
+    "variant_ids": [
+      "episode_head",
+      "episode_tail",
+      "even_episodes",
+      "odd_episodes",
+      "phase_early",
+      "phase_middle",
+      "phase_late",
+      "fixed_random"
+    ],
+    "representative_count": 256,
+    "dfc_count": 64,
+    "fixed_random_seed": 20260820,
+    "selection_fields": ["episode_id", "t", "row_index"],
+    "forbidden_selection_fields": ["reward_fp32", "goal_distance", "task return", "success", "CLAE"]
+  },
+  "runtime_families": [
+    {
+      "runtime_family": "edgetpu",
+      "compile_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/compiled",
+      "dump_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/dumps/edgetpu",
+      "model_glob": "edgetpu/*_edgetpu.tflite"
+    },
+    {
+      "runtime_family": "hailo",
+      "compile_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/compiled",
+      "dump_root": "runs/iclr27/E20/fetchreach_calibration_match_v1/dumps/hailo",
+      "model_glob": "hailo/*.hef"
+    }
+  ],
+  "action_bounds": {
+    "low": [-1.0, -1.0, -1.0, -1.0],
+    "high": [1.0, 1.0, 1.0, 1.0]
+  },
+  "gates": {
+    "min_common_states": 512,
+    "max_mean_l2_ratio": 1.1,
+    "max_action_rmse_ratio": 1.1,
+    "max_median_cosine": 0.7,
+    "min_fraction_cosine_lt_0p3": 0.25,
+    "direction_norm_floor": 1e-12,
+    "repeatability_tolerance": 1e-09,
+    "require_fresh_task_outcomes": true
+  },
+  "pair_selection": {
+    "eligibility": "all scalar, direction, repeatability, support, and freshness gates are conjunctive",
+    "priority": [
+      "same runtime family before cross-runtime pairs",
+      "smallest maximum of mean-L2 and RMSE symmetric ratios",
+      "smallest sum of the two scalar ratios",
+      "smallest median cosine",
+      "lexicographic candidate IDs"
+    ],
+    "CLAE_used_for_selection": false,
+    "task_outcome_used_for_selection": false
+  },
+  "prospective_outcome_skeleton": {
+    "fresh_seed_start": 102101,
+    "fresh_seed_count": 512,
+    "episode_cap": 50,
+    "primary": "two-sided paired dense-return difference between the selected artifacts",
+    "practical_threshold_return": 0.5,
+    "secondary": ["terminal success", "final goal distance", "minimum goal distance"],
+    "note": "This skeleton is not an outcome lock. Exact artifact hashes, condition order, code hashes, and inference seeds must be committed after pair selection and before rollout."
+  },
+  "fixed_inputs": [
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/state_panel/states.npz",
+      "sha256": "43f49313632d1a1e5dc6205d1f57f783b7e8e9a335eb9b4cbc0abb7430f54184"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+      "sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/sac_actor_tanh.onnx",
+      "sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/policy_manifest.json",
+      "sha256": "235efdb2b346dcadcc06905b67d2520cbb8f8fbf263afed1c379927f9865623b"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/normalization.json",
+      "sha256": "6171fdb77cb1530c26a3d1642671b7a6f745212fbf36d029600d0f57c3fed71c"
+    },
+    {
+      "path": "runs/fetchreach_robotics_pc/seed9500/sac_actor_onnx/action_scale.json",
+      "sha256": "715a0f00122ff527934d2a8fe882ef5da9a2e2e3b6356c45418841dfe6f2c003"
+    }
+  ]
+}

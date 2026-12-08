@@ -1,0 +1,757 @@
+{
+  "role": "Post-outcome description; not registered, decides no claim.",
+  "panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+  "outcomes_sha256": "34e19fd4f99eb9aedcbae8b77e0805ae12f939bcfb86eed5d46f8e53317ddcb2",
+  "phases": {
+    "early": [
+      0,
+      15
+    ],
+    "middle": [
+      16,
+      31
+    ],
+    "late": [
+      32,
+      49
+    ]
+  },
+  "rules": {
+    "episode_head": {
+      "har_sha256": "f7f0b91053147e110d93ff93b6175c28efda684b936d804a285c3e1b4dbf632d",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.20364491641521454
+          ],
+          "element_fraction_outside": {
+            "early": 9.1552734375e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0234375,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            1.0739260911941528
+          ],
+          "element_fraction_outside": {
+            "early": 4.57763671875e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.01171875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.0072556734085083,
+            0.9993864893913269
+          ],
+          "element_fraction_outside": {
+            "early": 0.0029296875,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.01171875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "c8aeeb424aea2c0e3b62918d5ab1ebe95e9303f0cb53c174c496ad139341ce3b",
+        "component_fraction_at_bound": {
+          "early": 0.0009765625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.00390625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.05237372416559083,
+          "middle": 0.056024850375251845,
+          "late": 0.05616756911816386
+        },
+        "action_max": 0.9993864893913269,
+        "action_min": -0.9993864893913269
+      },
+      "edgetpu": {
+        "dump_sha256": "388b883af40489ab1e42564d7ebc88843f95c95954ed36648f50a7594dd14e7e",
+        "action_max": 0.9921875,
+        "action_min": -1.0,
+        "mean_abs_action_error": {
+          "early": 0.03633988241199404,
+          "middle": 0.036513404455035925,
+          "late": 0.0376391709368262
+        },
+        "outcome": {
+          "return_loss": 0.32638404387606396,
+          "terminal_success": 0.9169921875
+        }
+      },
+      "outcome": {
+        "return_loss": 0.30397462103514944,
+        "terminal_success": 0.9267578125
+      }
+    },
+    "episode_tail": {
+      "har_sha256": "cc4eb13e91bd135245a1eb20221f6e8c73897895ec9b8ce216009b4920194fcb",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.2160254716873169
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            1.010878086090088
+          ],
+          "element_fraction_outside": {
+            "early": 6.103515625e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.015625,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.0077639818191528,
+            0.9998908042907715
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "59960659692d5c486fdd3b03bc98fac8cbcf84991a014c543223fdc909616294",
+        "component_fraction_at_bound": {
+          "early": 0.0029296875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.01171875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.045799499434906465,
+          "middle": 0.04825464154055226,
+          "late": 0.04950267402293523
+        },
+        "action_max": 0.9998908042907715,
+        "action_min": -0.9998908042907715
+      },
+      "edgetpu": {
+        "dump_sha256": "9dbdeef14042ba1f230d7e0eba94dc240a3f0b613a7603db8ca604de7779a016",
+        "action_max": 0.9921875,
+        "action_min": -0.9921875,
+        "mean_abs_action_error": {
+          "early": 0.05359233822673559,
+          "middle": 0.062159901252016425,
+          "late": 0.061343082382033266
+        },
+        "outcome": {
+          "return_loss": 0.1420913150613647,
+          "terminal_success": 0.9658203125
+        }
+      },
+      "outcome": {
+        "return_loss": 0.17641955449904909,
+        "terminal_success": 0.9638671875
+      }
+    },
+    "even_episodes": {
+      "har_sha256": "f7281256a0c9a403339488b4e92adbe328cfca78bf895e6017a880388c1c2613",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.2160254716873169
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            1.0739262104034424
+          ],
+          "element_fraction_outside": {
+            "early": 4.57763671875e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.01171875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.0077639818191528,
+            0.9998908042907715
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "54d068bce18bac164c1b42df6dbfecf7d6592cb76b51cf1f3fc7b2d53a741be2",
+        "component_fraction_at_bound": {
+          "early": 0.00390625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.015625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.04570791574133182,
+          "middle": 0.04701575428043725,
+          "late": 0.04655385291294402
+        },
+        "action_max": 0.9998908042907715,
+        "action_min": -0.9998908042907715
+      },
+      "edgetpu": {
+        "dump_sha256": "bae0b140aaf80879c469b31cffe97b9193ab516e248829ec4c2c92069c015bc4",
+        "action_max": 0.9921875,
+        "action_min": -1.0,
+        "mean_abs_action_error": {
+          "early": 0.05380249198060483,
+          "middle": 0.06359028443694115,
+          "late": 0.06132654478359553
+        },
+        "outcome": {
+          "return_loss": 0.13970917517678044,
+          "terminal_success": 0.966796875
+        }
+      },
+      "outcome": {
+        "return_loss": 0.15721771632448447,
+        "terminal_success": 0.9658203125
+      }
+    },
+    "fixed_random": {
+      "har_sha256": "121472e54e511cdb6b4b1bcbca7ce9a046f237ac8a4cb74987dfa1b502f161ed",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.2160254716873169
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            0.9485584497451782
+          ],
+          "element_fraction_outside": {
+            "early": 0.0001373291015625,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.02734375,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.0077639818191528,
+            0.9998908042907715
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "8a57d1be3656975a836af4d237c54dee8cc35d2af0f55f766dde08ae6d298cee",
+        "component_fraction_at_bound": {
+          "early": 0.0029296875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.01171875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.07677144443823636,
+          "middle": 0.08269316262339999,
+          "late": 0.0838308735692408
+        },
+        "action_max": 0.9998908042907715,
+        "action_min": -0.9998908042907715
+      },
+      "edgetpu": {
+        "dump_sha256": "a29f400db33f7803997c2143ef531cdaba24242dba6ebe62e699bd165bef748a",
+        "action_max": 0.9921875,
+        "action_min": -1.0,
+        "mean_abs_action_error": {
+          "early": 0.05257145210634917,
+          "middle": 0.060218768077902496,
+          "late": 0.05991837832455834
+        },
+        "outcome": {
+          "return_loss": 0.14325163691120013,
+          "terminal_success": 0.9677734375
+        }
+      },
+      "outcome": {
+        "return_loss": 0.4428740185389237,
+        "terminal_success": 0.923828125
+      }
+    },
+    "odd_episodes": {
+      "har_sha256": "06d8e76ee3bbae2417af9a734e89cdee13468bedba45fafd789f7958bf02a15d",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.23027926683425903
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            1.0794800519943237
+          ],
+          "element_fraction_outside": {
+            "early": 3.0517578125e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0078125,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.007495403289795,
+            0.9996243715286255
+          ],
+          "element_fraction_outside": {
+            "early": 0.0029296875,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.01171875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "e9f1205d718188f8d3c8b71797af717e72f7dd99b41a1892786d2c3aab6b6d6a",
+        "component_fraction_at_bound": {
+          "early": 0.0029296875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.01171875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.042323297671828186,
+          "middle": 0.04469836503267288,
+          "late": 0.04423583107483056
+        },
+        "action_max": 0.9996243715286255,
+        "action_min": -0.9996243715286255
+      },
+      "edgetpu": {
+        "dump_sha256": "a6c9e41e3796f496b58e1a0737389e3f30ff37e003c9234bc9df6e8e2debced6",
+        "action_max": 0.9921875,
+        "action_min": -1.0,
+        "mean_abs_action_error": {
+          "early": 0.039544501109048724,
+          "middle": 0.04227496939711273,
+          "late": 0.04289888575052222
+        },
+        "outcome": {
+          "return_loss": 0.326023496867757,
+          "terminal_success": 0.916015625
+        }
+      },
+      "outcome": {
+        "return_loss": 0.23802418945023432,
+        "terminal_success": 0.9462890625
+      }
+    },
+    "phase_early": {
+      "har_sha256": "10e1ea31018b8a429b7e5605b66caa6c236c12aacb21a011b561b0e671f6fd91",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.23027926683425903
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            1.0794802904129028
+          ],
+          "element_fraction_outside": {
+            "early": 3.0517578125e-05,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0078125,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -1.0077639818191528,
+            0.9998908042907715
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "d5fea002329c4f59296b4a4ca3d51a0ca2d05a5b532cba316cc56c49d354f654",
+        "component_fraction_at_bound": {
+          "early": 0.00390625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.015625,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.04758606352243078,
+          "middle": 0.054277018367429264,
+          "late": 0.05483854228643597
+        },
+        "action_max": 0.9998908042907715,
+        "action_min": -0.9998908042907715
+      },
+      "edgetpu": {
+        "dump_sha256": "0bd1b1c40bf50b2e9c01b00e00b47a24f109e26720190e14ecadb0e868981aaf",
+        "action_max": 0.9921875,
+        "action_min": -1.0,
+        "mean_abs_action_error": {
+          "early": 0.054522680351510644,
+          "middle": 0.06537882972043008,
+          "late": 0.06402063209356533
+        },
+        "outcome": {
+          "return_loss": 0.14381202069986565,
+          "terminal_success": 0.9638671875
+        }
+      },
+      "outcome": {
+        "return_loss": 0.17406581402589605,
+        "terminal_success": 0.95703125
+      }
+    },
+    "phase_late": {
+      "har_sha256": "8384faa16c88200ab22e2352c60123207170a6f5029bd6dc6a4868eac3a5182e",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.28368330001831055
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            0.9032331109046936
+          ],
+          "element_fraction_outside": {
+            "early": 0.0001983642578125,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.04296875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -0.6555055379867554,
+            0.20169401168823242
+          ],
+          "element_fraction_outside": {
+            "early": 0.146484375,
+            "middle": 0.015625,
+            "late": 0.015625
+          },
+          "state_fraction_any_outside": {
+            "early": 0.2421875,
+            "middle": 0.0625,
+            "late": 0.0625
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "129a794be5325274de3478c2e796cac07823c8bdda5959a54dc12bfbd2c3fb8b",
+        "component_fraction_at_bound": {
+          "early": 0.12109375,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.20703125,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.11784126417660445,
+          "middle": 0.03935497921338538,
+          "late": 0.037953130490172446
+        },
+        "action_max": 0.20169401168823242,
+        "action_min": -0.6555055379867554
+      },
+      "edgetpu": {
+        "dump_sha256": "b15dd361d87bdf6ee3d792aa66fc9e9dfa06311992db60d11ae139d9e67e9ba3",
+        "action_max": 0.203125,
+        "action_min": -0.640625,
+        "mean_abs_action_error": {
+          "early": 0.1027665272122249,
+          "middle": 0.05543097201734781,
+          "late": 0.05559174876867069
+        },
+        "outcome": {
+          "return_loss": 0.6289028409621813,
+          "terminal_success": 0.978515625
+        }
+      },
+      "outcome": {
+        "return_loss": 14.965175277245308,
+        "terminal_success": 0.2197265625
+      }
+    },
+    "phase_middle": {
+      "har_sha256": "02f59cfd2435bf1341c3786f9571af7befb90fd75c730b77cc51c157a5172050",
+      "fp32_max_abs_error": 1.7056573581308854e-06,
+      "layers": {
+        "conv1": {
+          "range": [
+            0.0,
+            0.2836834490299225
+          ],
+          "element_fraction_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.0,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv2": {
+          "range": [
+            0.0,
+            0.9033044576644897
+          ],
+          "element_fraction_outside": {
+            "early": 0.0001983642578125,
+            "middle": 0.0,
+            "late": 0.0
+          },
+          "state_fraction_any_outside": {
+            "early": 0.04296875,
+            "middle": 0.0,
+            "late": 0.0
+          }
+        },
+        "conv3": {
+          "range": [
+            -0.655499279499054,
+            0.20169208943843842
+          ],
+          "element_fraction_outside": {
+            "early": 0.146484375,
+            "middle": 0.015625,
+            "late": 0.015625
+          },
+          "state_fraction_any_outside": {
+            "early": 0.2421875,
+            "middle": 0.0625,
+            "late": 0.0625
+          }
+        }
+      },
+      "device": {
+        "dump_sha256": "a5400371ecd9a4fc31c54d07d74b564a16e93ac612314ecb3d1d9f61d72d02a9",
+        "component_fraction_at_bound": {
+          "early": 0.123046875,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "state_fraction_any_at_bound": {
+          "early": 0.2109375,
+          "middle": 0.0,
+          "late": 0.0
+        },
+        "mean_abs_action_error": {
+          "early": 0.12298305838021406,
+          "middle": 0.04165770964027615,
+          "late": 0.0404332257482262
+        },
+        "action_max": 0.20169208943843842,
+        "action_min": -0.655499279499054
+      },
+      "edgetpu": {
+        "dump_sha256": "1cd9d10d36cb0781040570fd434b253788528a569ca87ff959af3ec67f450437",
+        "action_max": 0.203125,
+        "action_min": -0.6484375,
+        "mean_abs_action_error": {
+          "early": 0.10355316987261176,
+          "middle": 0.06168624910060316,
+          "late": 0.06184697880720099
+        },
+        "outcome": {
+          "return_loss": 0.6287111428184023,
+          "terminal_success": 0.9794921875
+        }
+      },
+      "outcome": {
+        "return_loss": 15.083414747454981,
+        "terminal_success": 0.2138671875
+      }
+    }
+  }
+}

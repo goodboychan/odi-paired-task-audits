@@ -1,0 +1,194 @@
+{
+  "condition_summary_path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_descriptive_condition_summary.csv",
+  "condition_summary_sha256": "7f5a5583863e0cb22345d5c813f1420c074ca713d9d39210d6007dc2c5e7692b",
+  "edgetpu_phase_early_minus_middle": {
+    "condition_a": "edgetpu_phase_early",
+    "condition_b": "edgetpu_phase_middle",
+    "mean_policy_return_contrast": 0.6221283276453035,
+    "mean_policy_terminal_success_contrast": 0.0439453125,
+    "median_policy_return_contrast": 0.3419184825303414,
+    "policy_count": 8,
+    "policy_values": [
+      {
+        "ever_success_contrast": 0.34765625,
+        "policy_seed": 9510,
+        "return_contrast": 2.610557259383447,
+        "terminal_success_contrast": 0.34765625
+      },
+      {
+        "ever_success_contrast": 0.01953125,
+        "policy_seed": 9511,
+        "return_contrast": 0.6533723889440317,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9512,
+        "return_contrast": 0.2883899467454407,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9513,
+        "return_contrast": 0.28267859491941083,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9514,
+        "return_contrast": 0.1434813624460184,
+        "terminal_success_contrast": 0.00390625
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9515,
+        "return_contrast": 0.12455405589506807,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9516,
+        "return_contrast": 0.47854599451376845,
+        "terminal_success_contrast": -0.00390625
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9517,
+        "return_contrast": 0.3954470183152421,
+        "terminal_success_contrast": 0.00390625
+      }
+    ],
+    "positive_return_policy_count": 8,
+    "return_above_0_5_policy_count": 2
+  },
+  "episode_table_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/outcomes_v1/e23_fetchreach_policy_artifact_episode_table.csv",
+  "episode_table_sha256": "1479108ef72cfbacab56cdaf66ee21024013e681264c5c37c6fb9e1daaeff21e",
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "hailo_phase_early_minus_fixed_random": {
+    "condition_a": "hailo_phase_early",
+    "condition_b": "hailo_fixed_random",
+    "mean_policy_return_contrast": 0.031085951720133592,
+    "mean_policy_terminal_success_contrast": -0.00390625,
+    "median_policy_return_contrast": 0.03435509190181302,
+    "policy_count": 8,
+    "policy_values": [
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9510,
+        "return_contrast": -0.02404257062327697,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9511,
+        "return_contrast": 0.03932976931042609,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9512,
+        "return_contrast": 0.029380414493199947,
+        "terminal_success_contrast": -0.0078125
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9513,
+        "return_contrast": 0.048470998768219586,
+        "terminal_success_contrast": -0.00390625
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9514,
+        "return_contrast": 0.1815875699420746,
+        "terminal_success_contrast": -0.01171875
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9515,
+        "return_contrast": 0.09171367316439571,
+        "terminal_success_contrast": -0.0078125
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9516,
+        "return_contrast": -0.11575819611416271,
+        "terminal_success_contrast": 0.0
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9517,
+        "return_contrast": -0.001994045179807502,
+        "terminal_success_contrast": 0.0
+      }
+    ],
+    "positive_return_policy_count": 5,
+    "return_above_0_5_policy_count": 0
+  },
+  "hailo_phase_early_minus_middle": {
+    "condition_a": "hailo_phase_early",
+    "condition_b": "hailo_phase_middle",
+    "mean_policy_return_contrast": 8.595223235929172,
+    "mean_policy_terminal_success_contrast": 0.53076171875,
+    "median_policy_return_contrast": 9.17684329352137,
+    "policy_count": 8,
+    "policy_values": [
+      {
+        "ever_success_contrast": 0.71484375,
+        "policy_seed": 9510,
+        "return_contrast": 6.229438339034849,
+        "terminal_success_contrast": 0.71484375
+      },
+      {
+        "ever_success_contrast": 0.68359375,
+        "policy_seed": 9511,
+        "return_contrast": 13.024476871648929,
+        "terminal_success_contrast": 0.66015625
+      },
+      {
+        "ever_success_contrast": 0.97265625,
+        "policy_seed": 9512,
+        "return_contrast": 16.607925420575995,
+        "terminal_success_contrast": 0.953125
+      },
+      {
+        "ever_success_contrast": 0.4609375,
+        "policy_seed": 9513,
+        "return_contrast": 7.357683535258926,
+        "terminal_success_contrast": 0.45703125
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9514,
+        "return_contrast": -0.037609250414881945,
+        "terminal_success_contrast": -0.0078125
+      },
+      {
+        "ever_success_contrast": 0.0,
+        "policy_seed": 9515,
+        "return_contrast": 0.14598198533064033,
+        "terminal_success_contrast": -0.0078125
+      },
+      {
+        "ever_success_contrast": 0.83984375,
+        "policy_seed": 9516,
+        "return_contrast": 14.437885934215112,
+        "terminal_success_contrast": 0.828125
+      },
+      {
+        "ever_success_contrast": 0.62890625,
+        "policy_seed": 9517,
+        "return_contrast": 10.996003051783816,
+        "terminal_success_contrast": 0.6484375
+      }
+    ],
+    "positive_return_policy_count": 7,
+    "return_above_0_5_policy_count": 6
+  },
+  "outcome_summary_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/outcomes_v1/e23_outcome_summary.json",
+  "outcome_summary_sha256": "fef80767cbbc5b1a60c105b21390f7192d2f905709c7f473927d86491f38dd5e",
+  "policy_condition_summary_path": "docs/iclr27/E23/2026-08-03_outcome_results/e23_descriptive_policy_condition_summary.csv",
+  "policy_condition_summary_sha256": "a9361a62860e9f9d43ced83976381b2132dd4e04e944145f8a93dfc67f79e3ec",
+  "schema_version": 1,
+  "scope": "These condition and supporting endpoint summaries are descriptive. They do not expand or replace the locked Hailo return family.",
+  "status": "descriptive_complete"
+}

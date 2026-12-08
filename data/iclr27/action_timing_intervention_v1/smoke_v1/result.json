@@ -1,0 +1,68 @@
+{
+  "keys": [
+    [
+      "disposable__episode_head__level0_calibset256",
+      "artifact"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "fp32"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "early_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "middle_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "dispersed_rescue"
+    ],
+    [
+      "disposable__episode_head__level0_calibset256",
+      "early_injection"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "artifact"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "fp32"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "early_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "middle_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "dispersed_rescue"
+    ],
+    [
+      "disposable__episode_head__level3_calibset256",
+      "early_injection"
+    ]
+  ],
+  "results": {
+    "0": "0a250c0b70fc16fb49ef4e6cafe633276d09e09c07a9207affc52ec07914511e",
+    "1": "b7442a684ba734b5ed2c33d9fe675e4f9b26f9a7e0d2c54f2f2bad1804864385",
+    "2": "6d2100069fb03de07d7620e97086b50fd755d3b181b56256268ef75f19273628",
+    "3": "61e2d49e9aeee88feb74d6810944c97c7907c809f05ea5c9f1636e9e23b90354",
+    "4": "486189422af8179d356d94474e55a65a229e7c33676c69c5812d67b5f6f33fbc",
+    "5": "e9529de6ba4104ec17c6adc582c203393af1af837b1f04ea133123e9b5c7971c",
+    "6": "66eb6f019023128204dd0a8adc95b299889e3c84d5e621ac463a2eb5f90c7649",
+    "7": "b21b3292b365a39a2c69bb418d84202a5be1443be5a0fe104d18cf2aae887092",
+    "8": "c7040f3636f80a9ca7930b1d699b373e8f6b0d230072ffefe92bd7c1c8e1cd38",
+    "9": "d524ebcbddf3769b8d2b3cf1a1dd6753d20d4a026ddb506f75b9fcd7fece65f6",
+    "10": "9cc286bfe1ba5e634bc3fc24a2391e3d3bda2ccb17c4ab6c6c6e0fefcbbd4951",
+    "11": "8f75164ee2a4cac9e8424fbd1cdac10883f0f9e30545e902eaf7129068e4e325"
+  },
+  "complete": true,
+  "plan_sha256": "38b6332f9f444e1c18c922044259e1f6438fb1e20d376902866415aec8d16427"
+}

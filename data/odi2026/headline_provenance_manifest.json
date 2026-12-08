@@ -1,0 +1,181 @@
+{
+  "artifacts": {
+    "even_episodes": {
+      "calibration_archive_path": "data/mlforsystems2026/m4_tensorrt_qdq_family/source_inputs/variants/even_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "calibration_rule": "even_episodes",
+      "canonical_hardware_action_dump_sha256": "53f9ae24a4eb7f4cd9b3a943d33b1ab8d1f53058d744cd20696994ee98895f2a",
+      "executable_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/controller.hef",
+      "executable_sha256": "7a080517e650789d1414b2643cc8bd843c8099de0a0b12bb9ac6a745d9ed8b55",
+      "fixed_state_panel_size": 800,
+      "fixed_state_repeat_exact": true,
+      "mean_return": -0.8259574391241147,
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "optimized_har_sha256": "87c6bc28cd54d8e48a36902f7ce2014035142527763f6e5543275d4c93730a2f",
+      "ordered_calibration_array_sha256": "17906e32feb0a6800e29117d37ac2a3181cfb78db373275aedd18cabd1c78ab4",
+      "sampling_seed": "not applicable; this rule is deterministic",
+      "selection_role": "family best",
+      "task_repeatability_max_abs_action_difference": 0.0,
+      "task_repeatability_probe_count": 64,
+      "terminal_success_rate": 0.9619140625
+    },
+    "phase_middle": {
+      "calibration_archive_path": "data/mlforsystems2026/m4_tensorrt_qdq_family/source_inputs/variants/phase_middle/reference_inputs.npz",
+      "calibration_archive_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "calibration_rule": "phase_middle",
+      "canonical_hardware_action_dump_sha256": "348f70af13d5e6773088131f90ed832f20c27ff1423339f9c8626d96b9699812",
+      "executable_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/controller.hef",
+      "executable_sha256": "669c02b88e29f064c409d2e1d63d10cb589fc6454156d09e49cbb554317f948e",
+      "fixed_state_panel_size": 800,
+      "fixed_state_repeat_exact": true,
+      "mean_return": -15.24553925856086,
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "optimized_har_sha256": "5b92bfc6963fdbccd3b110629e36e3ba5d600b4d652e1edcd1f6ace73aecdd04",
+      "ordered_calibration_array_sha256": "1c7334b2afb8d10bc59fd49f322e20dcf20a483e10e6362839150dd9ad7ac189",
+      "sampling_seed": "not applicable; this rule is deterministic",
+      "selection_role": "family worst",
+      "task_repeatability_max_abs_action_difference": 0.0,
+      "task_repeatability_probe_count": 64,
+      "terminal_success_rate": 0.2294921875
+    }
+  },
+  "audit": {
+    "environment_versions": {
+      "gymnasium": "1.2.3",
+      "gymnasium_robotics": "1.4.2",
+      "mujoco": "3.11.0",
+      "uv_lock_sha256_at_stage_b_commit": "bcb6b1825adae6efa0a334872e7070552251f4bb5064e1202115b0d139d10c62"
+    },
+    "episode_horizon": 50,
+    "evaluation_script": {
+      "path": "scripts/run_mlforsystems_m10_task_outcomes.py",
+      "sha256": "934b35989fcf901145edecbca0ef03ec27f518d6170f6ff482506eb6f0e5291f"
+    },
+    "outcome_table_sha256": "9f5081d9881245dee26a5d9e037486d8147a3ba808149ec28ddd052c44d249ce",
+    "paired_reset_seeds": {
+      "count": 1024,
+      "replacement": false,
+      "start": 103101
+    },
+    "primary_endpoint": "undiscounted FetchReachDense-v4 dense return over 50 steps",
+    "stage_b_git_commit": "eb59a103fb969d4f879efccc520b1c572d3db089",
+    "supporting_endpoint": "terminal goal success at 5 cm",
+    "task": "FetchReachDense-v4",
+    "wrapper": {
+      "configuration": "FetchGoalFlattenObservation with default environment kwargs",
+      "path": "src/aep/robotics/fetchpush.py",
+      "sha256_at_stage_b_commit": "4ffa92f50f81c26f8942b4c397a616e1848d0e9eb2d9a904cd6768caa87e6a29"
+    }
+  },
+  "build": {
+    "artifact_specific_executable_hashes": "see artifacts",
+    "build_host_accelerator": "none detected; DFC used the CPU path",
+    "compiler": "Hailo Dataflow Compiler 3.33.1",
+    "compiler_flags": {
+      "calibset_size": 256,
+      "compression_level": 0,
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "optimization_level": 3,
+      "parser": [
+        "--hw-arch",
+        "hailo8",
+        "--tensor-shapes",
+        "observation=[1,13]"
+      ]
+    },
+    "effective_optimization_level": 3,
+    "input_layout": {
+      "action": "float32 [1,4]",
+      "dfc_calibration": "float32 [256,1,1,13]",
+      "onnx_actor": "observation float32 [1,13]"
+    },
+    "learned_stage": "AdaRound",
+    "requested_optimization_level": 3
+  },
+  "calibration": {
+    "behaviorally_inferred_effective_subset": "not isolated row by row; the matched 64-versus-256 audit shows that rows beyond the first 64 have an aggregate observed effect in every family rule",
+    "family_contract_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/calibration_family_manifest.json",
+    "family_contract_sha256": "2cf3eecd27daa0b411c4c99677a7fbedbdf74622b52f24031a3011e1665f1874",
+    "per_artifact_rule_and_order_hashes": "see artifacts",
+    "release_input_manifest_path": "data/iclr27/e22/e22_minimal_inputs_manifest.json",
+    "release_input_manifest_sha256": "221609c351221ed20e39e26d62a9a3532b85b73591c851c13698be8420b75f64",
+    "supplied_count": 256,
+    "toolchain_reported_adaround_count": 256,
+    "toolchain_reported_statistics_count": 256
+  },
+  "decision": {
+    "application_success_floor": "not prospectively specified for this outcome-informed robustness family",
+    "application_tolerance": "not prospectively specified for this outcome-informed robustness family",
+    "family_evidence_status": "material heterogeneity retained at full-budget level 3",
+    "family_rule": "Holm p <= 0.05 and selection-aware range-bootstrap lower bound > 0.5",
+    "multiplicity": "Holm adjustment across the two full-budget headline tests",
+    "per_artifact_shipping_status": "not assigned; a family-selected artifact requires a disjoint paired block or simultaneous one-sided bounds",
+    "pre_specified_materiality_reference_return": 0.5
+  },
+  "evidence_status": "outcome-informed family robustness audit; family extrema were selected after inspection and are not prospective per-artifact shipping decisions",
+  "execution": {
+    "action_postprocessing": "componentwise clip to the environment [-1,1] bounds",
+    "canonical_action_dump_hashes": "see artifacts",
+    "deterministic_mode": true,
+    "device": "Hailo-8 over PCIe",
+    "observation_preprocessing": "concatenate Gymnasium observation and desired_goal as float32 [13]",
+    "runner_path": "scripts/run_hailo_backend_action_dump.py",
+    "runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+    "runtime": "HailoRT 4.20.0"
+  },
+  "family_result": {
+    "best_minus_worst_mean_return_range": 14.419581819436747,
+    "best_variant": "even_episodes",
+    "selection_aware_range_bootstrap_95_ci": [
+      13.825032416362461,
+      15.04466065584767
+    ],
+    "terminal_success_best": 0.9619140625,
+    "terminal_success_worst": 0.2294921875,
+    "worst_variant": "phase_middle"
+  },
+  "record_role": "ODI 2026 populated provenance example for the M10 full-budget level-3 FetchReach robustness pair",
+  "schema_version": 2,
+  "source": {
+    "conversion_driver": {
+      "path": "scripts/compile_mlforsystems_m10_calibration_budget.py",
+      "sha256_at_stage_a_lock": "595df5dc3c37ad313222504ba7f2a6df1f33ee8b0f5f9ef04132e25bf630368a"
+    },
+    "model_script": {
+      "path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2"
+    },
+    "onnx_path": "data/mlforsystems2026/m4_tensorrt_qdq_family/source_inputs/source/sac_actor_tanh.onnx",
+    "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+    "policy_path": "runs/fetchreach_robotics_pc/seed9500/controller/sb3_sac_model.zip",
+    "policy_seed": 9500,
+    "policy_sha256": "fcab24de5a477cfb2616b5c5ffd810a984d2f73faa3d31a7eea28ba3043f0ac4",
+    "stage_a_lock_commit": "70a598d"
+  },
+  "source_records": {
+    "analysis_summary": {
+      "path": "docs/mlforsystems2026/M10/2026-08-24_results/m10_result_summary.json",
+      "sha256": "9256212f28883f9d1ae2fbd4d703987926e05c2897bc56934bfda39cb447d366"
+    },
+    "build_manifest": {
+      "path": "data/mlforsystems2026/m10_calibration_budget/stage_a_public_manifest.json",
+      "sha256": "b6ff1353d25733b5b076999b6bb6432e3aff7e8a492dea62ae593a256178e861"
+    },
+    "fixed_state_summary": {
+      "path": "data/mlforsystems2026/m10_calibration_budget/fixed_state_gate/m10_fixed_state_artifact_summary.csv",
+      "sha256": "c4c7c9415eff8027ef5e7e3da42777461f12b73a1b62ffb1306010444eacf5a6"
+    },
+    "stage_a_config": {
+      "path": "configs/mlforsystems2026_m10_calibration_budget_stage_a_v1.json",
+      "sha256": "3cfd02bf4743833adfc34eefcd7140cf87386d13b74b18be9724099076f5331e"
+    },
+    "task_contract": {
+      "path": "configs/mlforsystems2026_m10_calibration_budget_stage_b_v1.json",
+      "sha256": "fe15237aa4b7fb8a19ccb18774db604c10138ccd8268546348634d8b43ff4246"
+    },
+    "task_outcome_summary": {
+      "path": "data/mlforsystems2026/m10_calibration_budget/stage_b/m10_task_outcome_summary.json",
+      "sha256": "4a470d5261e50b06fd3a487207f503329bbd7be7e46a08bb7875e40c452bd74e"
+    }
+  }
+}

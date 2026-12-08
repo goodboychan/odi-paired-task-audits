@@ -1,0 +1,104 @@
+{
+ "binaries": {
+  "assets/filmstrip.png": {
+   "sha256": "bcfbc7880b36ec9e56f0a987565bc459588c357208a5026bdcfe3ff1e17b3ffc",
+   "source": "paper/odi2026/poster/assets/reach_frames/filmstrip.png"
+  },
+  "assets/reach_fp32_vs_artifact.gif": {
+   "sha256": "a4113b6eb7e518b170d097b881ca3a763703616b6dadc1b0da1942ccf79f8e48",
+   "source": "paper/odi2026/poster/assets/reach_frames/reach_fp32_vs_artifact.gif"
+  }
+ },
+ "files": [
+  "assets/family.svg",
+  "assets/figure_odi_qualification_contract.svg",
+  "assets/filmstrip.png",
+  "assets/pipeline.svg",
+  "assets/reach_dist.svg",
+  "assets/reach_fp32_vs_artifact.gif",
+  "assets/reach_interactive.html",
+  "assets/reach_top.svg",
+  "assets/replication.svg",
+  "index.ko.qmd",
+  "index.qmd"
+ ],
+ "numbers": {
+  "CLAIM_BUILDS": "eight",
+  "CLAIM_COLLAPSED": "Two",
+  "EDGETPU_CM": "1",
+  "EDGETPU_RANGE": "0.49",
+  "EDGETPU_RANGE_CI": "[0.46, 0.52]",
+  "FP32_MEAN": "-0.663",
+  "FRAMES_DEVICE_CM": "34.3",
+  "FRAMES_FAILING": "82",
+  "FRAMES_FP32_CM": "2.5",
+  "FRAMES_SEED": "290000025",
+  "FRAMES_STEPS": "0, 10, 50",
+  "HAILO_BEST_RULE": "even episodes",
+  "HAILO_BEST_SUCCESS": "96.6%",
+  "HAILO_RANGE": "14.93",
+  "HAILO_RANGE_CI": "[14.32, 15.55]",
+  "HAILO_WORST_RULE": "phase middle",
+  "HAILO_WORST_SUCCESS": "21.4%",
+  "HORIZON": "50",
+  "ORDER_CI": "[1.07, 1.39]",
+  "ORDER_GAIN": "1.23",
+  "ORDER_STARTS": "512",
+  "ORDER_SUCCESS_ORIG": "69.9%",
+  "ORDER_SUCCESS_REV": "97.1%",
+  "PROX_MAX": "0.17",
+  "PROX_MIN": "0.08",
+  "PROX_PAIRS": "5",
+  "PROX_PP": "5.0",
+  "QR_PAGE_URL": "https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/",
+  "QR_URL": "https://openreview.net/forum?id=gvQyNdXzRc",
+  "REACH_DEVICE_SUCCESS": "46/128",
+  "REACH_FP32_SUCCESS": "128/128",
+  "REACH_FRAME": "40",
+  "REACH_LEAVE": "20",
+  "REACH_LEVEL": "0",
+  "REACH_POLICY": "202609201",
+  "REACH_RET_DEVICE": "-11.07",
+  "REACH_RET_FP32": "-1.06",
+  "REACH_ROWS": "256",
+  "REACH_RULE": "phase middle",
+  "REACH_STARTS": "128",
+  "REP_CI": "[4.42, 12.51]",
+  "REP_CM": "17",
+  "REP_FAVOR": "7/8",
+  "REP_MEAN": "8.60",
+  "REP_N": "8",
+  "REP_P": "0.0156",
+  "REP_STARTS": "256",
+  "REP_SUCCESS_EARLY": "99.0%",
+  "REP_SUCCESS_MIDDLE": "45.9%",
+  "SPREAD_CM": "30",
+  "STARTS": "1,024",
+  "SUCCESS_CM": "5",
+  "THRESHOLD": "0.5"
+ },
+ "page_dir": "paired-task-audits-on-device",
+ "sources": {
+  "contract_figure": {
+   "path": "paper/odi2026/figures/figure_odi_qualification_contract.svg",
+   "sha256": "bd6ac3d15c39ef64aff7e875901fa3227d232757d905e87e43732ec8a2d4b7cb"
+  },
+  "poster_builder": {
+   "path": "scripts/build_odi_poster.py",
+   "sha256": "358dd2ebe1d0889e892ece089cf12bd8b1e85fb8987a3efe20dba5f2dd9d7369"
+  },
+  "poster_manifest": {
+   "path": "paper/odi2026/poster/poster_manifest.json",
+   "sha256": "a3db4678ee9ca59b302ec121c804ac12ee8678d06aa81d748f14a27fdff47279"
+  },
+  "qr_page_meta": {
+   "path": "paper/odi2026/poster/assets/qr_page.json",
+   "sha256": "2935179ab31faa286db322b472a6eaa36355f09f911d30f048ce99f97611a8cd"
+  },
+  "reach_frames_manifest": {
+   "path": "paper/odi2026/poster/assets/reach_frames/reach_frames_manifest.json",
+   "sha256": "42445d830e299cd2cedba6eba35db6300e3406295367c50633d7f08f97521209"
+  }
+ },
+ "url": "https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/"
+}

@@ -1,0 +1,297 @@
+{
+  "artifact_count_per_backend": 24,
+  "artifacts": [
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_early/edgetpu/e23_seed9510_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "e589623919ba1b8cd347fa60ba2ffa4180a73e93579dff8735b13f683c797ae8",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_early/hailo/aep_e23_s9510_phase_early.hef",
+      "hailo_sha256": "8f8bab07254336da4437ba5efb2df2f130052014ec252da169b4c7f4ddd5b65f",
+      "policy_seed": 9510,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_early/tflite/e23_seed9510_phase_early_full_int8.tflite",
+      "tflite_sha256": "4c4586ef5e1fc97a5967003a9da836ee3793d2ceeb6a172acca4153244636d5d",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_middle/edgetpu/e23_seed9510_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "4c94cce453f4dfa1f5ab197a86822b6d6a20a87a132adc8e572ac58fc0289fbb",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_middle/hailo/aep_e23_s9510_phase_middle.hef",
+      "hailo_sha256": "f4eb2932cf046b11d031d10ec2c4e7d99cdeb5b118ba00a77f2f8ca3de0c35f8",
+      "policy_seed": 9510,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/phase_middle/tflite/e23_seed9510_phase_middle_full_int8.tflite",
+      "tflite_sha256": "649b7c92073ea89168e45070174229d4196d28ae0fbc386c8e23dfbaa630e579",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/fixed_random/edgetpu/e23_seed9510_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "82db437f731f817814ceb3de352c543c603f55b9090d7ee9cae20e7c03213f02",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/fixed_random/hailo/aep_e23_s9510_fixed_random.hef",
+      "hailo_sha256": "9593321c55517ff3b2393d6b2106372c46d80619c485512e91a2b0e706bdf652",
+      "policy_seed": 9510,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9510/fixed_random/tflite/e23_seed9510_fixed_random_full_int8.tflite",
+      "tflite_sha256": "57036bcfc1ebae2279205430da28dda13c24ae509b61b7721fbea3bf1c128c33",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_early/edgetpu/e23_seed9511_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "1aec8139060dee6a55e247530a63cc45c3631a57438b431503b35d0eadf7ea81",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_early/hailo/aep_e23_s9511_phase_early.hef",
+      "hailo_sha256": "3094505359934b97c812341c303759138bc3bc3389d7223202133caabc92cfeb",
+      "policy_seed": 9511,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_early/tflite/e23_seed9511_phase_early_full_int8.tflite",
+      "tflite_sha256": "33b3d09722eb44552b1a84cc5cb194aa9197cd5db027f41a6c412d5a416ee617",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_middle/edgetpu/e23_seed9511_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "e3a1a06a8386683de853623bde88ba9183ff0ccba63d62b239095fe601a4d863",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_middle/hailo/aep_e23_s9511_phase_middle.hef",
+      "hailo_sha256": "26e0799049f2883cf62b7d7bb28e555be88fc74c40e1f5321ab145c69471acb8",
+      "policy_seed": 9511,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/phase_middle/tflite/e23_seed9511_phase_middle_full_int8.tflite",
+      "tflite_sha256": "8355f14ce047d15facc9f1a867cf416e455f161552dac85f68becc627089f3b2",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/fixed_random/edgetpu/e23_seed9511_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "2980d5ad384a77cb2b5e85688c078e0a61150cc00969960f16bba97e1968d091",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/fixed_random/hailo/aep_e23_s9511_fixed_random.hef",
+      "hailo_sha256": "120f72a71cb5663ed4c7ef201b9ed03bb52245a6e2a39a4dc0ae8b7fa227fe04",
+      "policy_seed": 9511,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9511/fixed_random/tflite/e23_seed9511_fixed_random_full_int8.tflite",
+      "tflite_sha256": "ac484e31c4b869cc0fc29a8e5b9539246bff74fff19938d85b2b283773b6c7db",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_early/edgetpu/e23_seed9512_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "c015e3529e86f5903a2eb55a61ed4a1b104eb6d58e9e04d60cedde45a1f1e711",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_early/hailo/aep_e23_s9512_phase_early.hef",
+      "hailo_sha256": "8f189dcf46dca7f1d7f77fcd37646df1e612010bf88e0c2171cff71c522f61dd",
+      "policy_seed": 9512,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_early/tflite/e23_seed9512_phase_early_full_int8.tflite",
+      "tflite_sha256": "6810debd69a263abb685d29e049508d073e481f32efecfbb95d86bf3a654e965",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_middle/edgetpu/e23_seed9512_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "f77e65689cdf8142576e49971d94a89740b30b6f746c01fc76b2d49be868d2bb",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_middle/hailo/aep_e23_s9512_phase_middle.hef",
+      "hailo_sha256": "2954b7b31455df0605c9c6e5ff5f4bd21660f3911064792be367647b70ee9810",
+      "policy_seed": 9512,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/phase_middle/tflite/e23_seed9512_phase_middle_full_int8.tflite",
+      "tflite_sha256": "e25ddd0595496771f59838c987b810100834ae31d9c5a7e4bd0b16ad03854dde",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/fixed_random/edgetpu/e23_seed9512_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "fe895501b944c7adaff74198605243e50c929a97e2a4d36115bf281b1b6d095a",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/fixed_random/hailo/aep_e23_s9512_fixed_random.hef",
+      "hailo_sha256": "c279e4c98a011fa72904a2b997ab265e11fd625492c1c2e6a99e46239bf8c7f0",
+      "policy_seed": 9512,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9512/fixed_random/tflite/e23_seed9512_fixed_random_full_int8.tflite",
+      "tflite_sha256": "aef45f9a562ad5c49c321d56f73b2c330294cb6adbe590b026dc21c58394b0f5",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_early/edgetpu/e23_seed9513_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "4bf162ecd09398d8209bd717ab8cefb5ab1e9e4f8e8791d943a8dd210d49e540",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_early/hailo/aep_e23_s9513_phase_early.hef",
+      "hailo_sha256": "9b3653faa308ebec1b582be34c46f5417d03dc1c1fb5da799d59033bd129e25c",
+      "policy_seed": 9513,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_early/tflite/e23_seed9513_phase_early_full_int8.tflite",
+      "tflite_sha256": "f5a5401a852e880007226331a60940bd48b6a1e747419ea068f7a9c84b45cf37",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_middle/edgetpu/e23_seed9513_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "43168b2f0705af9d8df4e2ba1026e64196272e56221f26deebaa93cbd0b0dddf",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_middle/hailo/aep_e23_s9513_phase_middle.hef",
+      "hailo_sha256": "67893101c405ba39d3b4116986ebe362a841a5e0f2759b247ddc0e4ff87285ab",
+      "policy_seed": 9513,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/phase_middle/tflite/e23_seed9513_phase_middle_full_int8.tflite",
+      "tflite_sha256": "94767961aff87c03bc960c399578c75fc626516748036f4bd8955eafd2770577",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/fixed_random/edgetpu/e23_seed9513_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "0ba8dad92dead9a75bb0e9e5500f7ade8740edc8c8c7c6be9fd1b76dc0bfce13",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/fixed_random/hailo/aep_e23_s9513_fixed_random.hef",
+      "hailo_sha256": "da37389850d3630e9981c7d3507455efecb5bc4965c80aa089103f18aa030c68",
+      "policy_seed": 9513,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9513/fixed_random/tflite/e23_seed9513_fixed_random_full_int8.tflite",
+      "tflite_sha256": "99ad482b44dbc6b41b8e74bd7a388158793f94177e53a9bc42d0d5dd7b88cc1d",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_early/edgetpu/e23_seed9514_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "8a931e3b1f97ac9efe06f0864352bba7e8bdd0734b84b7930e1b66f7ac13b409",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_early/hailo/aep_e23_s9514_phase_early.hef",
+      "hailo_sha256": "b40970326ed3e7ace6be5422e693b282d6ce821bf36922e1dacbe7b86751eda1",
+      "policy_seed": 9514,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_early/tflite/e23_seed9514_phase_early_full_int8.tflite",
+      "tflite_sha256": "deffba7da080630c27ad8fdc409c8aaf1e405d6eef3c3dd83d4d96078ae9760c",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_middle/edgetpu/e23_seed9514_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "ef4f60545b7c3d753b822a43eecfa8794bea83ae7f8334c870921bbbb66769a7",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_middle/hailo/aep_e23_s9514_phase_middle.hef",
+      "hailo_sha256": "51bc58ba9bdd81a72a7661dedba6b76f55d96b25001295b1872a88a3df399729",
+      "policy_seed": 9514,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/phase_middle/tflite/e23_seed9514_phase_middle_full_int8.tflite",
+      "tflite_sha256": "5025a4f407a38545fe79e4cc09fc2de1f58a3ecef4356eeca46e0575c811bb46",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/fixed_random/edgetpu/e23_seed9514_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "2b947de87980008af95f5d79c74275a8b0bae5a73ca6c39cf69a395e768d4d6d",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/fixed_random/hailo/aep_e23_s9514_fixed_random.hef",
+      "hailo_sha256": "f539cc15427d6d4855cabe02731a00b8d17fe07100211ece84a6e579172dcd35",
+      "policy_seed": 9514,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9514/fixed_random/tflite/e23_seed9514_fixed_random_full_int8.tflite",
+      "tflite_sha256": "6d3067f08be2cf24f26d2cef161a97a1b0f6105178e6d0d02ebbe6f172490038",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_early/edgetpu/e23_seed9515_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "3486a14f2fe1a26a6c9a2ce802550673c85c57c77a5176d7d542170e175e1e78",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_early/hailo/aep_e23_s9515_phase_early.hef",
+      "hailo_sha256": "063f32b2335eb38116ca6b6c9bbdf8c5ad9df49cb3bc33674d35df30909cbf8d",
+      "policy_seed": 9515,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_early/tflite/e23_seed9515_phase_early_full_int8.tflite",
+      "tflite_sha256": "02e849a63a1bf2c2371bdfeff6917c7980c756117d3d1001de70b93de8a1ae31",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_middle/edgetpu/e23_seed9515_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "608bae3dfb5f5096feb1f142f38f23da5d9548166fc891f85e6abe51b4212f67",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_middle/hailo/aep_e23_s9515_phase_middle.hef",
+      "hailo_sha256": "bd4ccc98264d1542a54ebda37704c1836d27371bd7c3db839810b58ed60c37e5",
+      "policy_seed": 9515,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/phase_middle/tflite/e23_seed9515_phase_middle_full_int8.tflite",
+      "tflite_sha256": "f73860eec6f398a2a2b302b8ba3781e2c9571f55d7a86955905da7ac3639e2cc",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/fixed_random/edgetpu/e23_seed9515_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "d4ae17fc6f500b864a92d6e340090939bf0251085a5e2a68f17005a76f7dc2c0",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/fixed_random/hailo/aep_e23_s9515_fixed_random.hef",
+      "hailo_sha256": "f8eb1bc856945e8001fb556ef66e3640b2026840cbe3929aea3468d4035ee845",
+      "policy_seed": 9515,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9515/fixed_random/tflite/e23_seed9515_fixed_random_full_int8.tflite",
+      "tflite_sha256": "49b8eaf8a0e7336b1159f17c2e3638bf44baec0739e71e2288f5a7f088e2b82a",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_early/edgetpu/e23_seed9516_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "cc0d47427b20c34ec7631ca6cc6d37df44104cfa8589446641565b07fdabbb9f",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_early/hailo/aep_e23_s9516_phase_early.hef",
+      "hailo_sha256": "9ae05084cd4739c696a0c03950758960ff0d138b31a3183788d33fe8fe9fb2cb",
+      "policy_seed": 9516,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_early/tflite/e23_seed9516_phase_early_full_int8.tflite",
+      "tflite_sha256": "5b71a6c3349db6bde59cc86dc925b86cb42e8dd3d0a5605c67ce84f42b6e468b",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_middle/edgetpu/e23_seed9516_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "6a5f93a7d962eb4740ed6120ddd7c6865b2e86542cffd7ed253b85030a1951da",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_middle/hailo/aep_e23_s9516_phase_middle.hef",
+      "hailo_sha256": "c234730c2b771470545ae6e2ffe05f51e18899323aafb981d38f2dd9d72f75d8",
+      "policy_seed": 9516,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/phase_middle/tflite/e23_seed9516_phase_middle_full_int8.tflite",
+      "tflite_sha256": "dee2037ad1982775ef68f5df6f8b9e38c28d37eefd42777f01d28027bef861a2",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/fixed_random/edgetpu/e23_seed9516_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "fba2bfe8be4e0dc011077528bd9e659c396d0ead0b5881c267753f9ba11aee4b",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/fixed_random/hailo/aep_e23_s9516_fixed_random.hef",
+      "hailo_sha256": "40724da7adb975d45daf18290368956b92d5bf7b788f77e025cf38ff3981667d",
+      "policy_seed": 9516,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9516/fixed_random/tflite/e23_seed9516_fixed_random_full_int8.tflite",
+      "tflite_sha256": "0259d2de25f173fa560835afd0bdbd6f7460b731544015ccacae31e2a864578c",
+      "variant_id": "fixed_random"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_early/edgetpu/e23_seed9517_phase_early_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "36ac59303573cce5a58d9915e0896c6a44d5dea379918d34fc1a75aefc9bed71",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_early/hailo/aep_e23_s9517_phase_early.hef",
+      "hailo_sha256": "806b9c29c2681971e698c7f924b404234af46465e7530a2a75164f7ebfd9806b",
+      "policy_seed": 9517,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_early/tflite/e23_seed9517_phase_early_full_int8.tflite",
+      "tflite_sha256": "b97b505739bff52219a17665c5acb0d3a3488fc433deafb9abd35f36a973cc44",
+      "variant_id": "phase_early"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_middle/edgetpu/e23_seed9517_phase_middle_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "cf96fbeadd8efb31d0664206ed32290c6e7b9175e4d1e34f64630d5db646116c",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_middle/hailo/aep_e23_s9517_phase_middle.hef",
+      "hailo_sha256": "0bcc7ac784398565406166fe39e9bb90ab19e4da0e243f316e0ac86b09130b09",
+      "policy_seed": 9517,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/phase_middle/tflite/e23_seed9517_phase_middle_full_int8.tflite",
+      "tflite_sha256": "6be61fa5a322bf6f3f87c6c01584153aa524e746487a8f68ee29a1dc4a4a0fb9",
+      "variant_id": "phase_middle"
+    },
+    {
+      "edgetpu_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/fixed_random/edgetpu/e23_seed9517_fixed_random_full_int8_edgetpu.tflite",
+      "edgetpu_sha256": "0c834b688c8501e82beaed49863a5dedbf5697323246989bf1260ed57ee60eb5",
+      "hailo_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/fixed_random/hailo/aep_e23_s9517_fixed_random.hef",
+      "hailo_sha256": "baa097e28a9b1937f1a7668c4d5f1789cdaf6385a86f65eb94fa1909cd390fa1",
+      "policy_seed": 9517,
+      "tflite_path": "runs/iclr27/E23/fetchreach_cross_policy_v1/compiled_udoo/seed9517/fixed_random/tflite/e23_seed9517_fixed_random_full_int8.tflite",
+      "tflite_sha256": "c8d4461511a11ba09753732ef18067b427dc5481ce16e508c9fd5906ef0348b6",
+      "variant_id": "fixed_random"
+    }
+  ],
+  "authorization_checks": [
+    {
+      "name": "same_experiment",
+      "pass": true
+    },
+    {
+      "name": "panel_preparation_complete",
+      "pass": true
+    },
+    {
+      "name": "panel_manifest_hash",
+      "pass": true
+    },
+    {
+      "name": "fixed_policy_family",
+      "pass": true
+    },
+    {
+      "name": "fixed_calibration_variants",
+      "pass": true
+    },
+    {
+      "name": "compilation_authorized",
+      "pass": true
+    },
+    {
+      "name": "backend_outcomes_prohibited",
+      "pass": true
+    },
+    {
+      "name": "fixed_compilers",
+      "pass": true
+    }
+  ],
+  "authorization_path": "docs/iclr27/E23/2026-08-03_panel_lock/e23_compilation_authorization.json",
+  "authorization_sha256": "097a94a63be0598725669083b45e68af7606b3f5c59a0f690f51037d52187e83",
+  "backend_outcomes_accessed": false,
+  "created_utc": "2026-08-03T10:23:52.003322+00:00",
+  "environment": {
+    "edgetpu_compiler": "Edge TPU Compiler version 16.0.384591198",
+    "hailo_dfc": "[info] No GPU chosen and no suitable GPU found, falling back to CPU.\n[info] Current Time: 19:05:01, 08/03/26\n[info] CPU: Architecture: , Model: AMD Ryzen Embedded V1605B with Radeon Vega Gfx, Number Of Cores: 8, Utilization: 0.3%\n[info] Memory: Total: 29GB, Available: 27GB\n[info] System info: OS: Linux, Kernel: 7.0.0-28-generic\n[info] Hailo DFC Version: 3.33.1\n[info] HailoRT Version: Not Installed\n[info] PCIe: No Hailo PCIe device was found\n[info] Running `hailo --version`\nHailo Dataflow Compiler v3.33.1",
+    "hostname": "udoo-bolt",
+    "python": "Python 3.12.13",
+    "tensorflow": "2.21.0\nWARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1785751491.101345  188461 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\nI0000 00:00:1785751491.159096  188461 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\nWARNING: All log messages before absl::InitializeLog() is called are written to STDERR\nI0000 00:00:1785751492.543942  188461 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used."
+  },
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "next_action": "commit artifact hashes, distribute exact files to runtime hosts, and create a separate pre-outcome lock before any backend task rollout",
+  "panel_manifest_path": "docs/iclr27/E23/2026-08-03_panel_lock/e23_preartifact_manifest.json",
+  "panel_manifest_sha256": "808254e9a638e32dacf9fad39ac9fad8a753c6e4f6a89060a6794e96e5be1e48",
+  "schema_version": 1,
+  "stage": "authorized_backend_artifact_compilation",
+  "status": "compile_complete_pending_runtime_distribution_and_outcome_lock"
+}

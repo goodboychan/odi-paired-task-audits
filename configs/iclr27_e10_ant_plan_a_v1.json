@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e10_ant_plan_a_v1",
+  "registry_version": "1.0-e10-prospective",
+  "status": "locked_not_started",
+  "experiment_started": false,
+  "lock_date": "2026-07-31",
+  "scope": {
+    "role": "return-qualified Ant-v5 stress-conditioned actual-endpoint bridge",
+    "ant8800_role": "engineering qualification only; excluded from paper-facing capability claims",
+    "candidate_selection_role": "capability only; no backend geometry or outcome access",
+    "no_extension_rule": true
+  },
+  "outcome_access": {
+    "backend_outcomes_observed": false,
+    "backend_actions_allowed_during_policy_selection": false,
+    "clae_allowed_during_policy_selection": false,
+    "force_calibration_source": "FP32 only",
+    "declaration": "No E10 backend action, CLAE, injected arm, or actual-endpoint outcome may be opened before capability selection and force lock."
+  },
+  "external_reference": {
+    "environment": "Ant-v5",
+    "source_title": "Distributional Reinforcement Learning with Diffusion Bridge Critics",
+    "source_kind": "external preprint; outcome-independent policy-capability reference",
+    "authors": [
+      "Shutong Ding",
+      "Yimiao Zhou",
+      "Ke Hu",
+      "Mokai Pan",
+      "Shan Zhong",
+      "Yanwei Fu",
+      "Jingya Wang",
+      "Ye Shi"
+    ],
+    "url": "https://arxiv.org/abs/2602.05783",
+    "doi": "10.48550/arXiv.2602.05783",
+    "reported_algorithm": "SAC",
+    "reported_training_steps": 1000000,
+    "reported_policy_seed_count": 3,
+    "reported_ant_v5_return_mean": 6121.8,
+    "reported_ant_v5_return_sd": 412.7,
+    "threshold_derivation": "floor(0.5 * 6121.8 / 500) * 500 = 3000",
+    "observation_mismatch_disclosure": "The reference uses the standard Ant-v5 observation. E10 excludes cfrc_ext and therefore uses the reference only to set a conservative task-return floor."
+  },
+  "environment": {
+    "id": "Ant-v5",
+    "gymnasium_version": "1.2.3",
+    "mujoco_version_from_lock": "3.11.0",
+    "kwargs": {
+      "forward_reward_weight": 1.0,
+      "ctrl_cost_weight": 0.5,
+      "contact_cost_weight": 0.0005,
+      "healthy_reward": 1.0,
+      "terminate_when_unhealthy": true,
+      "healthy_z_range": [
+        0.2,
+        1.0
+      ],
+      "contact_force_range": [
+        -1.0,
+        1.0
+      ],
+      "reset_noise_scale": 0.1,
+      "exclude_current_positions_from_observation": true,
+      "include_cfrc_ext_in_observation": false
+    },
+    "observation_dim": 27,
+    "action_dim": 8,
+    "observation_transform": "identity",
+    "action_bounds": [
+      -1.0,
+      1.0
+    ],
+    "control_interval_seconds": 0.05,
+    "healthy_z_range": [
+      0.2,
+      1.0
+    ],
+    "episode_limit_steps": 1000
+  },
+  "policy": {
+    "algorithm": "stable_baselines3.SAC",
+    "stable_baselines3_version": "2.8.0",
+    "torch_version": "2.12.0",
+    "training_seeds": {
+      "values": [
+        73101,
+        73102,
+        73103
+      ]
+    },
+    "checkpoint_rule": "final_checkpoint_only",
+    "checkpoint_selection": "prohibited",
+    "total_timesteps": 1000000,
+    "hidden_dims": [
+      256,
+      256
+    ],
+    "activation": "ReLU",
+    "deterministic_output": "tanh-squashed SAC mean action",
+    "learning_rate": 0.0003,
+    "buffer_size": 1000000,
+    "learning_starts": 10000,
+    "batch_size": 256,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "ent_coef": "auto",
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "device": "cpu",
+    "training_time_evaluation_episodes": 0,
+    "training_time_state_panel_count": 0
+  },
+  "capability_gates": {
+    "episode_count": 100,
+    "return_mean_min": 3000.0,
+    "forward_progress_median_min_m": 50.0,
+    "termination_rate_max": 0.05,
+    "episode_length_median_min": 900,
+    "saturated_action_fraction_max": 0.1,
+    "saturation_definition": "fraction of scalar action components whose absolute normalized action is at least 0.99",
+    "normalized_action_abs_threshold": 0.99,
+    "minimum_passing_policy_seeds": 2,
+    "candidate_selection_rule": "lowest seed ID among policies passing every gate"
+  },
+  "seed_blocks": {
+    "capability": {
+      "start": 63101,
+      "count": 100
+    },
+    "candidate_engineering": {
+      "start": 63301,
+      "count": 8
+    },
+    "fp32_calibration": {
+      "start": 64101,
+      "count": 320
+    },
+    "held_out": {
+      "start": 65101,
+      "count": 320
+    }
+  },
+  "phase_descriptor": {
+    "name": "torso_vertical_velocity_and_diagonal_hip_phase_v1",
+    "source": "FP32 nominal state at the fixed force-onset time",
+    "vertical_velocity_qvel_index": 2,
+    "vertical_velocity_threshold_mps": 0.25,
+    "hip_qpos_indices": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "hip_qpos_signs": [
+      1.0,
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "diagonal_hip_threshold_rad": 0.25,
+    "assignment_hash": "sha256",
+    "assignment_salt": "iclr27-e10-ant-plan-a-v1-direction"
+  },
+  "force_calibration": {
+    "body_name": "torso",
+    "force_frame": "MuJoCo world-frame x-y wrench components",
+    "force_onset_step": 400,
+    "force_onset_semantics": "snapshot after 400 nominal transitions; pulse on the next transition",
+    "pulse_control_steps": 1,
+    "followup_steps": 100,
+    "crossing_clock": "100 FP32 control steps after immediate post-pulse survival",
+    "health_definition": "all qpos/qvel finite and torso qpos[2] in the inclusive environment healthy_z_range",
+    "preonset_failure_rule": "retain as an immediate non-survivor in a dedicated phase stratum; never replace",
+    "force_grid_newtons": [
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      30.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "direction_names": [
+      "forward_x",
+      "backward_x",
+      "left_y",
+      "right_y"
+    ],
+    "directions_xy": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "direction_assignment": "hash-order seeds within phase; allocate equal base counts and assign each phase remainder to the globally least-filled directions with SHA-256 tie breaks",
+    "a0_force_newtons": 20.0,
+    "a0_snapshot_atol": 1e-12,
+    "a0_minimum_force_response_qvel_norm": 1e-10,
+    "immediate_survival_rate_min": 0.9,
+    "crossing_prevalence_band": [
+      0.2,
+      0.6
+    ],
+    "crossing_prevalence_denominator": "immediate post-force survivors",
+    "force_selection_rule": [
+      "largest minimum RMST power over paired-SD grid",
+      "largest minimum incidence power over discordance grid",
+      "FP32 crossing prevalence closest to 0.50",
+      "smaller force"
+    ],
+    "alpha_first_holm": 0.025,
+    "smallest_rmst_effect_steps": 5.0,
+    "smallest_incidence_effect": 0.05,
+    "paired_rmst_sd_grid_steps": [
+      10.0,
+      15.0,
+      20.0,
+      30.0
+    ],
+    "paired_discordance_grid": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "minimum_held_out_eligible": 240,
+    "no_admissible_force_action": "stop Plan A; do not expand the force grid"
+  },
+  "paths": {
+    "output_root": "runs/iclr27/E10/ant_plan_a_v1",
+    "policy_root": "runs/iclr27/E10/ant_plan_a_v1/policies",
+    "capability_summary": "runs/iclr27/E10/ant_plan_a_v1/capability/capability_summary.json",
+    "capability_episode_table": "runs/iclr27/E10/ant_plan_a_v1/capability/capability_episode_table.csv",
+    "a0_report": "runs/iclr27/E10/ant_plan_a_v1/a0/a0_snapshot_force_report.json",
+    "a1_summary": "runs/iclr27/E10/ant_plan_a_v1/a1/force_calibration_summary.json",
+    "a1_episode_table": "runs/iclr27/E10/ant_plan_a_v1/a1/force_calibration_episode_table.csv"
+  },
+  "execution_stages": [
+    "preflight",
+    "train_three_final_checkpoints",
+    "capability_evaluation_and_lowest-seed_selection",
+    "candidate_A0_snapshot_and_force_qualification",
+    "FP32-only_A1_force_calibration",
+    "commit_force_lock_before_any_backend_action_or_outcome"
+  ],
+  "locked_runtime_files": [
+    {
+      "path": "pyproject.toml",
+      "sha256": "2f6121fc3a69b196198946d4c1a77837cd26e93100487b304452acce89aaf448"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "053facb83ce2c45b93b58cec62e56bca2c4b0361dd78dd746cf1fc8069a84004"
+    },
+    {
+      "path": "src/aep/iclr27/__init__.py",
+      "sha256": "aac81b46e2b09675025b42499e767aab68b3d704527367c6fb1af2b536425acb"
+    },
+    {
+      "path": "src/aep/iclr27/e10.py",
+      "sha256": "8a700b5c11b0e5b36cd13b30c5eb0db9f8d45d3afe710615132319054f7cb314"
+    },
+    {
+      "path": "scripts/train_mujoco_sac_controller.py",
+      "sha256": "7bd3e96df9252b33b31b8a7ca914664dfd6a175f6f52437fc005641208922fe4"
+    },
+    {
+      "path": "scripts/preflight_iclr27_e10_ant.py",
+      "sha256": "a1ce506ae8eb7c99eec89dfb363c109c16a074d4eae81728ce1ea11ea8e0b412"
+    },
+    {
+      "path": "scripts/run_iclr27_e10_ant_training.py",
+      "sha256": "fa75a22feba0627304a4542f1b17da81631b8ba10427460f5c17ca1524837fd9"
+    },
+    {
+      "path": "scripts/evaluate_iclr27_e10_ant_capability.py",
+      "sha256": "4269b908f1276560e42d9762447ee26cc5a190734c93ec702d07a4e447d78bd9"
+    },
+    {
+      "path": "scripts/run_iclr27_e10_ant_force_calibration.py",
+      "sha256": "4207e917c9958cb95a345cae64794d6aa2ad5c8c1e8811127c5c431938ab1741"
+    },
+    {
+      "path": "tests/test_iclr27_e10_ant.py",
+      "sha256": "1d465187e68a0c43dee31b6889aefabe879a96c34bf5e0aa4e3c15505e1aee6c"
+    }
+  ]
+}

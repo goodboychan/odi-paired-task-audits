@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e17_fetchpush_full_episode_v1",
+  "stage": "fp32_only_capability_preflight_before_backend_outcome",
+  "created_date": "2026-08-02",
+  "scope": {
+    "task": "FetchPushDense-v4",
+    "purpose": "qualify a fixed manipulation policy for a fresh full-episode actual task-outcome audit",
+    "backend_outcomes_allowed_in_this_stage": false,
+    "known_prior_results": "The 16-episode policy evaluation, finite-horizon measured-error injection, and capped online backend audit are already inspected. This fresh block is only a policy-capability and power preflight.",
+    "failure_action": "stop E17 before any fresh backend outcome and report the capability rejection"
+  },
+  "policy": {
+    "kind": "fetch_bc_checkpoint",
+    "path": "runs/fetchpush_robotics_a5000/seed9400/bc_student_std_512/bc_student_model.pt",
+    "sha256": "ca2cd51da636bcc943d6f85e5c973320afb9af899f473b0bd6817434523b2492",
+    "training_role": "TQC+HER teacher distilled to a fixed 256x256 ReLU behavior-cloning student",
+    "input_contract": "raw flattened [observation, desired_goal]; checkpoint applies its fixed input standardization"
+  },
+  "environment": {
+    "id": "FetchPushDense-v4",
+    "episode_cap": 50,
+    "success_distance_m": 0.05,
+    "action_low": [-1.0, -1.0, -1.0, -1.0],
+    "action_high": [1.0, 1.0, 1.0, 1.0]
+  },
+  "capability_block": {
+    "seed_start": 90101,
+    "seed_count": 128,
+    "arms": ["fp32", "zero_action"],
+    "paired_reset_seed": true,
+    "action_saturation_abs_threshold": 0.999
+  },
+  "capability_gates": {
+    "minimum_fp32_terminal_success_rate": 0.60,
+    "minimum_fp32_ever_success_rate": 0.75,
+    "minimum_terminal_success_advantage": 0.40,
+    "minimum_fp32_goal_distance_improvement_m": 0.08,
+    "minimum_final_goal_distance_advantage_m": 0.05,
+    "maximum_fp32_nonfinite_episode_count": 0,
+    "maximum_initial_goal_distance_mismatch": 1e-12
+  },
+  "reserved_outcome_block": {
+    "seed_start": 91101,
+    "seed_count": 512,
+    "status": "unopened_and_prohibited_until_capability_lock_is_committed",
+    "disjoint_from_capability": true
+  },
+  "paths": {
+    "output_dir": "docs/iclr27/E17/2026-08-02_capability_preflight"
+  }
+}
+

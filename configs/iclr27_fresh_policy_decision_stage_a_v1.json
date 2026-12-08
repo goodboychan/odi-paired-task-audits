@@ -1,0 +1,137 @@
+{
+  "experiment_id": "iclr27_fresh_policy_decision_v1",
+  "schema_version": 1,
+  "stage": "A_pretraining_protocol",
+  "status": "prepared_for_local_seal_not_execution_authorization",
+  "design_informed_by": ["E21/E23", "CAL10", "2026-09-08 retrospective matched-deferral replay"],
+  "purpose": "Prospective task-level approval/rejection/deferral trade-off on new policies; not a classifier panel screen, isolated AdaRound effect, or guaranteed algorithmic superiority.",
+  "cohort": {
+    "policy_seeds": [202609201, 202609202, 202609203, 202609204, 202609205, 202609206, 202609207, 202609208],
+    "policy_count": 8,
+    "selection": "Train exactly these eight seeds from scratch in listed order. Retain all eight if all pass FP32 capability. No ranking, replacement, reserve seeds or extension.",
+    "capability_failure": "Stop before artifact task outcomes and report cohort capability gate missed if any policy fails. Do not silently reinterpret a smaller cohort as the registered eight-policy benchmark.",
+    "source_hashes": "Generated after training, never guessed in Stage A; pin in Stage B before compilation. Reject equality with any inventoried development checkpoint/source hash.",
+    "freshness_scope": "Local repository history inventory plus fresh training and later source-hash exclusion, not proof about uninspected remote workspaces."
+  },
+  "training": {
+    "environment": "FetchReachDense-v4",
+    "algorithm": "SAC",
+    "total_timesteps": 50000,
+    "hidden_dims": [256, 256],
+    "activation": "ReLU",
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 1000,
+    "batch_size": 256,
+    "gamma": 0.95,
+    "tau": 0.005,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "checkpoint_selection": "Final 50000-step checkpoint only; never best observed return. Save final checkpoint atomically and bind training config before panel collection/export; valid completed checkpoints are loaded without training.",
+    "interrupted_training": "Preserve partial attempt. Do not claim trajectory-identical resume unless replay buffer, optimizer, RNG and environment state restoration is tested. A fresh restart uses the same seed and fixed schedule with its failed attempt retained.",
+    "production_driver": "Not yet frozen; the historical E23 runner hard-codes its old seeds and is forbidden for this cohort. Must be pinned by Stage-A execution supplement before any cohort training."
+  },
+  "seed_blocks": {
+    "policy_index_stride": 10000,
+    "rule": "For role base b and zero-based policy index i, reset seeds are b + 10000*i + j for j=0..count-1. Pair all arms within policy; do not share blocks between roles.",
+    "capability": {"base": 210000000, "count": 128},
+    "calibration": {"base": 220000000, "count": 16},
+    "fidelity": {"base": 230000000, "count": 16},
+    "audit": {"base": 240000000, "count": 32},
+    "holdout": {"base": 250000000, "count": 512}
+  },
+  "capability": {
+    "arms": ["fp32"],
+    "episode_cap": 50,
+    "success_distance_m": 0.05,
+    "minimum_terminal_success_rate": 0.8,
+    "minimum_ever_success_rate": 0.9,
+    "minimum_mean_goal_distance_improvement_m": 0.08,
+    "maximum_nonfinite_episodes": 0,
+    "short_episode": "gate failure, not a discarded row",
+    "basis": "FP32 components of E23 capability gate; no compiled-artifact data, and no outcome-dependent checkpoint selection."
+  },
+  "panels": {
+    "calibration_source_rows": 800,
+    "fidelity_rows": 800,
+    "states_per_episode": 50,
+    "calibration_rows_per_rule": 256,
+    "variant_ids": ["episode_head", "episode_tail", "even_episodes", "odd_episodes", "phase_early", "phase_middle", "phase_late", "fixed_random"],
+    "selection_implementation": "src/aep/iclr27/e20.py::calibration_indices",
+    "random_rule_seed_base": 260000000,
+    "random_rule_seed": "base + zero-based policy index",
+    "overlap_check": "Namespaced episode/state IDs plus exact float32 observation-row comparison against every calibration/learned-stage input. Fidelity overlap is a validity failure; no silent row deletion or replacement.",
+    "collection": "Independent FP32 trajectories for calibration and fidelity; no artifact outcomes or online adaptation. Supply all 256 selected rows to statistics and learned stages."
+  },
+  "compile": {
+    "toolchain": "Hailo DFC 3.33.1 CPU path, forced level; exact host/environment pending execution supplement",
+    "build_specs": ["configs/mlforsystems2026_m10_level0_calibset256.alls", "configs/mlforsystems2026_m10_level3_calibset256.alls"],
+    "levels": [0, 3],
+    "artifacts_per_policy": 16,
+    "total_artifacts": 128,
+    "gates": ["256 statistics rows consumed", "level 3 AdaRound completes using 256 rows without clamp", "no level fallback", "finite outputs and preserved input/output semantics"],
+    "prohibited_gate": "Do not require L3 to improve RMSE, change outputs, or pass a task criterion; identical and adverse configurations stay in the family."
+  },
+  "task": {
+    "episode_cap": 50,
+    "endpoint": "Sum of all 50 dense rewards; verify negative post-step goal-distance sum. Do not stop at success.",
+    "loss": "paired FP32 return minus executed artifact return",
+    "tolerance": 0.5,
+    "audit_episodes": 32,
+    "holdout_episodes": 512,
+    "execution": "Target Hailo-8 actions at every step in a simulated FetchReach loop, not emulator replay or physical robot deployment.",
+    "io_contract": "float32 observation[10] followed by desired_goal[3]; deterministic SAC mean, in-graph tanh and action scaling, external environment clipping; exact exported contract verified before freeze",
+    "fingerprint": "Require target-runtime fingerprint, panel/input-output hashes and two bit-identical full-panel repeats per artifact. Emulator fingerprint remains separate. No averaging to repair disagreement."
+  },
+  "decisions": {
+    "primary_method": "paired_ci_bonferroni_16",
+    "interval": "Paired reset-seed percentile bootstrap of mean loss; 20000 replicates; shared resampling indices across all 16 artifacts within each policy/block; two-sided alpha=0.05/16",
+    "bootstrap_rng": "numpy Generator(PCG64(SeedSequence([270000000, policy_index, block_code]))); block_code audit=0, holdout=1",
+    "quantile_method": "linear",
+    "approve": "upper_bound < 0.5",
+    "reject": "lower_bound > 0.5",
+    "defer": "otherwise, including equality and intervals spanning tolerance",
+    "holdout": "Same independently computed interval rule and family scope on the disjoint 512-seed block; label compatible/degraded/unresolved, never ground truth",
+    "family": "16 rules-by-level artifacts within one policy; no global eight-policy error-control claim",
+    "approximation": "Bootstrap intervals are approximate, especially at 32 episodes; nominal Bonferroni allocation is not a finite-sample coverage theorem. Degenerate intervals do not prove zero population uncertainty.",
+    "comparators": {
+      "mean_cutoff": "approve mean<0.5; reject mean>0.5; defer equality",
+      "primary_mean_margin_tau": 0.3,
+      "margin_rule": "approve mean<0.5-tau; reject mean>0.5+tau; defer otherwise",
+      "secondary_tau_grid": [0.0, 0.1, 0.2, 0.3, 0.5, 1.0],
+      "selection": "0.3 is development-informed and fixed now, not fitted to this cohort; report every grid point, no best-holdout selection",
+      "matched_deferral": "Report realized mismatch for fixed margins. Secondary exact-count allocation may borrow CI deferral count and defer smallest abs(mean-0.5), ties variant order then level; label allocation diagnostic, not a standalone baseline."
+    }
+  },
+  "analysis": {
+    "top_level_unit": "policy, eight independent training seeds; artifacts/episodes are not additional policies",
+    "primary_estimands": ["policy-mean unconditional approval conflict frequency", "policy-mean unconditional rejection conflict frequency", "policy-mean deferral frequency"],
+    "primary_contrast": "CI minus fixed tau=0.3 comparator for each estimand; report all three, not one selected trade-off",
+    "cohort_intervals": "20000 paired policy-bootstrap replicates with PCG64 seed 280000000; percentile linear quantiles with alpha=0.05/3 across three primary contrasts; approximate descriptive uncertainty for eight policies, no exact sign-flip test",
+    "reporting": ["per-policy and pooled full 3x3 decision/holdout counts", "approval/rejection/deferral and unresolved rates", "conditional conflict fractions with denominators; zero denominator is undefined", "unconditional conflict frequencies", "audit/holdout/FP32/collection costs separately", "all failures and validity misses"],
+    "no_positives": "No holdout-degraded artifacts means detection sensitivity is unassessable, not perfect. Entirely unresolved holdout does not establish successful qualification.",
+    "performance_success_gate": "None: characterize the three-way trade-off without declaring uniform superiority from one favorable metric. Completion requires all registered records; missing records make the full benchmark unestablished.",
+    "fidelity_secondary": "Per-rule L3-minus-L0 action RMSE on calibration-unused fidelity panel and paired task return change. Negative point counts, interval-negative counts, and deterioration beyond 0.5 are separate. Not an isolated AdaRound causal effect."
+  },
+  "cost_ceilings_before_failures": {
+    "training_environment_steps": 400000,
+    "capability_episodes": 1024,
+    "calibration_collection_episodes": 128,
+    "fidelity_collection_episodes": 128,
+    "audit_task_episodes_including_shared_fp32": 4352,
+    "holdout_task_episodes_including_shared_fp32": 69632,
+    "audit_plus_holdout": 73984,
+    "all_nontraining_episodes": 75264,
+    "artifact_fidelity_input_evaluations_two_repeats": 204800,
+    "fp32_fidelity_input_evaluations": 6400,
+    "note": "Training steps are not task episodes. No wall-clock, compile retry or storage-cost forecast is implied. Methods reuse audit data without duplicate rollout charges."
+  },
+  "stages": {
+    "A": "Locally seal protocol and source inventory before new policy training; execution supplement must pin production driver, environment and successful checkpoint/export preflight.",
+    "B": "After FP32-only capability, pin all eight checkpoints, ONNX, calibration/fidelity arrays, contracts and actual compiler environment before compilation.",
+    "C": "Pin 128 executed HEFs and target-runtime validity/fingerprint evidence, audit/holdout runner and analyzer code before artifact task outcomes.",
+    "D": "Run audit block only; seal complete decisions and hashes before an independently invoked holdout collector can run.",
+    "failure": "Preserve partial attempts and logs; never drop failures, silently replace policies, or edit a sealed lock. Any change requires a dated amendment and renewed stage gates.",
+    "timeouts": "Execution supplement must fix host-specific timeouts and retry ceilings before launch; never count timeout seconds as completed latency."
+  }
+}

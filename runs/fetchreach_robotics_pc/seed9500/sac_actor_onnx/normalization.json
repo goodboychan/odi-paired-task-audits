@@ -1,0 +1,9 @@
+{
+  "actor_input_key": "observation",
+  "in_graph": false,
+  "input_dim": 13,
+  "input_key": "observation",
+  "mode": "identity",
+  "raw_input_key": "sim_state",
+  "type": "external"
+}

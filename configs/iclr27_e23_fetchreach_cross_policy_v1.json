@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e23_fetchreach_cross_policy_v1",
+  "lock_date": "2026-08-03",
+  "status": "pretraining_design_locked_before_new_policy_training_or_artifact_creation",
+  "scope": {
+    "question": "Does the E22 early-state tail failure from middle-phase calibration repeat across independently trained capable FetchReach policies?",
+    "evidence_that_informed_the_design": "E21 fixed-family outcomes and the post-outcome E22 stored-data diagnostic are known. Hailo phase-middle and phase-late artifacts had large early-state tails and large task losses for seed 9500.",
+    "stage_authorized_by_this_config": "fixed policy training and FP32-only capability evaluation",
+    "backend_outcomes_authorized": false,
+    "artifact_compilation_authorized": false,
+    "next_lock_required": "Commit and push exact qualified policy hashes and generated panel hashes before calibration artifacts are compiled; commit a separate artifact/outcome lock before any backend task outcome.",
+    "prohibited_interpretations": [
+      "E23 is a fresh discovery independent of E21 or E22",
+      "FP32 capability selection establishes backend robustness",
+      "episodes within one policy are independent policy replications",
+      "failed policies may be replaced or the family extended"
+    ]
+  },
+  "training": {
+    "environment": "FetchReachDense-v4",
+    "algorithm": "SAC",
+    "policy_seeds": [9510, 9511, 9512, 9513, 9514, 9515, 9516, 9517],
+    "panel_seed_offset": 10000,
+    "total_timesteps": 50000,
+    "hidden_dims": [256, 256],
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 1000,
+    "batch_size": 256,
+    "gamma": 0.95,
+    "tau": 0.005,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "probe_state_count": 2048,
+    "training_eval_episodes": 10,
+    "run_root": "runs/iclr27/E23/fetchreach_cross_policy_v1/policies"
+  },
+  "capability": {
+    "seed_start": 111101,
+    "seed_count": 128,
+    "arms": ["fp32", "zero_action"],
+    "episode_cap": 50,
+    "success_distance_m": 0.05,
+    "action_saturation_abs_threshold": 0.999,
+    "gates": {
+      "minimum_fp32_terminal_success_rate": 0.80,
+      "minimum_fp32_ever_success_rate": 0.90,
+      "minimum_terminal_success_advantage": 0.60,
+      "minimum_fp32_goal_distance_improvement_m": 0.08,
+      "minimum_final_goal_distance_advantage_m": 0.08,
+      "maximum_fp32_nonfinite_episode_count": 0,
+      "maximum_initial_goal_distance_mismatch": 1e-12
+    },
+    "minimum_qualified_policies": 6,
+    "include_all_qualified_policies": true,
+    "no_seed_replacement_or_extension": true,
+    "tracked_output_dir": "docs/iclr27/E23/2026-08-03_capability"
+  },
+  "panel_design_after_capability": {
+    "calibration_panel_seed_start": 121101,
+    "measurement_panel_seed_start": 122101,
+    "episodes_per_panel": 16,
+    "states_per_episode": 50,
+    "state_count_per_panel": 800,
+    "panels_are_disjoint_within_policy": true
+  },
+  "calibration_family": {
+    "variant_ids": ["phase_early", "phase_middle", "fixed_random"],
+    "representative_count": 256,
+    "dfc_count": 64,
+    "fixed_random_seed": 20260823,
+    "primary_support_contrast": "phase_early versus phase_middle",
+    "fixed_random_role": "supporting full-episode calibration control",
+    "backend_families": ["edgetpu", "hailo"]
+  },
+  "prospective_outcome_design": {
+    "status": "skeleton_only_until_qualified_policy_and_artifact_hash_lock",
+    "seed_start": 123101,
+    "seed_count": 256,
+    "episode_cap": 50,
+    "top_level_unit": "independently_trained_policy_seed",
+    "within_policy_unit": "paired_reset_seed",
+    "primary_backend": "hailo",
+    "primary_contrast": "mean_return_phase_early_minus_phase_middle",
+    "directional_hypothesis": "phase_early has higher return than phase_middle",
+    "practical_threshold_return": 0.5,
+    "primary_inference": "exact two-sided sign-flip test and policy-level bootstrap interval over per-policy mean contrasts",
+    "success_rule": "two-sided p <= 0.05, 95% policy-bootstrap lower bound above zero, and median per-policy contrast above 0.5",
+    "secondary": [
+      "Hailo terminal success",
+      "EdgeTPU phase-early versus phase-middle",
+      "fixed-random contrasts",
+      "outcome-blind early-state error-tail diagnostics"
+    ],
+    "no_extension": "No policy, artifact, reset seed, endpoint, threshold, or sample extension after backend task-outcome access."
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "experiment_id": "iclr27_e14_ant73102_unforced_return_v1",
+  "lock_date": "2026-08-02",
+  "status": "locked_before_unforced_outcome",
+  "scope": {
+    "role": "fresh unforced full-episode online compiled-artifact task-performance audit",
+    "primary_estimand": "the paired total effect of each fixed online compiled artifact on unforced 1000-step Ant task return relative to FP32",
+    "claim_role": "single-policy natural-scale deployment-consequence evidence for task performance, not a health-failure or direction-only mechanism test",
+    "policy_selection_disclosure": "Ant-73102 was selected after E10 capability screening and already used in E12/E13. E14 is a pilot-informed fresh-seed replication, not an independently selected policy-population sample.",
+    "prohibited_interpretations": [
+      "CLAE causes or predicts the return difference",
+      "error direction rather than magnitude causes the return difference",
+      "return degradation is a health-boundary failure",
+      "one Ant policy estimates policy-population prevalence",
+      "reward components, progress, and return are independent effects"
+    ],
+    "no_extension_after_outcome_access": true
+  },
+  "pilot_disclosure": {
+    "outcomes_inspected_before_e14_lock": true,
+    "source": "the prospectively locked E13 capability gate, which was not an inferential return experiment",
+    "tracked_summary_path": "docs/iclr27/E13/2026-08-01_online_capability/e13_online_capability_summary.json",
+    "tracked_summary_sha256": "254ecfa26aa96cb1d2bdea5e43a56cc0945b93c67a2f93c2e9fce3e736738d6b",
+    "raw_episode_table_sha256": "2dde1ead0f0cbfaa0ed467ff809ba99c1de032b38622b5003c46711d32792301",
+    "observed_mean_returns": {
+      "fp32": 5411.93843153738,
+      "edgetpu_int8": 4878.29704681709,
+      "hailo_int8": 4876.4773977088635
+    },
+    "paired_return_difference_sd": {
+      "edgetpu_int8": 1337.8352086772265,
+      "hailo_int8": 1316.6942663508364
+    },
+    "use_boundary": "used only to choose the return endpoint, 320-pair sample size, and fixed 250-return practical threshold; no E13 seed enters E14 inference"
+  },
+  "fixed_inputs": [
+    {
+      "path": "configs/iclr27_e12_ant73102_actual_bridge_v1.json",
+      "sha256": "cf3de3b906159a8d7ffc0710aa226c2d56ee647eaa24ed81c70abbdf5fb8fbda"
+    },
+    {
+      "path": "docs/iclr27/E13/2026-08-01_online_capability/e13_online_capability_summary.json",
+      "sha256": "254ecfa26aa96cb1d2bdea5e43a56cc0945b93c67a2f93c2e9fce3e736738d6b"
+    },
+    {
+      "path": "runs/iclr27/E10/ant_plan_a_v1/policies/seed73102/controller/sb3_sac_model.zip",
+      "sha256": "62a8af2b270e8a123a7ca8a2e075a85871dc8f6fe958e4b075014ca9ef703fe8"
+    }
+  ],
+  "policy": {
+    "environment": "Ant-v5",
+    "algorithm": "SAC",
+    "training_seed": 73102,
+    "training_steps": 1000000,
+    "model_path": "runs/iclr27/E10/ant_plan_a_v1/policies/seed73102/controller/sb3_sac_model.zip",
+    "model_sha256": "62a8af2b270e8a123a7ca8a2e075a85871dc8f6fe958e4b075014ca9ef703fe8"
+  },
+  "environment": {
+    "id": "Ant-v5",
+    "kwargs": {
+      "forward_reward_weight": 1.0,
+      "ctrl_cost_weight": 0.5,
+      "contact_cost_weight": 0.0005,
+      "healthy_reward": 1.0,
+      "terminate_when_unhealthy": true,
+      "healthy_z_range": [
+        0.2,
+        1.0
+      ],
+      "contact_force_range": [
+        -1.0,
+        1.0
+      ],
+      "reset_noise_scale": 0.1,
+      "exclude_current_positions_from_observation": true,
+      "include_cfrc_ext_in_observation": false
+    },
+    "observation_dim": 27,
+    "action_dim": 8,
+    "episode_limit_steps": 1000,
+    "healthy_z_range": [
+      0.2,
+      1.0
+    ]
+  },
+  "artifacts": {
+    "edgetpu_int8": {
+      "runtime": "edgetpu_tflite",
+      "local_model_path": "runs/iclr27/E12/ant73102_actual_bridge_v1/backend_compile/edgetpu/sac_actor_full_int8_edgetpu.tflite",
+      "model_sha256": "5b2727bcc438e0deb613f9d09c2270d21e05104ed1361858a03126bc31382e52",
+      "host": "chans@192.168.50.8",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "/home/chans/research-worker-kit/.venv_coral39/bin/python",
+      "remote_model_path": "/tmp/aep_e13_ant73102/sac_actor_full_int8_edgetpu.tflite",
+      "remote_work_dir": "/tmp/aep_e14_ant73102/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_tflite_backend_action_dump_standalone.py",
+      "remote_runner_sha256": "400c02442e72ff3f8995e8bd6bee142577c543902b534c7b45ebaafd2591f913",
+      "delegate_library": "/usr/lib/aarch64-linux-gnu/libedgetpu.so.1",
+      "delegate_device": "usb"
+    },
+    "hailo_int8": {
+      "runtime": "hailo_hef",
+      "local_model_path": "runs/iclr27/E12/ant73102_actual_bridge_v1/backend_compile/hailo/aep_e12_ant73102.hef",
+      "model_sha256": "f5eb1f6965cf7f86c942f2c693df336706c16ae7eafb6f9310952fc2bee07045",
+      "host": "chans@192.168.50.151",
+      "remote_repo": "/home/chans/workspace/AEP",
+      "remote_python": "python3",
+      "remote_model_path": "/tmp/aep_e13_ant73102/aep_e12_ant73102.hef",
+      "remote_work_dir": "/tmp/aep_e14_ant73102/online",
+      "remote_runner_path": "/home/chans/workspace/AEP/scripts/run_hailo_backend_action_dump.py",
+      "remote_runner_sha256": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd",
+      "batch_size": 64,
+      "interface": "pcie"
+    }
+  },
+  "protected_seed_ranges": [
+    {
+      "label": "E10 capability",
+      "seed_start": 63101,
+      "seed_count": 100
+    },
+    {
+      "label": "E10 force plumbing",
+      "seed_start": 63301,
+      "seed_count": 8
+    },
+    {
+      "label": "E10 force calibration",
+      "seed_start": 64101,
+      "seed_count": 320
+    },
+    {
+      "label": "E10 unopened held-out",
+      "seed_start": 65101,
+      "seed_count": 320
+    },
+    {
+      "label": "E12 capability",
+      "seed_start": 74101,
+      "seed_count": 100
+    },
+    {
+      "label": "E12 force plumbing",
+      "seed_start": 74301,
+      "seed_count": 8
+    },
+    {
+      "label": "E12 force calibration",
+      "seed_start": 75101,
+      "seed_count": 320
+    },
+    {
+      "label": "E12 unopened held-out",
+      "seed_start": 76101,
+      "seed_count": 320
+    },
+    {
+      "label": "E12 backend calibration",
+      "seed_start": 77101,
+      "seed_count": 40
+    },
+    {
+      "label": "E13 capability",
+      "seed_start": 78101,
+      "seed_count": 64
+    },
+    {
+      "label": "E13 stress",
+      "seed_start": 79101,
+      "seed_count": 512
+    }
+  ],
+  "evaluation": {
+    "seed_start": 81101,
+    "seed_count": 320,
+    "episode_cap": 1000,
+    "unforced": true,
+    "repeatability_probe_count": 64,
+    "repeatability_max_abs_action_difference": 1e-09,
+    "no_seed_replacement": true,
+    "failure_handling": "retain every native termination and report any non-finite execution as a locked stop; never replace or extend"
+  },
+  "primary_inference": {
+    "endpoint": "undiscounted Ant-v5 episode return accumulated until native termination or the fixed 1000-step cap",
+    "contrast": "return_FP32_minus_return_online_backend",
+    "positive_direction": "positive means the compiled artifact has lower task return",
+    "statistical_unit": "reset episode seed",
+    "backend_family": [
+      "edgetpu_int8",
+      "hailo_int8"
+    ],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260814,
+    "sign_flip_draws": 200000,
+    "sign_flip_seed": 20261814,
+    "holm_alpha": 0.05,
+    "detection_rule": "backend-specific paired bootstrap interval above zero and two-row Holm-adjusted p <= 0.05",
+    "practical_threshold_return": 250.0,
+    "practical_rule": "a detected row is practically large only when the complete 95% interval is above 250 return units",
+    "absence_rule": "claim only a 250-return bound when the complete interval lies inside (-250,+250)",
+    "otherwise_rule": "inconclusive",
+    "secondary_bootstrap_seed": 20262814
+  },
+  "secondary_endpoints": {
+    "forward_progress": "paired FP32-minus-backend total x progress over the same capped episode",
+    "episode_length": "paired FP32-minus-backend executed steps; not independent from return",
+    "termination": "native health-termination prevalence by arm and backend-minus-FP32 delta",
+    "reward_components": [
+      "reward_forward",
+      "reward_survive",
+      "reward_ctrl",
+      "reward_contact"
+    ],
+    "common_full_length_subset": "descriptive only because conditioning on realized arm length is post-treatment selection",
+    "multiplicity": "no secondary endpoint can rescue or expand the primary two-backend return family"
+  },
+  "paths": {
+    "run_root": "runs/iclr27/E14/ant73102_unforced_return_v1",
+    "outcome_dir": "runs/iclr27/E14/ant73102_unforced_return_v1/outcomes",
+    "result_doc_dir": "docs/iclr27/E14/2026-08-02_results"
+  },
+  "execution_order": [
+    "commit_and_push_this_lock_and_exact_runtime_hashes",
+    "verify_fixed_local_and_remote_artifact_and_runner_hashes",
+    "run_all_320_fp32_unforced_episodes",
+    "run_all_320_edgetpu_unforced_episodes",
+    "run_all_320_hailo_unforced_episodes",
+    "run_only_the_locked_paired_return_and_decomposition_analysis",
+    "report_without_seed_horizon_endpoint_threshold_or_sample_extension"
+  ],
+  "locked_runtime_files": [
+    {
+      "path": "src/aep/iclr27/e14.py",
+      "sha256": "2114d83c66a91c07b350449349d63ef6b172c319f23c158256a02052d605880a"
+    },
+    {
+      "path": "scripts/run_iclr27_e14_unforced_return.py",
+      "sha256": "3adcde598345c69801942d388b78017173cb8d98677b779d1915d059c0213f22"
+    },
+    {
+      "path": "scripts/analyze_iclr27_e14_unforced_return.py",
+      "sha256": "d9c23cf864c668462c03ad767b845253ba41f5234a8bb2588f21f069ba5f3d9d"
+    },
+    {
+      "path": "scripts/run_online_backend_rollout_sanity.py",
+      "sha256": "8efdc8a0fe0a09c05cb49ff9943c89d28594d820a2d9fb6184fa9adc544b964e"
+    },
+    {
+      "path": "src/aep/iclr27/e12_outcome.py",
+      "sha256": "d7f00a7f5bf961659de4cbb43bfe0a1e7774f8b56b5c194cb62b2f2c4dfba9ac"
+    }
+  ]
+}

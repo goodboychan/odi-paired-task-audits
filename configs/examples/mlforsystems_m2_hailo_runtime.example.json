@@ -1,0 +1,8 @@
+{
+  "host": "user@hailo-host",
+  "remote_repo": "/path/to/AEP",
+  "remote_python": "python3",
+  "remote_artifact_dir": "/path/to/m2_dfc_row_order_artifacts",
+  "remote_work_dir": "/tmp/aep_m2_dfc_row_order",
+  "remote_runner_path": "/path/to/AEP/scripts/run_hailo_backend_action_dump.py"
+}

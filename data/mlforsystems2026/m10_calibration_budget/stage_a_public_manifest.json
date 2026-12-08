@@ -1,0 +1,1842 @@
+{
+  "artifact_count": 32,
+  "artifacts": [
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_head/reference_inputs.npz",
+      "calibration_archive_sha256": "b2edc1e44afc362ed135571a95ee9c1f043cdcf23a1a25bbe7f6bca31942634d",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_episode_head",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/calibration_256_4d.npy",
+      "derived_calibration_sha256": "5ba7c8ce865190e1f060f33ce232171cef822adcaf4aa7af9d89846baf8a5c3a",
+      "emulator_action_sha256": "05df563abf204024836d761dbb0fd7f84125b5a78f5a99e189701f4221bba634",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "f85d3ef8fd80cd0b27322b8b960e18fa2b2fbadb7c9a33af37e1b7d83b4f5ddd",
+      "hef_size_bytes": 492103,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": true,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "261011a8024399b9fab27c2d2e0fb2e2e1f65dde15187004f29b557e83497265",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/controller.hef",
+      "public_hef_sha256": "f85d3ef8fd80cd0b27322b8b960e18fa2b2fbadb7c9a33af37e1b7d83b4f5ddd",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/optimize.stdout.log",
+          "sha256": "fc4babff2922407055a71b47276db0883a9b25a6604555ece00e94773ce95957"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/optimize.stderr.log",
+          "sha256": "5b367c4235be4fee4fe9600d1f16f54c63a489cc117cb8f344445c6e615055d8"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/compiler.stdout.log",
+          "sha256": "051747691120e608f12ab4e2aafcaf16c8ce993fe5b69309e27b913adf251679"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/compiler.stderr.log",
+          "sha256": "303d9af5b24f2c9a27f78cc86181669884cb1dbe8ef21636a572c770f55cb8c1"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "episode_head"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_head/reference_inputs.npz",
+      "calibration_archive_sha256": "b2edc1e44afc362ed135571a95ee9c1f043cdcf23a1a25bbe7f6bca31942634d",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_episode_head",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/calibration_256_4d.npy",
+      "derived_calibration_sha256": "5ba7c8ce865190e1f060f33ce232171cef822adcaf4aa7af9d89846baf8a5c3a",
+      "emulator_action_sha256": "c3b6e59775e0134f6a50c8a3c76ce7e888c4fe62ffb5e521244621b7b6a9667f",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "a66f97dc1d04c5ca961553973481cefb238d10925591bb082ece9502cb0acb24",
+      "hef_size_bytes": 493437,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "68beedf4567466a66daf59dc569b430fe13b9a9b78e25796a9dd9955d973966b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/controller.hef",
+      "public_hef_sha256": "a66f97dc1d04c5ca961553973481cefb238d10925591bb082ece9502cb0acb24",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/optimize.stdout.log",
+          "sha256": "2fd0acea62a0bda62628fcac0423ea24e7e18e1a1712463c451cb846938b127b"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/optimize.stderr.log",
+          "sha256": "14dcb1c9e75f96b0a9b64b6ba1e17e53f9ac813d52d336c5eecf326f942fec44"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/compiler.stdout.log",
+          "sha256": "ae58af08c4de75bb74fa98b179f45512af828b4e91fe307a533200a8d3240ce3"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/compiler.stderr.log",
+          "sha256": "668ad7691d8d283e7c5718f0ae24ea11f93bf088e9669bc75974e2d3fdb8eca1"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "episode_head"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_head/reference_inputs.npz",
+      "calibration_archive_sha256": "b2edc1e44afc362ed135571a95ee9c1f043cdcf23a1a25bbe7f6bca31942634d",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_episode_head",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/calibration_256_4d.npy",
+      "derived_calibration_sha256": "5ba7c8ce865190e1f060f33ce232171cef822adcaf4aa7af9d89846baf8a5c3a",
+      "emulator_action_sha256": "6dd4a076e86d76b96ded96e8d7f0f37eb2a687085b31dd527b291b1e6f9a57df",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "b0ea62bdb91bc4b61c67ce8e1e2f9e9c33d06b73e8c78074e91d77ca0cf39590",
+      "hef_size_bytes": 492081,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "fcad4a164830a0f85a93697c6d2c6f08d8fe10555ab0479a019d91e2d6eb0b50",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/controller.hef",
+      "public_hef_sha256": "b0ea62bdb91bc4b61c67ce8e1e2f9e9c33d06b73e8c78074e91d77ca0cf39590",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/optimize.stdout.log",
+          "sha256": "cadd06f7a99b01386f15314b67894d70c6969da1b31fc3973a6c99a51fa2273e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/optimize.stderr.log",
+          "sha256": "7a6261bfc907c4d2df92be3b9fe02449c1e47d40cdb71ee21673d4886168d1e1"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/compiler.stdout.log",
+          "sha256": "aca3746bed7d190b208ab7d39bcaeb5788b9793dfa6a4a3f0e1bec53b4308a9e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/compiler.stderr.log",
+          "sha256": "0eb1359fdd447d46be0942f4d7c48d966befbf35570cddd63f7bef6775f6d571"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "episode_head"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_head/reference_inputs.npz",
+      "calibration_archive_sha256": "b2edc1e44afc362ed135571a95ee9c1f043cdcf23a1a25bbe7f6bca31942634d",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_episode_head",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/calibration_256_4d.npy",
+      "derived_calibration_sha256": "5ba7c8ce865190e1f060f33ce232171cef822adcaf4aa7af9d89846baf8a5c3a",
+      "emulator_action_sha256": "165b657ffced8adb47a5826bac3395b89e9afbfc74fadb3a5e26710d76f202d3",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_head/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "8200e58adf3a541ad198e5e4c4250591cac6c22da103d4fe1650dc66f26413ac",
+      "hef_size_bytes": 492931,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "1f90121a677b2339e19dfa66bb9ef87075a38ed3efa4e92877d9d9b39ffda619",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/controller.hef",
+      "public_hef_sha256": "8200e58adf3a541ad198e5e4c4250591cac6c22da103d4fe1650dc66f26413ac",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/optimize.stdout.log",
+          "sha256": "29c152ba86f9dea13f29084b049dbee8552f08472838037cf14ed5f63f899004"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/optimize.stderr.log",
+          "sha256": "82deec4f1bb6989e734f3625e27d98e567117eacbbd35bda90670c050e809f99"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/compiler.stdout.log",
+          "sha256": "1381896056f92eb9043ae01297ffb2ea90860cc4ead2f5a5613114962e515dee"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/compiler.stderr.log",
+          "sha256": "de871e3327857017be175f951cc2a85c0ed9588dfc452388d840141e904ad003"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "episode_head"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_tail/reference_inputs.npz",
+      "calibration_archive_sha256": "041c17a2fb750dadc7eff03d77f83cf39ee156b688fd817eccfcfeaeb60875ab",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_episode_tail",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/calibration_256_4d.npy",
+      "derived_calibration_sha256": "f4595a7ca53edb75b657cd913a173fb2e9f07c911f422a88349ed08a6d314b29",
+      "emulator_action_sha256": "3ea0f9c7fe4d03a5af9c957b4e6a3137b9757489504d83c52e7f7f3add2320b0",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "26c92ef97636569b50d453674d15c200bba535cf7cc675e517139892e25455d3",
+      "hef_size_bytes": 492011,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "c0406f8649266a801ee7157b84b2e3ca3e3f95676d1b66f157b16044d882c29b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/controller.hef",
+      "public_hef_sha256": "26c92ef97636569b50d453674d15c200bba535cf7cc675e517139892e25455d3",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/optimize.stdout.log",
+          "sha256": "0ee210c005c535413a8c83e69807414479855cedd85f9b3ba29579ca7c89cfaf"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/optimize.stderr.log",
+          "sha256": "bca602debbf9bb5cf7bc7ed2e4c3334b5f48277fd36bbff0a1423adfad8280cb"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/compiler.stdout.log",
+          "sha256": "eab83b96cf68dd12a479c73ac7a8162bf53c63abc354f8c7a654a4d8a82fcaf8"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/compiler.stderr.log",
+          "sha256": "f2cb9caaa841ab9348283d2017b36023250486690c15ebfc353e35108d9b5393"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "episode_tail"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_tail/reference_inputs.npz",
+      "calibration_archive_sha256": "041c17a2fb750dadc7eff03d77f83cf39ee156b688fd817eccfcfeaeb60875ab",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_episode_tail",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/calibration_256_4d.npy",
+      "derived_calibration_sha256": "f4595a7ca53edb75b657cd913a173fb2e9f07c911f422a88349ed08a6d314b29",
+      "emulator_action_sha256": "2b6cccec4279bee111d9d7bccb6971410cf108037db1303f823db7ae6899d0c5",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "317d4628f9b2e50723981742ad166a3bae22186d3b16b7858c9fd7c5b14e76ad",
+      "hef_size_bytes": 492669,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "130f45fe21cbb158e96f9c2d9c710e01c5656f7f21ffc9e402c821c2c9d9ed77",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/controller.hef",
+      "public_hef_sha256": "317d4628f9b2e50723981742ad166a3bae22186d3b16b7858c9fd7c5b14e76ad",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/optimize.stdout.log",
+          "sha256": "f28f18fdafdef389a6ef8f6cb950dcdfdfd20db5d5ec7ffbeba38d6d4f32b9c0"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/optimize.stderr.log",
+          "sha256": "d7344b46d1f0cacbaaa52a44292ad8a5db07ebe9b12b1027c92e71276df0416f"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/compiler.stdout.log",
+          "sha256": "ee27d013e2f3130acfc5f0c37c472e2c1524f77c88da73a77d01f617f51d2b6e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/compiler.stderr.log",
+          "sha256": "af9b4d59a0ab59af6f4dfe7b141bfadc2dbf52b4d9ba194534c048d0dd1fa94b"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "episode_tail"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_tail/reference_inputs.npz",
+      "calibration_archive_sha256": "041c17a2fb750dadc7eff03d77f83cf39ee156b688fd817eccfcfeaeb60875ab",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_episode_tail",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/calibration_256_4d.npy",
+      "derived_calibration_sha256": "f4595a7ca53edb75b657cd913a173fb2e9f07c911f422a88349ed08a6d314b29",
+      "emulator_action_sha256": "87959467bafdec94b2210d95f67344197afac170e165d38f4c5b0e5ef075a240",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "76b77c91dae59a20bf0fb49a3de2b8bfa50b2cb6bf59527d69fff6b2fa5ca8d0",
+      "hef_size_bytes": 491771,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "d19f4cd5a1251887215cf2516303042055baebf7d0189c56871bf164f6b92106",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/controller.hef",
+      "public_hef_sha256": "76b77c91dae59a20bf0fb49a3de2b8bfa50b2cb6bf59527d69fff6b2fa5ca8d0",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/optimize.stdout.log",
+          "sha256": "9198a1ba71de8c84696c7fc6dc6eadba80e475c593859fc64fe692615379aba7"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/optimize.stderr.log",
+          "sha256": "1b18274fa92133ebb2aefaebc08695e5b273d3e777754ad43debd873a0fc8519"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/compiler.stdout.log",
+          "sha256": "6cd6a4be83fc571d09166e5200f8e3f6e11e5d2566ed116f2f9ff77b466fbbf3"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/compiler.stderr.log",
+          "sha256": "5067ed37ea2f228c661f85c09bd42747ae40c6854f9c6841b15d2ed240e726ab"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "episode_tail"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/episode_tail/reference_inputs.npz",
+      "calibration_archive_sha256": "041c17a2fb750dadc7eff03d77f83cf39ee156b688fd817eccfcfeaeb60875ab",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_episode_tail",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/calibration_256_4d.npy",
+      "derived_calibration_sha256": "f4595a7ca53edb75b657cd913a173fb2e9f07c911f422a88349ed08a6d314b29",
+      "emulator_action_sha256": "065440872ac33a5a788b162f787b4096c7e8601d8efe2705122f5d7bb1751672",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_episode_tail/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "817fc3730ca019fe7b19f62fe955140c528f37991a60f2a5d6eae78162b46895",
+      "hef_size_bytes": 492717,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "25cf68a9e49306286d43e4ca9146d7f946a8d04aeab0e7a9e7ce5fc39866296b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/controller.hef",
+      "public_hef_sha256": "817fc3730ca019fe7b19f62fe955140c528f37991a60f2a5d6eae78162b46895",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/optimize.stdout.log",
+          "sha256": "fcde0ea4af2139ea15a0a8f23089b8d7c7b12aa3333c8356f11240372e707cec"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/optimize.stderr.log",
+          "sha256": "1fb333d7157b1e028aed0a9ece9a05f560c7445d12c9014d9b2acc4b01ca0e37"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/compiler.stdout.log",
+          "sha256": "985f35601c684731e59777a378a06a5c4f37e30f88945eeccb7c07c80f9a2293"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/compiler.stderr.log",
+          "sha256": "602e4eb6fae46c93fd41874aa59c4be6b7a0a1d645d90f2b6db1dd2afa5f8e45"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "episode_tail"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/even_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_even_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "17906e32feb0a6800e29117d37ac2a3181cfb78db373275aedd18cabd1c78ab4",
+      "emulator_action_sha256": "c44f7614d37b6bcd72a76728d13a6b5c86325ca99affd1562ccbe803bf9191ac",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "b5136149a2ef8005dee957738f66e65bab0d1636bb0ea4c89e4d87a57224ba9a",
+      "hef_size_bytes": 491349,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "2b127b77e23c0491a2b9050fa94c45fa57c6aaf6481602c79579abcad2cbd236",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/controller.hef",
+      "public_hef_sha256": "b5136149a2ef8005dee957738f66e65bab0d1636bb0ea4c89e4d87a57224ba9a",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/optimize.stdout.log",
+          "sha256": "d89c590a91b2b346b804b0ba7ae1a525e1256188875ee71567004a6f1c36bd9e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/optimize.stderr.log",
+          "sha256": "bb50ba7b6eea1bdc3d3357ef843143422f3b95a4b36220ba5ff4359373041827"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/compiler.stdout.log",
+          "sha256": "7e203d26fec981bdb4f523264e4395cefc4174130586e0040d323a1090dca830"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/compiler.stderr.log",
+          "sha256": "d2cead7c4d153037fce7e9b87dc5aae18dfa045b57265e7350049f1cb5f82808"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "even_episodes"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/even_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_even_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "17906e32feb0a6800e29117d37ac2a3181cfb78db373275aedd18cabd1c78ab4",
+      "emulator_action_sha256": "b65d77d0d79c480e4711264beb3ca02cb00f65ad68c7f3ae1e3ef70706716be2",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "6abd2e029d5723ffaeec6602c84a67663f1d49c8f0b49cddee97bdff3a64f25b",
+      "hef_size_bytes": 492971,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "547f3f52fd92f262eff7f75ba74c6a33943fba980aa2f96af6b45138896da538",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/controller.hef",
+      "public_hef_sha256": "6abd2e029d5723ffaeec6602c84a67663f1d49c8f0b49cddee97bdff3a64f25b",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/optimize.stdout.log",
+          "sha256": "3ae3da65ab7ca2240960f63d7a59559ca6391e72914ff30e0745f2904f4d5e1b"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/optimize.stderr.log",
+          "sha256": "69a475a698760777b350e29f968020a0f49a8cc8a76d5957cb755ef66b066a65"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/compiler.stdout.log",
+          "sha256": "f4fe0a0a61fc4ebc3fe105209980fa8d56706db9ed35a0eb4378166abd25c05d"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/compiler.stderr.log",
+          "sha256": "8cabd9b78e1645ea356245114a4021f39150d5b5a25c9334ccb62c90cded8eff"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "even_episodes"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/even_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_even_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "17906e32feb0a6800e29117d37ac2a3181cfb78db373275aedd18cabd1c78ab4",
+      "emulator_action_sha256": "b1afbe638a54f10ee4e0685de266f6551523adad3f84858c0c91491ec15f3d93",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "c5c400d81693593e532e9246f42df4449745a710844e7ad29988a47accc4512d",
+      "hef_size_bytes": 491517,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "1aef846f210298a8faf093573014032252a3b5e4edda065bf6f04aded59ea82b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/controller.hef",
+      "public_hef_sha256": "c5c400d81693593e532e9246f42df4449745a710844e7ad29988a47accc4512d",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/optimize.stdout.log",
+          "sha256": "4deb9af5302b35a66351cb71e964a5d4e769075213b580b89a451a4652f294f5"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/optimize.stderr.log",
+          "sha256": "3b632968bdbe2e5ae68c09215cd8ff889127860856e019fce270dbe057046a65"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/compiler.stdout.log",
+          "sha256": "d24b4ebff2a65a361e6ceacb86ddbc62e0b3f53044914339a34ecefda5b9f30e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/compiler.stderr.log",
+          "sha256": "dc711634cb6c74ad09da7509289b222e0b0ac8a78df99f3e8f4f6eea46340e67"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "even_episodes"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/even_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "addd9c9dc81ce9c45c54599e0de8b8e57a0c62a1bb20b6d1fe0c7a1b54cfefe1",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_even_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "17906e32feb0a6800e29117d37ac2a3181cfb78db373275aedd18cabd1c78ab4",
+      "emulator_action_sha256": "c1c04411ad0abab2751dfba3ea828db075b25e2b2a8b0e81de5cb4228ae167b1",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_even_episodes/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "7a080517e650789d1414b2643cc8bd843c8099de0a0b12bb9ac6a745d9ed8b55",
+      "hef_size_bytes": 493243,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "87c6bc28cd54d8e48a36902f7ce2014035142527763f6e5543275d4c93730a2f",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/controller.hef",
+      "public_hef_sha256": "7a080517e650789d1414b2643cc8bd843c8099de0a0b12bb9ac6a745d9ed8b55",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/optimize.stdout.log",
+          "sha256": "7a9bb89a5462b413803dd30afcb4b8d52c1f17a2e9c79dd2810bce09e3535a74"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/optimize.stderr.log",
+          "sha256": "a3c8f975cf0720d7daf79276dc158c65e7b415a177b8a4c9059d9a1925dbc1bc"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/compiler.stdout.log",
+          "sha256": "92f6d018c6ee82ae2828ee356b8462a058859d4f45442d4f4fd62b7923d6fdd8"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/compiler.stderr.log",
+          "sha256": "5c432a3224b31a1cdaed4deb05c4a257ff411ac1b56a0e64df5e3b7d1d54fc95"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "even_episodes"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/odd_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "579603a695c044ab3724e2739dd64d5c85f5eda9754b524a80180f6a6d64f481",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_odd_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "fdc38a29066fec283726968988bd05aa14ea7c2deb46a7e63fe0de990618c4bf",
+      "emulator_action_sha256": "8fc9c233124ef04e519a1084ceac11b60100dc1fb522de446ccc5ad37f7236b9",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "6700f1da1acf283e7a3249dcc1457ca731e19f09e261e26e13e786cf80fb8d35",
+      "hef_size_bytes": 490731,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "14be9d95c943322d6fb9de6172261db37642e9a44562c4c3492d78794a9c14f6",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/controller.hef",
+      "public_hef_sha256": "6700f1da1acf283e7a3249dcc1457ca731e19f09e261e26e13e786cf80fb8d35",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/optimize.stdout.log",
+          "sha256": "b4f3af890e619a3bebc2bdd4d59afe00e8e7e6106be545c2382ba536aca8ce00"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/optimize.stderr.log",
+          "sha256": "117eb18074f1341512fd49d916d9ec9834d749efa185877064052288acfa5fbb"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/compiler.stdout.log",
+          "sha256": "fbc2b8fd43c3aee66d2d80c4f3989d633ace8898b550cd25f0d2a9c9f9754dea"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/compiler.stderr.log",
+          "sha256": "a7c9e2ba1f94e04373c96e0a73ae555abc24fd5c4dc67786a43900fc432fc040"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "odd_episodes"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/odd_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "579603a695c044ab3724e2739dd64d5c85f5eda9754b524a80180f6a6d64f481",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_odd_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "fdc38a29066fec283726968988bd05aa14ea7c2deb46a7e63fe0de990618c4bf",
+      "emulator_action_sha256": "844ad00d5ec7e83ca90a38b8cc689af234ecbc9c0c3401ab7d381c2c8d13bf46",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "d490ec34d47805367a61d9dba04454570b8f15034fd50827ef3c879a284360f5",
+      "hef_size_bytes": 492205,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "3ea4ecc40e85304606fec012c830895436bc54f8e3836090c93487b8b8679ec3",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/controller.hef",
+      "public_hef_sha256": "d490ec34d47805367a61d9dba04454570b8f15034fd50827ef3c879a284360f5",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/optimize.stdout.log",
+          "sha256": "3afdfabd6e7fd5c6a86ec290ded615bf30fcebc6c315b5a35f104151ed42c2ab"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/optimize.stderr.log",
+          "sha256": "abbf7adb87820a8e5d92924830213ef4df60c2bb6bcc215cc14525de0a080609"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/compiler.stdout.log",
+          "sha256": "78ba5ace9dec9555e7853422c1d946011f308afcb3aa2b8a3688b7294730cae7"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/compiler.stderr.log",
+          "sha256": "496793628cc96c3151c5f82d7a98f239bb18398af725c1aa0059b6ed1d7dbccf"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "odd_episodes"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/odd_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "579603a695c044ab3724e2739dd64d5c85f5eda9754b524a80180f6a6d64f481",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_odd_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "fdc38a29066fec283726968988bd05aa14ea7c2deb46a7e63fe0de990618c4bf",
+      "emulator_action_sha256": "c7104fe51889fbcdee85952c8f49411eebdcee0c288211fac2e9202bddc70a18",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "886e7817c573eb75ceb6f36568e7e363b85be604e6a4009595955befc6eb0d66",
+      "hef_size_bytes": 491257,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "d370d21e4610d65c7541c41c7d5f101bbbf603288a8af1999d59015ca9b908b6",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/controller.hef",
+      "public_hef_sha256": "886e7817c573eb75ceb6f36568e7e363b85be604e6a4009595955befc6eb0d66",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/optimize.stdout.log",
+          "sha256": "a35019a03e395a562dab7290babd08af8f8725bdabccc47ebb500de3b4ff015d"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/optimize.stderr.log",
+          "sha256": "5f258aecfcc541af2512f4b92c19f33239911f4be39dd927de5b1aefda1c8b5b"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/compiler.stdout.log",
+          "sha256": "0261954a7fceeb3dd7fac1bd4d0585f3721a332adeb0ac22fb9e5651dcdd7ee2"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/compiler.stderr.log",
+          "sha256": "10af2b8ea6291a93f874d091d353b1c9ea5f1112433004bd96bce9ceb0450b68"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "odd_episodes"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/odd_episodes/reference_inputs.npz",
+      "calibration_archive_sha256": "579603a695c044ab3724e2739dd64d5c85f5eda9754b524a80180f6a6d64f481",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_odd_episodes",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/calibration_256_4d.npy",
+      "derived_calibration_sha256": "fdc38a29066fec283726968988bd05aa14ea7c2deb46a7e63fe0de990618c4bf",
+      "emulator_action_sha256": "6dcad8c393d095754bd53decab8adef96dd0ff39d62e7d1dc269b4016415d3f8",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_odd_episodes/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "08530fdf0e4074b6c570216984ad100c3a0397239d7e6c76525f9679af6d3753",
+      "hef_size_bytes": 491383,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "3dc775b778a662d3c12b1791cdfec5ccda32ecfd8827655e83c2ca179abf7703",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/controller.hef",
+      "public_hef_sha256": "08530fdf0e4074b6c570216984ad100c3a0397239d7e6c76525f9679af6d3753",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/optimize.stdout.log",
+          "sha256": "3afc7890f69d1f103a4c7ab685a32794bcf597f123c48c26d9e0e51ddbf11928"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/optimize.stderr.log",
+          "sha256": "885bffaed943054d700045dd9e592c69b556da9391a891ec781d9ab22ff875bb"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/compiler.stdout.log",
+          "sha256": "db3d46ec7ae1850ebf882e4c769a3cb18c21ef56abacc611fc01dab52fed74a1"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/compiler.stderr.log",
+          "sha256": "e954afd213b24063d020d0e53e7f18544f40521026103a131a0c83c05136c1aa"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "odd_episodes"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_early/reference_inputs.npz",
+      "calibration_archive_sha256": "743680e29beafc400e7a642c6e1757ace8205dd20445cac7a4c4aa89865c83c4",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_early",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/calibration_256_4d.npy",
+      "derived_calibration_sha256": "85f45636b6ea01ffec4527fda1d5e01d64e4edb37a3be0d55ac169b34d88c479",
+      "emulator_action_sha256": "8cc50e42cb1c4598045772bee0e60c72d512febfd399319533ff22ec061d25fa",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "9cf070a151964d4f0985971dbe9a64929a0b06f690e58c55a7c8d253337b03b6",
+      "hef_size_bytes": 492655,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "60895e97d12a5c292c029a57df0545ee14c67097551b69d6e84cc679f77634ed",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/controller.hef",
+      "public_hef_sha256": "9cf070a151964d4f0985971dbe9a64929a0b06f690e58c55a7c8d253337b03b6",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/optimize.stdout.log",
+          "sha256": "fde5b66a0a0ea623ff88006dbb606d13f7faa7a811d69604d3de9f7c6d89db12"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/optimize.stderr.log",
+          "sha256": "7cb38905d7c2887541d0bde962942e699bc60d32978e25a7d36bdfda9c5211f0"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/compiler.stdout.log",
+          "sha256": "b0b704d38dbbfcece80609d3a92123a9445db5121c77e5a8f1eeec749a1e695f"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/compiler.stderr.log",
+          "sha256": "00e82960631820af947bb8128149decf16c95c34445c0f32ca20ef039a1ef702"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_early"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_early/reference_inputs.npz",
+      "calibration_archive_sha256": "743680e29beafc400e7a642c6e1757ace8205dd20445cac7a4c4aa89865c83c4",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_early",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/calibration_256_4d.npy",
+      "derived_calibration_sha256": "85f45636b6ea01ffec4527fda1d5e01d64e4edb37a3be0d55ac169b34d88c479",
+      "emulator_action_sha256": "9ec76f8b4e09186c31d0ce6208eac15d4d9abb25da55e3deb5ca4b008fe69fe2",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "0c0cc0a2c2a29ffc6cdefa0cbee0533970c448f21e825fd5f6df1a36be677515",
+      "hef_size_bytes": 492335,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "d82e62e9bbc3b32fe4f8da800fec989332b3217fffe72e8d185bf11922a66590",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/controller.hef",
+      "public_hef_sha256": "0c0cc0a2c2a29ffc6cdefa0cbee0533970c448f21e825fd5f6df1a36be677515",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/optimize.stdout.log",
+          "sha256": "6c2c1bb865e89e7bb16e47f741aaa593c04f8084fd04021303180ed1981c384e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/optimize.stderr.log",
+          "sha256": "b5334079b230f9c97edd474f40b921eee51addd05f7b8a520ac8efa799b37fd7"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/compiler.stdout.log",
+          "sha256": "88816e8bdba6694006eb1d7f69e741b56a367036531743e4f86614531d932da6"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/compiler.stderr.log",
+          "sha256": "a3e928ff04e93963b03f77bf07e6d5dd4cea97f452b612c91b83a08cc0a0015e"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_early"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_early/reference_inputs.npz",
+      "calibration_archive_sha256": "743680e29beafc400e7a642c6e1757ace8205dd20445cac7a4c4aa89865c83c4",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_early",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/calibration_256_4d.npy",
+      "derived_calibration_sha256": "85f45636b6ea01ffec4527fda1d5e01d64e4edb37a3be0d55ac169b34d88c479",
+      "emulator_action_sha256": "acf0d45c31d8b411f83631bda2904cee377abef01184c384ad150eb3e53eadd5",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "f31e0646947c90c31b5f011066557749697bf6ede89c86fcc805f9a257e89dea",
+      "hef_size_bytes": 492757,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "60a70e4b55d08aa88fc1abe32adb3ca2491d79f45c3773f887e4aba79a45c25e",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/controller.hef",
+      "public_hef_sha256": "f31e0646947c90c31b5f011066557749697bf6ede89c86fcc805f9a257e89dea",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/optimize.stdout.log",
+          "sha256": "afc466f15f282ee340319462319d96ec8dad6b27906c67888f5d8ffdd474c0ae"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/optimize.stderr.log",
+          "sha256": "404478712f2c6b13df766ba336c9ff09846546bec108a51202b1e9f8a9e95d8e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/compiler.stdout.log",
+          "sha256": "bba193f6b4059402602a5328ec91e76216e30f4356c70af2ff4cec829171af0b"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/compiler.stderr.log",
+          "sha256": "7d7f49f2962b91c2c1b666904b5c047fed7f8348d9d6c08bd58ac9c6a1bfe24b"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_early"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_early/reference_inputs.npz",
+      "calibration_archive_sha256": "743680e29beafc400e7a642c6e1757ace8205dd20445cac7a4c4aa89865c83c4",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_early",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/calibration_256_4d.npy",
+      "derived_calibration_sha256": "85f45636b6ea01ffec4527fda1d5e01d64e4edb37a3be0d55ac169b34d88c479",
+      "emulator_action_sha256": "cdf9e5015ef994eec760ce69ed22e5fca5ab4ed88747d6e4fa05933c57da5a41",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_early/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "e7dddfbb523845a8442e2bc6248aa1354a72f2944b21cde9dd58fc3d1515bd5c",
+      "hef_size_bytes": 492333,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "e9837a2c48969c61061567924cf0fcc67b8d6e8c758fc1e35d2fe7488713b6ea",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/controller.hef",
+      "public_hef_sha256": "e7dddfbb523845a8442e2bc6248aa1354a72f2944b21cde9dd58fc3d1515bd5c",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/optimize.stdout.log",
+          "sha256": "4e0ea0bda6c208c9d448673b4ec24ff2c1e02a8c476b5b0a7c494e580ac34f58"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/optimize.stderr.log",
+          "sha256": "c47c9d07faf0d0415e6ef1a636d4d6304155922664e138049791479aaf660c0c"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/compiler.stdout.log",
+          "sha256": "e95d1a7aa2d3439982c9539b97100b6b95dc2e17223e8ab94527cc304c815243"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/compiler.stderr.log",
+          "sha256": "980abbc239a865a918722fbad813d743c0d3afb103fa97ca1092832137639350"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_early"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_middle/reference_inputs.npz",
+      "calibration_archive_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_middle",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/calibration_256_4d.npy",
+      "derived_calibration_sha256": "1c7334b2afb8d10bc59fd49f322e20dcf20a483e10e6362839150dd9ad7ac189",
+      "emulator_action_sha256": "a5923e31a110b0cf719609af9cae2c3605daaad6f13bf0d60edc885c31bfa637",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "cfccc9f3c021aab4ee484d946211a27b6a49b50086e999f110329c9179bf6b77",
+      "hef_size_bytes": 490413,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "eef8df1829f2f21d56578430099d133a95416738a78a6465c497d6a9f3a86164",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/controller.hef",
+      "public_hef_sha256": "cfccc9f3c021aab4ee484d946211a27b6a49b50086e999f110329c9179bf6b77",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/optimize.stdout.log",
+          "sha256": "be6c3fdaddc308ede007c49daf6ce10ae001d6803ed6e022d4d997fe6345c163"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/optimize.stderr.log",
+          "sha256": "830357899fc3274980b727bf7d11050e929e6aa112b80747f9c130c2796fc562"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/compiler.stdout.log",
+          "sha256": "08d813db2f9a4692bcee4a49fabdf247728070ada23188b5c21a391cc3dfd611"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/compiler.stderr.log",
+          "sha256": "0c91be65b53fdc7a53f2aa210397e2d03fe2a60c8e4488b86329ff919c7cf5f8"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_middle"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_middle/reference_inputs.npz",
+      "calibration_archive_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_middle",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/calibration_256_4d.npy",
+      "derived_calibration_sha256": "1c7334b2afb8d10bc59fd49f322e20dcf20a483e10e6362839150dd9ad7ac189",
+      "emulator_action_sha256": "7973a6cac17532a9c569b1420101304a9013091dd22b672105a88c4e588979b2",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "c371463731a4218b5ad997a0ea2b02234eb0d8cf3a9896f18c457abfae1e2b74",
+      "hef_size_bytes": 490867,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "9bd8d8dc1451771c3b6ccbecdf4a44a61d055aca359eeb4be7621f09184aa689",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/controller.hef",
+      "public_hef_sha256": "c371463731a4218b5ad997a0ea2b02234eb0d8cf3a9896f18c457abfae1e2b74",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/optimize.stdout.log",
+          "sha256": "04bb8190515bd9c7e79c3318abbe1b0922b5c39604af69c2d9f4fb955ce50324"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/optimize.stderr.log",
+          "sha256": "6a24ef8c0cc676bc6ecece538afa4451f03092ab13d79606c8eff413bf709265"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/compiler.stdout.log",
+          "sha256": "3d2be4ba98faa9c543c459f62c2f420503580395dcc5c32120759ca9097c95d1"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/compiler.stderr.log",
+          "sha256": "80001a8de62fb7ab81674ff4ccb04482b35651ca7200a7a811de35757da40c50"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_middle"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_middle/reference_inputs.npz",
+      "calibration_archive_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_middle",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/calibration_256_4d.npy",
+      "derived_calibration_sha256": "1c7334b2afb8d10bc59fd49f322e20dcf20a483e10e6362839150dd9ad7ac189",
+      "emulator_action_sha256": "d7d4db623e65e2159a996e8bbbd206dfc734a037ce888e735a042b051cd0e6ce",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "55241775798e409ac6a22496359cd952f39feb835bfe8db080dfa0b1277059cf",
+      "hef_size_bytes": 489615,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "2c6f02f59cf7cb64fc5e1122e659bb7bb496bdeffb23802301f39e54586374c1",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/controller.hef",
+      "public_hef_sha256": "55241775798e409ac6a22496359cd952f39feb835bfe8db080dfa0b1277059cf",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/optimize.stdout.log",
+          "sha256": "c8d44d41b7d09ed7d17b4320bc68e960ea729536ea172650b06900f70036bdf5"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/optimize.stderr.log",
+          "sha256": "23b0028250a00285eda6d2d41a273e112ac077a3e428b4acbb3fca6a093af951"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/compiler.stdout.log",
+          "sha256": "00f4be8e59aa11515011787bbd31abb6612c14c1abe550a862a1cf4538ca23b4"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/compiler.stderr.log",
+          "sha256": "ff8e95f7108cbb37c649cc7d9a8c2689d82057d4d60fddbbb130d42a8f5ada95"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_middle"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_middle/reference_inputs.npz",
+      "calibration_archive_sha256": "f9aa8ecffe0414f30e8b381356bc33f7a3b29fb40594a5fb4a6c9f4df7db651f",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_middle",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/calibration_256_4d.npy",
+      "derived_calibration_sha256": "1c7334b2afb8d10bc59fd49f322e20dcf20a483e10e6362839150dd9ad7ac189",
+      "emulator_action_sha256": "5d0ef4f2e40412af5fa7e00a16aa4abf8241fed6009ea96c36b1ebe80c96aac5",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_middle/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "669c02b88e29f064c409d2e1d63d10cb589fc6454156d09e49cbb554317f948e",
+      "hef_size_bytes": 490569,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "5b92bfc6963fdbccd3b110629e36e3ba5d600b4d652e1edcd1f6ace73aecdd04",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/controller.hef",
+      "public_hef_sha256": "669c02b88e29f064c409d2e1d63d10cb589fc6454156d09e49cbb554317f948e",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/optimize.stdout.log",
+          "sha256": "a81433149022a576a9bb7a7593bd4ed0dd55641081912048e7aca5f470625006"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/optimize.stderr.log",
+          "sha256": "69b0ffb3ac9ef029bdcff9a5c5aa601effb163a0fe60cf5c36627579a6719c73"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/compiler.stdout.log",
+          "sha256": "10876fde6b5a8d0e9aca45ce367e56547d6d07dedcd88a8f34d9320ba12d00dc"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/compiler.stderr.log",
+          "sha256": "76adb3630e369db63a3616fb365397e3175610faa2197e1bf2eb718551f62216"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_middle"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_late/reference_inputs.npz",
+      "calibration_archive_sha256": "7f1c4eb79685948462443427fb65ab2aea1f7975c473975c056eed2f56f8dd11",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_late",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/calibration_256_4d.npy",
+      "derived_calibration_sha256": "40c8f73ce28db9c5029b67c01a850f137a1215c65692e26b643a2c63b6681758",
+      "emulator_action_sha256": "47394cc6b45650090936437fb612f8cd475bf4f67a3ff99b87244dce54bdd8f1",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "197803c709f2ceae43591810b43331e04986b90bcc7197368de6ae8c45435c82",
+      "hef_size_bytes": 490199,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "83d67425f874777c70dd9b3456cfbb7149784b26ee1261d5ae0a5f3a6b4f9268",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/controller.hef",
+      "public_hef_sha256": "197803c709f2ceae43591810b43331e04986b90bcc7197368de6ae8c45435c82",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/optimize.stdout.log",
+          "sha256": "90214acbd493e8a34049c02da583972a43efb144f5462afe93c4a46bc21ab786"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/optimize.stderr.log",
+          "sha256": "e643588a42a8a24371ca3393b9746b480da151c8a26d9567dfb4175416da64de"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/compiler.stdout.log",
+          "sha256": "d962b4116015db8b9e3f74b7e6f91e50f80e806bcbad08dbba810ee14e3f788c"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/compiler.stderr.log",
+          "sha256": "eeccd88fb8ca764309fe350c7bdd9d6044420028d18dd5884a122e9ddea9960c"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_late"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_late/reference_inputs.npz",
+      "calibration_archive_sha256": "7f1c4eb79685948462443427fb65ab2aea1f7975c473975c056eed2f56f8dd11",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_late",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/calibration_256_4d.npy",
+      "derived_calibration_sha256": "40c8f73ce28db9c5029b67c01a850f137a1215c65692e26b643a2c63b6681758",
+      "emulator_action_sha256": "b492caca5333370ad78d1552a45671a777dda344584bd45726417112cb3fdffc",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "166a66b4d50e620cc6ed6cb1aaa922308e49059bee0620c9354ac1a37ab4e748",
+      "hef_size_bytes": 491283,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "0064190a36751c4578c387594789dfab6dffa06c2372ab2415a3aaf71e764a1b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/controller.hef",
+      "public_hef_sha256": "166a66b4d50e620cc6ed6cb1aaa922308e49059bee0620c9354ac1a37ab4e748",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/optimize.stdout.log",
+          "sha256": "b8f423d7e64bf273a638b74d3ce501aa7314ff62ad0e0cf5bbe12c133c06ff1e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/optimize.stderr.log",
+          "sha256": "3e9aa4ca05ef2a374b238111c218a0775091a74e72b6b1767dc31432f40e69f9"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/compiler.stdout.log",
+          "sha256": "6c935db3f45eeed0e73850b565c0355dad46a252b0f09e8dd710be54cf6b37f1"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/compiler.stderr.log",
+          "sha256": "a3b23831e2ef499f6e00d855ebcb1d09d2dc3504987393ac4c4874a1c89c86a0"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "phase_late"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_late/reference_inputs.npz",
+      "calibration_archive_sha256": "7f1c4eb79685948462443427fb65ab2aea1f7975c473975c056eed2f56f8dd11",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_phase_late",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/calibration_256_4d.npy",
+      "derived_calibration_sha256": "40c8f73ce28db9c5029b67c01a850f137a1215c65692e26b643a2c63b6681758",
+      "emulator_action_sha256": "e5901da12f04c9ab2b2de9a831ca7e24c80314cdecd83f49ec849c59103a4a45",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "fb0f357ed34908c112d24393fe83b6a8d8ed0cd7e8b4dc505f40ddc0ac327034",
+      "hef_size_bytes": 489815,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "e2c1d96caff0d9bba5f92d64ced5972550ff531bdbb1d43da53ff0eccf896c59",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/controller.hef",
+      "public_hef_sha256": "fb0f357ed34908c112d24393fe83b6a8d8ed0cd7e8b4dc505f40ddc0ac327034",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/optimize.stdout.log",
+          "sha256": "9874bdc3a0968777427799e887a3a0b9f04b0dc2df0716b6782ee3ee362c6763"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/optimize.stderr.log",
+          "sha256": "5718b08cca6f2d8191d4c1d29dd2831acbf2b51b65a1b5ce1f63d6265865131a"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/compiler.stdout.log",
+          "sha256": "630b5eee2d8cb3d5c46e84fa468fd695b68eb31c5ba92fcd8a5dc19a9af52908"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/compiler.stderr.log",
+          "sha256": "415e402bf72329a29aa1e69791c9781ed2a0e4651e6801ffaf42775c5b1dd460"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_late"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/phase_late/reference_inputs.npz",
+      "calibration_archive_sha256": "7f1c4eb79685948462443427fb65ab2aea1f7975c473975c056eed2f56f8dd11",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_phase_late",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/calibration_256_4d.npy",
+      "derived_calibration_sha256": "40c8f73ce28db9c5029b67c01a850f137a1215c65692e26b643a2c63b6681758",
+      "emulator_action_sha256": "d89da95b927bb1a41ea900815e0077109177afd555d73ee2050205ece165473d",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_phase_late/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "84800b6ee04895c8bcb466e12e2fb2d9f2ef12637f8d7ded4bd35e746c4b580a",
+      "hef_size_bytes": 491129,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "672962a8af570c33bf981f425e09f5440c74535496cd65d9d0312dd0977e43a3",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/controller.hef",
+      "public_hef_sha256": "84800b6ee04895c8bcb466e12e2fb2d9f2ef12637f8d7ded4bd35e746c4b580a",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/optimize.stdout.log",
+          "sha256": "3a368ca462297c10b1b9c48dfe648f8edc60d0459faab6f0030a56088394c7f7"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/optimize.stderr.log",
+          "sha256": "1c6b96662374a27ee075236d957543eed0e24f104d08a2e86ca5c1ce168ebc6e"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/compiler.stdout.log",
+          "sha256": "8fb5bbcdc2733a87eb2aa70ab472c661e0ce12bece6ff7aff031eaaa33091560"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/compiler.stderr.log",
+          "sha256": "8e2273fe388d6081372cbd70f470dc094959c307e054ca59cf21d333d60dd1d5"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "phase_late"
+    },
+    {
+      "build_spec": "level0_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/fixed_random/reference_inputs.npz",
+      "calibration_archive_sha256": "fb20244a0207e1ab282928dc263cd2ed19978247d7312a48af04bc008a858705",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_fixed_random",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/calibration_256_4d.npy",
+      "derived_calibration_sha256": "0b785a9f26eb1540a1488eee8987ffcc93ef2f531376959ba1bb5dc29971fa1d",
+      "emulator_action_sha256": "f756d477e4db550f008a73072cfb828975f66ef7e55f6bf35ce248798e02ce14",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/level0_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "eb9676221867705dc7e87eb6194668d416df9ed4c4b463ef311c07df5da26eda",
+      "hef_size_bytes": 492353,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset64.alls",
+      "model_script_sha256": "83343fb21ee8eddb165686a3708ff9f843b5b8dcf5a7afc6b35ee7a480ce5dfe",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "142c2325eaa968810c0d2d78728280554b00ece817c2a8b48250e092800e2891",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/controller.hef",
+      "public_hef_sha256": "eb9676221867705dc7e87eb6194668d416df9ed4c4b463ef311c07df5da26eda",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/optimize.stdout.log",
+          "sha256": "3635898cafa1ab184ce13051ff12a7e77c7df0e7743087694c58fd2375f2a737"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/optimize.stderr.log",
+          "sha256": "e35c8735581201e621fd60661ce3abcb40649f9a956b55bd7c2041598904834f"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/compiler.stdout.log",
+          "sha256": "3a4c70d939f526f0b1003f42bf0da0dbf1e66ae603a0c40998915fcb9e68fc65"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/compiler.stderr.log",
+          "sha256": "9bf1d426696ffdb50a48ab80777ed5da659a7fa7605616ddc16ae092b472ef03"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "fixed_random"
+    },
+    {
+      "build_spec": "level0_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/fixed_random/reference_inputs.npz",
+      "calibration_archive_sha256": "fb20244a0207e1ab282928dc263cd2ed19978247d7312a48af04bc008a858705",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_fixed_random",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/calibration_256_4d.npy",
+      "derived_calibration_sha256": "0b785a9f26eb1540a1488eee8987ffcc93ef2f531376959ba1bb5dc29971fa1d",
+      "emulator_action_sha256": "080ce13fe4453b74610465ce4fbe64b4b7c5c559a069844518f230c9e43cb422",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/level0_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "9f4dfdff3028fbe85969ff89ab80c36b486c084eeb336f000bad32a495b98588",
+      "hef_size_bytes": 492287,
+      "model_script_path": "configs/mlforsystems2026_m10_level0_calibset256.alls",
+      "model_script_sha256": "e6ca1808071c1220f9e1382f6d437cb7478e4973df4d1b735056a969456e1b7a",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "none",
+        "reported_adaround_entries": null,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "18fd8798c64c9fd6160a474fa5d2ab4384cff5fea74eec8cd5a37066a7fa4664",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/controller.hef",
+      "public_hef_sha256": "9f4dfdff3028fbe85969ff89ab80c36b486c084eeb336f000bad32a495b98588",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/optimize.stdout.log",
+          "sha256": "e82860d497c683c6a92e9fcb3279908cf3845dc3364871ee64bb1344963ffa07"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/optimize.stderr.log",
+          "sha256": "3afcd2b7c224140587a078f98d6cff278e1ed2eae6a887288fd8804c6bea6026"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/compiler.stdout.log",
+          "sha256": "fed8cdba2c8ba52dd03c1f925158cd1212ccb81919f445f8342abc1b8cdff37d"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/compiler.stderr.log",
+          "sha256": "dfbe62934d48ed814ddbc09493f00dbcc683d24f920d81df00b75fa13db87e56"
+        }
+      ],
+      "requested_optimization_level": 0,
+      "supplied_rows": 256,
+      "variant_id": "fixed_random"
+    },
+    {
+      "build_spec": "level3_calibset64",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/fixed_random/reference_inputs.npz",
+      "calibration_archive_sha256": "fb20244a0207e1ab282928dc263cd2ed19978247d7312a48af04bc008a858705",
+      "calibset_size": 64,
+      "cell_id": "family_seed9500_fixed_random",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/calibration_256_4d.npy",
+      "derived_calibration_sha256": "0b785a9f26eb1540a1488eee8987ffcc93ef2f531376959ba1bb5dc29971fa1d",
+      "emulator_action_sha256": "87d289b4539c7d917abf30846a1f98573578824a3293ecb4772480b0040e29cf",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/level3_calibset64/aep_m10_s9500.hef",
+      "hef_sha256": "9edac68b5b0f18a9c58da0fff725cbec91f9bbee9af353d128ef73dfc001a4a9",
+      "hef_size_bytes": 493005,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset64.alls",
+      "model_script_sha256": "a7093b02d0272abfa78b556e646891a51be873aa5d930e73c980de5e3bcd2fb2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 64,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 64,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "915ae999ec0593fbfd0f5f0e5f304a9de51b0aca59ca394e4bbf86fbd878ac14",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/controller.hef",
+      "public_hef_sha256": "9edac68b5b0f18a9c58da0fff725cbec91f9bbee9af353d128ef73dfc001a4a9",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/optimize.stdout.log",
+          "sha256": "46d52676a20c671bc6c6bc9fd518ddec56cd5332c43641d29a050fbffc62e04d"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/optimize.stderr.log",
+          "sha256": "a2e91bb1596c4ce14cd8ea240ca690e18fe3b831d9bae2e8f117f90f37107893"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/compiler.stdout.log",
+          "sha256": "796039b538c8ccc594b3da50f0bb2fe3c0f3469a99c58d68d7c06baeddba3d7d"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/compiler.stderr.log",
+          "sha256": "b5e50cfeffd371bb874d085bed2cff86398a0db662247ea21787f623a20ecb9e"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "fixed_random"
+    },
+    {
+      "build_spec": "level3_calibset256",
+      "calibration_archive_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants/fixed_random/reference_inputs.npz",
+      "calibration_archive_sha256": "fb20244a0207e1ab282928dc263cd2ed19978247d7312a48af04bc008a858705",
+      "calibset_size": 256,
+      "cell_id": "family_seed9500_fixed_random",
+      "cohort": "single_policy_eight_rule_family",
+      "derived_calibration_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/calibration_256_4d.npy",
+      "derived_calibration_sha256": "0b785a9f26eb1540a1488eee8987ffcc93ef2f531376959ba1bb5dc29971fa1d",
+      "emulator_action_sha256": "06d3f87b123ffb1f358590f04994fd8c25f4c2adf27dd51363aca5eec9f8a66a",
+      "emulator_panel_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/measurement_panel/states.npz",
+      "emulator_panel_sha256": "c77a361105e7c7fad19fbe67c969897180410598764e74cc5fd3065fda743b80",
+      "hef_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_a_compile/family_seed9500_fixed_random/level3_calibset256/aep_m10_s9500.hef",
+      "hef_sha256": "5040624bf6673e11d610212c449cf3c7e37703465fff019f088118c0c4821051",
+      "hef_size_bytes": 492161,
+      "model_script_path": "configs/mlforsystems2026_m10_level3_calibset256.alls",
+      "model_script_sha256": "a9a1b9651054648b6876c4fa2eabb54f2983d9dbf39066b8e0ed225f039ed0f2",
+      "onnx_path": "runs/iclr27/E20/fetchreach_calibration_match_v1/family/source/sac_actor_tanh.onnx",
+      "onnx_sha256": "d071bee981a604ea70e854ed6c73b642228bd1a25c0674015eaac8b385f4ec92",
+      "optimization_log_gate": {
+        "calibset_size": 256,
+        "clamped": false,
+        "cpu_fallback": false,
+        "learned_stage": "adaround_train_all",
+        "reported_adaround_entries": 256,
+        "reported_calibration_entries": 256,
+        "requested_level_reduced": false
+      },
+      "optimized_har_sha256": "d546636ccb6832bede140da7625faaa3b28d8f0436c3d30f563709e89be25e3b",
+      "policy_seed": 9500,
+      "public_hef_path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/controller.hef",
+      "public_hef_sha256": "5040624bf6673e11d610212c449cf3c7e37703465fff019f088118c0c4821051",
+      "public_logs": [
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/optimize.stdout.log",
+          "sha256": "5c8707f622541137102b6be813dbd6728f475f1ed1a0927ae4501441c2ae5e32"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/optimize.stderr.log",
+          "sha256": "75e04dec210235d9494559ab11605f1af499f4a4d181c764ea88ad74caf7f7b5"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/compiler.stdout.log",
+          "sha256": "5bf54087239611429b505483be31e03f108f7b726ad578b91f77eedcbc754828"
+        },
+        {
+          "path": "data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/compiler.stderr.log",
+          "sha256": "852cd5b2e09d56a1bd8b4580cfcd9c5522e0abdf9b49f729a84d697d66229d47"
+        }
+      ],
+      "requested_optimization_level": 3,
+      "supplied_rows": 256,
+      "variant_id": "fixed_random"
+    }
+  ],
+  "build_specs": [
+    "level0_calibset64",
+    "level0_calibset256",
+    "level3_calibset64",
+    "level3_calibset256"
+  ],
+  "compile_manifest_path": "data/mlforsystems2026/m10_calibration_budget/provenance/m10_stage_a_compile_manifest.json",
+  "compile_manifest_sha256": "55adbd7e861df511864fd9a08deba45927cf57e9b73ae6f988c0441678071d65",
+  "emulator_gate": {
+    "all_budget_contrasts_change": true,
+    "all_level_contrasts_change": true,
+    "context": "SDK_QUANTIZED",
+    "rows": [
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.06103226915001869,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.04680435359477997,
+        "cell_id": "family_seed9500_episode_head",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.15819385647773743,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.14425669610500336
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.059235695749521255,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.05159396305680275,
+        "cell_id": "family_seed9500_episode_tail",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.09366771578788757,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.09684893488883972
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.04712233692407608,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.09403175860643387,
+        "cell_id": "family_seed9500_even_episodes",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.2485743910074234,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.23257049918174744
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.09165126085281372,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.07075134664773941,
+        "cell_id": "family_seed9500_odd_episodes",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.13921569287776947,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.15734797716140747
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.032939597964286804,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.061880458146333694,
+        "cell_id": "family_seed9500_phase_early",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.10256674885749817,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.09666231274604797
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.04187232255935669,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.06182682886719704,
+        "cell_id": "family_seed9500_phase_middle",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.13632844388484955,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.1206950843334198
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.0333455353975296,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.06123209372162819,
+        "cell_id": "family_seed9500_phase_late",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.141211599111557,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.12163133174180984
+      },
+      {
+        "calibset256_level_changed": true,
+        "calibset256_level_rmse": 0.04116242751479149,
+        "calibset64_level_changed": true,
+        "calibset64_level_rmse": 0.032735250890254974,
+        "cell_id": "family_seed9500_fixed_random",
+        "level0_budget_changed": true,
+        "level0_budget_rmse": 0.09520325809717178,
+        "level3_budget_changed": true,
+        "level3_budget_rmse": 0.09072854369878769
+      }
+    ]
+  },
+  "experiment_id": "mlforsystems2026_m10_calibration_budget_v1",
+  "no_build_was_clamped": true,
+  "schema_version": 1,
+  "stage": "A_public_compile_bundle",
+  "status": "packaged_pending_fixed_state_runtime_gate",
+  "task_outcomes_accessed": false
+}

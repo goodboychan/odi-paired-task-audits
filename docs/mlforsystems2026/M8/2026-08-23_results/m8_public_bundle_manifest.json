@@ -1,0 +1,56 @@
+{
+  "analysis_files": [
+    {
+      "path": "scripts/analyze_mlforsystems_m8_task_outcomes.py",
+      "sha256": "1e4bf106a76184a783e0db65e58f84c3d97adb360e38ae06cd18476e060619b1"
+    },
+    {
+      "path": "scripts/analyze_mlforsystems_m8_range_change_sensitivity.py",
+      "sha256": "146561a46c3baf99417e83e2d5537b7cb17a42787426c3792546d67aeed2ac39"
+    },
+    {
+      "path": "scripts/package_mlforsystems_m8_results.py",
+      "sha256": "365aff6f83a13a25747bdec9f49e0e06bfd98f769f8e205671f97c4e81e4918b"
+    }
+  ],
+  "bundle_id": "mlforsystems2026_m8_matched_level_outcomes_v1",
+  "episode_table": {
+    "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_matched_level_episode_table.csv.gz",
+    "row_count": 24576,
+    "sha256": "ca4edcad3ee0096b3a7c04bb6c3214e1b7d9c50ce709d09ebc8e7f3c82f3c57d",
+    "uncompressed_sha256": "6e417e5c6574c5a604202fee01434583f5baeda6868efe5549f71e8a02cca613"
+  },
+  "evidence_status": "outcome-informed robustness factorial",
+  "lock_commits": {
+    "construction_matched_amendment": "47796e7",
+    "stage_b_outcome_lock": "2c4423a",
+    "superseded_stage_a": "d387a04"
+  },
+  "lock_config": {
+    "path": "configs/mlforsystems2026_m8_dfc_level1_stage_b_v1.json",
+    "sha256": "38c0b2a4b4f70c9d3df13390a026805afea0f4d26a008a784aae46ef0a87ee05"
+  },
+  "outcome_summary": {
+    "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_task_outcome_summary.json",
+    "sha256": "4227855a15207ba9331e534011d052d10e919cab0643720a026d2b72d05f6785"
+  },
+  "result_files": [
+    {
+      "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_result_summary.json",
+      "sha256": "15f5f808ae2faf365aa19dd6dd6a297d27a35e7f30a920c2534a6dfe08cfde0e"
+    },
+    {
+      "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_range_change_sensitivity.json",
+      "sha256": "8de1c9e1fe990a87d708f52abda9358d0cb533148b603ac5c4167fbbdc49678d"
+    },
+    {
+      "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_family_condition_summary.csv",
+      "sha256": "b79ca2c5b101119f0c5c8f9e8e9d52020c13004ddee8162336d05bf16ada5305"
+    },
+    {
+      "path": "docs/mlforsystems2026/M8/2026-08-23_results/m8_policy_contrasts.csv",
+      "sha256": "f266e81496504fc718b95ebeeeb1fcfb68afbc9fdcdd3b14e7876b23d37f9a3d"
+    }
+  ],
+  "schema_version": 1
+}

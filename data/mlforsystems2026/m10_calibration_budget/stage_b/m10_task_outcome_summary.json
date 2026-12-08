@@ -1,0 +1,308 @@
+{
+  "condition_count": 32,
+  "config_path": "configs/mlforsystems2026_m10_calibration_budget_stage_b_v1.json",
+  "config_sha256": "fe15237aa4b7fb8a19ccb18774db604c10138ccd8268546348634d8b43ff4246",
+  "created_utc": "2026-08-24T00:56:59.790630+00:00",
+  "episode_table_path": "runs/mlforsystems2026/M10/calibration_budget_v1/stage_b_task/outcomes/m10_calibration_budget_episode_table.csv",
+  "episode_table_sha256": "9f5081d9881245dee26a5d9e037486d8147a3ba808149ec28ddd052c44d249ce",
+  "experiment_id": "mlforsystems2026_m10_calibration_budget_v1",
+  "git_commit": "eb59a103fb969d4f879efccc520b1c572d3db089",
+  "maximum_dense_reward_distance_residual": 1.4210854715202004e-14,
+  "maximum_initial_goal_distance_mismatch": 0.0,
+  "next_action": "run only the locked M10 analyzer",
+  "remote_integrity": {
+    "seed9500:episode_head:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset256/controller.hef": "a66f97dc1d04c5ca961553973481cefb238d10925591bb082ece9502cb0acb24",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_head:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level0_calibset64/controller.hef": "f85d3ef8fd80cd0b27322b8b960e18fa2b2fbadb7c9a33af37e1b7d83b4f5ddd",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_head:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset256/controller.hef": "8200e58adf3a541ad198e5e4c4250591cac6c22da103d4fe1650dc66f26413ac",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_head:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_head/level3_calibset64/controller.hef": "b0ea62bdb91bc4b61c67ce8e1e2f9e9c33d06b73e8c78074e91d77ca0cf39590",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_tail:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset256/controller.hef": "317d4628f9b2e50723981742ad166a3bae22186d3b16b7858c9fd7c5b14e76ad",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_tail:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level0_calibset64/controller.hef": "26c92ef97636569b50d453674d15c200bba535cf7cc675e517139892e25455d3",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_tail:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset256/controller.hef": "817fc3730ca019fe7b19f62fe955140c528f37991a60f2a5d6eae78162b46895",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:episode_tail:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_episode_tail/level3_calibset64/controller.hef": "76b77c91dae59a20bf0fb49a3de2b8bfa50b2cb6bf59527d69fff6b2fa5ca8d0",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:even_episodes:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset256/controller.hef": "6abd2e029d5723ffaeec6602c84a67663f1d49c8f0b49cddee97bdff3a64f25b",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:even_episodes:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level0_calibset64/controller.hef": "b5136149a2ef8005dee957738f66e65bab0d1636bb0ea4c89e4d87a57224ba9a",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:even_episodes:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset256/controller.hef": "7a080517e650789d1414b2643cc8bd843c8099de0a0b12bb9ac6a745d9ed8b55",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:even_episodes:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_even_episodes/level3_calibset64/controller.hef": "c5c400d81693593e532e9246f42df4449745a710844e7ad29988a47accc4512d",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:fixed_random:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset256/controller.hef": "9f4dfdff3028fbe85969ff89ab80c36b486c084eeb336f000bad32a495b98588",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:fixed_random:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level0_calibset64/controller.hef": "eb9676221867705dc7e87eb6194668d416df9ed4c4b463ef311c07df5da26eda",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:fixed_random:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset256/controller.hef": "5040624bf6673e11d610212c449cf3c7e37703465fff019f088118c0c4821051",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:fixed_random:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_fixed_random/level3_calibset64/controller.hef": "9edac68b5b0f18a9c58da0fff725cbec91f9bbee9af353d128ef73dfc001a4a9",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:odd_episodes:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset256/controller.hef": "d490ec34d47805367a61d9dba04454570b8f15034fd50827ef3c879a284360f5",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:odd_episodes:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level0_calibset64/controller.hef": "6700f1da1acf283e7a3249dcc1457ca731e19f09e261e26e13e786cf80fb8d35",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:odd_episodes:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset256/controller.hef": "08530fdf0e4074b6c570216984ad100c3a0397239d7e6c76525f9679af6d3753",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:odd_episodes:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_odd_episodes/level3_calibset64/controller.hef": "886e7817c573eb75ceb6f36568e7e363b85be604e6a4009595955befc6eb0d66",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_early:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset256/controller.hef": "0c0cc0a2c2a29ffc6cdefa0cbee0533970c448f21e825fd5f6df1a36be677515",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_early:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level0_calibset64/controller.hef": "9cf070a151964d4f0985971dbe9a64929a0b06f690e58c55a7c8d253337b03b6",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_early:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset256/controller.hef": "e7dddfbb523845a8442e2bc6248aa1354a72f2944b21cde9dd58fc3d1515bd5c",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_early:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_early/level3_calibset64/controller.hef": "f31e0646947c90c31b5f011066557749697bf6ede89c86fcc805f9a257e89dea",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_late:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset256/controller.hef": "166a66b4d50e620cc6ed6cb1aaa922308e49059bee0620c9354ac1a37ab4e748",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_late:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level0_calibset64/controller.hef": "197803c709f2ceae43591810b43331e04986b90bcc7197368de6ae8c45435c82",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_late:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset256/controller.hef": "84800b6ee04895c8bcb466e12e2fb2d9f2ef12637f8d7ded4bd35e746c4b580a",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_late:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_late/level3_calibset64/controller.hef": "fb0f357ed34908c112d24393fe83b6a8d8ed0cd7e8b4dc505f40ddc0ac327034",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_middle:level0_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset256/controller.hef": "c371463731a4218b5ad997a0ea2b02234eb0d8cf3a9896f18c457abfae1e2b74",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_middle:level0_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level0_calibset64/controller.hef": "cfccc9f3c021aab4ee484d946211a27b6a49b50086e999f110329c9179bf6b77",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_middle:level3_calibset256": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset256/controller.hef": "669c02b88e29f064c409d2e1d63d10cb589fc6454156d09e49cbb554317f948e",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    },
+    "seed9500:phase_middle:level3_calibset64": {
+      "/home/chans/workspace/AEP_M10_70a598d/data/mlforsystems2026/m10_calibration_budget/artifacts/family_seed9500_phase_middle/level3_calibset64/controller.hef": "55241775798e409ac6a22496359cd952f39feb835bfe8db080dfa0b1277059cf",
+      "/home/chans/workspace/AEP_M10_70a598d/scripts/run_hailo_backend_action_dump.py": "7defd206a5835f4b451ed6e704fffc9483b7e5e4cf8c12140a8ad3a6b24f80fd"
+    }
+  },
+  "repeatability": {
+    "seed9500_episode_head_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_head_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_head_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_head_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_tail_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_tail_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_tail_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_episode_tail_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_even_episodes_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_even_episodes_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_even_episodes_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_even_episodes_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_fixed_random_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_fixed_random_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_fixed_random_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_fixed_random_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_odd_episodes_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_odd_episodes_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_odd_episodes_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_odd_episodes_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_early_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_early_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_early_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_early_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_late_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_late_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_late_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_late_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_middle_level0_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_middle_level0_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_middle_level3_calibset256": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    },
+    "seed9500_phase_middle_level3_calibset64": {
+      "maximum_absolute_action_difference": 0.0,
+      "pass": true,
+      "probe_count": 64
+    }
+  },
+  "row_count": 32768,
+  "schema_version": 1,
+  "status": "outcome_complete_pending_locked_analysis"
+}
