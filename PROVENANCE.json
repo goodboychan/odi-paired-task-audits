@@ -3096,6 +3096,7 @@
   "README.md",
   "PROVENANCE.json",
   "tools/verify_provenance.py",
-  "reproduce/tier1.sh"
+  "reproduce/tier1.sh",
+  "LICENSE"
  ]
 }

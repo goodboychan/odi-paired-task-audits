@@ -5,9 +5,8 @@ Code, records and paper sources for the NeurIPS 2026 Workshop on On-Device Intel
 - Paper and reviews: https://openreview.net/forum?id=gvQyNdXzRc
 - Project page: https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/
 
-> **Draft, not released.** This repository is a local extraction from the private AEP research repository.
-> It has no licence yet and must not be pushed or shared until the release is approved. See
-> [Before release](#before-release).
+Policy checkpoints, ONNX actors and compiled INT8 artifacts are also on Hugging Face:
+https://huggingface.co/chans/odi-paired-task-audits
 
 ## What is here
 
@@ -57,14 +56,14 @@ full installed-package list, so they can only pass in the source environment.
   earlier locked experiments, about 5,500 files including roughly 1 GB of run outputs that are not in this
   repository. Tier 1 recomputes the reported numbers from the committed records instead.
 
-## Before release
+## Notes on the records
 
-Remove this section when the release is approved.
+The records are published unchanged so that the hashes in `PROVENANCE.json` and in the locked
+configurations still match. Some of them contain the build machines' home-directory paths and private
+LAN addresses.
 
-- Company approval for releasing the code, and the licence that follows from it.
-- Whether the Hailo optimized archives (`runs/iclr27/E20/.../*.har`) may be redistributed.
-- Private strings in the records: 45 files contain home-directory paths, private LAN addresses or host
-  names. The hashes of 35 of them are recorded in other files here, and 8 are binary Hailo archives, so
-  editing them breaks the provenance chain. Decide between publishing them unchanged and
-  replacing them under a documented rule with a second manifest.
-- A fresh-history push to a new public remote; AEP's history is not part of this repository.
+## Licence
+
+Apache License 2.0, see `LICENSE`. `paper/odi2026/neurips_2026.sty` is the workshop's style file and keeps
+its own terms. The Hailo `.hef` and `.har` files were produced with the Hailo Dataflow Compiler, which is
+not included.
