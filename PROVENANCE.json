@@ -4,13 +4,6 @@
  "note": "Files are byte-identical copies. \"tracked\" files are the blob at source_commit; \"untracked\" files were copied from the source working tree (ignored run outputs) on 2026-12-08.",
  "files": [
   {
-   "path": "Makefile",
-   "sha256": "e01938a9614a3945a8243bc14e6a812f76541891ba0002a46266caa8716866a8",
-   "bytes": 20262,
-   "origin": "tracked",
-   "git_blob": "d5cb841059779c6c77c216827a280903bee0ff67"
-  },
-  {
    "path": "configs/amendments/iclr27_action_timing_replay_environment_20261005.json",
    "sha256": "9fd46ef47b359507f36a3a2c6ecb03b56e503b16e04d9453c3cbf215c9d125b0",
    "bytes": 2202,
@@ -683,20 +676,6 @@
    "git_blob": "dc86c09d98f57b14a4aa1ec12e2a4e383fdbbff4"
   },
   {
-   "path": "paper/odi2026/README.md",
-   "sha256": "a2e99e33aecfa19abaee7fe531ff9023129efdf6406d3654e3be97aabf967f2f",
-   "bytes": 9779,
-   "origin": "tracked",
-   "git_blob": "51456ee6499c9c890e2c65c782a542cb15dc6c00"
-  },
-  {
-   "path": "paper/odi2026/checklist.tex",
-   "sha256": "414592037db2323611038f3bcf3321b29b5e5183cdc071e90e73e7420a99fbce",
-   "bytes": 26137,
-   "origin": "tracked",
-   "git_blob": "7ab79372a614a39cca62016cd97c7ccdca27aec3"
-  },
-  {
    "path": "paper/odi2026/figures/figure_odi_artifact_task_outcomes.pdf",
    "sha256": "7c648d514bfb23e4e3247a4e5b7c8235dc2bc104c62d78a7e593fba6e3c48e36",
    "bytes": 5161,
@@ -746,41 +725,6 @@
    "git_blob": "766fe31e581f076bf44bca3e9ee018bac9d1753c"
   },
   {
-   "path": "paper/odi2026/generated/headline_provenance_rows.tex",
-   "sha256": "ae63db07804b2ab78b58198f6646f2adf9964262685a0fd658dfa483a7edd358",
-   "bytes": 626,
-   "origin": "tracked",
-   "git_blob": "ae8f421b6e2b768afe14b4befa6fe5621e90246b"
-  },
-  {
-   "path": "paper/odi2026/generated/range_coverage.tex",
-   "sha256": "ccab54d9c4d4bae4bc541088bad6ebcc08b99da5963459de5ccf2f8fb329723d",
-   "bytes": 2257,
-   "origin": "tracked",
-   "git_blob": "ea726341fc801359851045542f9c2862783f2498"
-  },
-  {
-   "path": "paper/odi2026/generated/range_coverage_layers.tex",
-   "sha256": "486684b11d749731a4982de424f256745cb0c30aa9487cf80792b74a2289c967",
-   "bytes": 1671,
-   "origin": "tracked",
-   "git_blob": "7a97b01ab26803e876765c361ac52ca7a5212718"
-  },
-  {
-   "path": "paper/odi2026/neurips_2026.sty",
-   "sha256": "60fb4f770bc3ecc960a640e25ff67aebe5557b8eb5ce763b1d13de889764a1fd",
-   "bytes": 13702,
-   "origin": "tracked",
-   "git_blob": "325935dc220feafa80517f54ef8668dbb88f7110"
-  },
-  {
-   "path": "paper/odi2026/odi2026_appendix.tex",
-   "sha256": "7804a997e3a0cfe1d81e36bac303283e9d2c588cc485a22376a676d0b4829a94",
-   "bytes": 26117,
-   "origin": "tracked",
-   "git_blob": "8797985bea71ae091ecb725429739bf8484cf31d"
-  },
-  {
    "path": "paper/odi2026/odi2026_draft.pdf",
    "sha256": "070d28e190303eb1b4361f896e700de3313f2501f2d8b58efbb0dc96abfe0722",
    "bytes": 186381,
@@ -788,144 +732,11 @@
    "git_blob": "cb455fcbb7717adb3b4ae1e7d130e1ee5a9878d9"
   },
   {
-   "path": "paper/odi2026/odi2026_draft.tex",
-   "sha256": "d355f3c99c1e16553e2be906c608e1040de2ac8660980514f155f8924d63db4d",
-   "bytes": 24850,
-   "origin": "tracked",
-   "git_blob": "e47c06235bcb722b7f90505aa9ca34f17bdcc236"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/inter-latin-variable.woff2",
-   "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
-   "bytes": 48256,
-   "origin": "tracked",
-   "git_blob": "d15208de03cd1ad7c5199f0a0ce915fe841e4722"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/logo_lg_electronics.svg",
-   "sha256": "e059dc482b084b15299c848c98d6a8ec2e03375760a6cd5eb6e64fe8ec81076a",
-   "bytes": 4358,
-   "origin": "tracked",
-   "git_blob": "17c978b3dd13e75a1b992e76f72bf691a7449baa"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/logo_odi.png",
-   "sha256": "1972e41679d485de26940532243364a06373c8f09378161b91860345286b7ad9",
-   "bytes": 127742,
-   "origin": "tracked",
-   "git_blob": "dcf1a7345f29f79b738c578b82e7e788b152f0d6"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/qr.json",
-   "sha256": "8d20dafaf1c45f074c3fe775de485acbe5dd8e44933e96c594c27ba9c3badd98",
-   "bytes": 166,
-   "origin": "tracked",
-   "git_blob": "ab03bdb4cc19a2e492229ae8193341bb03e4c5bb"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/qr.svg",
-   "sha256": "f4327e3d588925b0af72d960fdc68debb1df405fd689b8b9288217bc0b3ae978",
-   "bytes": 1462,
-   "origin": "tracked",
-   "git_blob": "5aa1e8427c04058d1cd1df601b6ba60ad13de1d4"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/qr_page.json",
-   "sha256": "2935179ab31faa286db322b472a6eaa36355f09f911d30f048ce99f97611a8cd",
-   "bytes": 256,
-   "origin": "tracked",
-   "git_blob": "ad9b3547675739bc689431c8ff348abc0e15cbe5"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/qr_page.svg",
-   "sha256": "b61d3dc390c625cb427cac79bfe9a723789eb0d21e75371b1b5ad967006d9cf6",
-   "bytes": 2347,
-   "origin": "tracked",
-   "git_blob": "3f081715a0e2f1620bbaecd8f7767a1ae436fc27"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/device_step00.png",
-   "sha256": "51af9599c2a93ac068cfc77bb0d810f5ef3141955d6b01c7ca1a45beff587263",
-   "bytes": 39775,
-   "origin": "tracked",
-   "git_blob": "d14c941cf4488b017ba355227d79d96345156c86"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/device_step10.png",
-   "sha256": "f43c8474ee6097d6079c8161beb0c683f5103b8d4e5b675f278a0aff23ddd60d",
-   "bytes": 35680,
-   "origin": "tracked",
-   "git_blob": "5f974fef3b0b05eaf87e259d8ceb48b1a604a5c2"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/device_step50.png",
-   "sha256": "39a89891a41f9b2410465ef2bfb56ad0b6fa3438260a87689ff21d6a9daa338a",
-   "bytes": 31350,
-   "origin": "tracked",
-   "git_blob": "eed33eb83fcde861138277a1dd46d00fd27dad91"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/filmstrip.png",
-   "sha256": "bcfbc7880b36ec9e56f0a987565bc459588c357208a5026bdcfe3ff1e17b3ffc",
-   "bytes": 175663,
-   "origin": "tracked",
-   "git_blob": "5115d018efa4a49a0e3217c761d2d32b8532abd3"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/fp32_step00.png",
-   "sha256": "51af9599c2a93ac068cfc77bb0d810f5ef3141955d6b01c7ca1a45beff587263",
-   "bytes": 39775,
-   "origin": "tracked",
-   "git_blob": "d14c941cf4488b017ba355227d79d96345156c86"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/fp32_step10.png",
-   "sha256": "29714010f2fde266289f9d862960e138469b856287817b2190e315ee3df1d464",
-   "bytes": 37615,
-   "origin": "tracked",
-   "git_blob": "8331bd604246ec1a098a31b3d720a2359c1d1961"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/fp32_step50.png",
-   "sha256": "91f0899a315b20cf96ab52d56ad90ab47e4c3291674563dc0f1ddaced87eef36",
-   "bytes": 37286,
-   "origin": "tracked",
-   "git_blob": "a3d8a4a4c821353ac0ec2ee46f103a1c0c26c462"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/reach_fp32_vs_artifact.gif",
-   "sha256": "a4113b6eb7e518b170d097b881ca3a763703616b6dadc1b0da1942ccf79f8e48",
-   "bytes": 783642,
-   "origin": "tracked",
-   "git_blob": "b4409cdc2900a53d7dfacf8af04eaf870f55d8fa"
-  },
-  {
-   "path": "paper/odi2026/poster/assets/reach_frames/reach_frames_manifest.json",
-   "sha256": "42445d830e299cd2cedba6eba35db6300e3406295367c50633d7f08f97521209",
-   "bytes": 4280,
-   "origin": "tracked",
-   "git_blob": "faa59109fb51dd877c7199d5ddda2d85326554f6"
-  },
-  {
-   "path": "paper/odi2026/poster/odi2026_poster.html",
-   "sha256": "2035c1f133ac5eb5835b56395b920972a37c7513e3a723c2e57cd1253ac580a3",
-   "bytes": 1021432,
-   "origin": "tracked",
-   "git_blob": "d4b12e35e5e172dc81fda7cc6c1adbeb3745e742"
-  },
-  {
    "path": "paper/odi2026/poster/odi2026_poster.pdf",
    "sha256": "f844a7f39cfb4e97a113d840f093a8792d2ef78bb01ccb085dcff0d077de1027",
    "bytes": 1261419,
    "origin": "tracked",
    "git_blob": "e891c01e8844f09bc4f4c3dbc36739e64c8598cf"
-  },
-  {
-   "path": "paper/odi2026/poster/poster_manifest.json",
-   "sha256": "a3db4678ee9ca59b302ec121c804ac12ee8678d06aa81d748f14a27fdff47279",
-   "bytes": 7013,
-   "origin": "tracked",
-   "git_blob": "a3f3d5f9b8de6cd0a6c7ef86c4ee33d4293f65f8"
   },
   {
    "path": "paper/odi2026/project_page/assets/family.svg",
@@ -1010,13 +821,6 @@
    "bytes": 3274,
    "origin": "tracked",
    "git_blob": "9041b8b754b73fbe3eb86a17eaaba72b6042e46c"
-  },
-  {
-   "path": "paper/references.bib",
-   "sha256": "12807b1536db93ceb383ea1694904da5e00ebddfef37708ac212f677b5540527",
-   "bytes": 26584,
-   "origin": "tracked",
-   "git_blob": "6c9fa6ded5e716736fa0b2df7aaad6a12cc64050"
   },
   {
    "path": "pyproject.toml",
@@ -2321,39 +2125,11 @@
    "git_blob": "4797bf7e2055ed846a7cab2b5fcd5a12fc7ca5f1"
   },
   {
-   "path": "scripts/build_odi_headline_provenance.py",
-   "sha256": "e8a5c0abb40af3bae8e45b22bd82270bdfa78482ced8cd1907ac783c855d7252",
-   "bytes": 18181,
-   "origin": "tracked",
-   "git_blob": "34737429cafda1a903e81219d449b97ad78912af"
-  },
-  {
-   "path": "scripts/build_odi_poster.py",
-   "sha256": "358dd2ebe1d0889e892ece089cf12bd8b1e85fb8987a3efe20dba5f2dd9d7369",
-   "bytes": 63993,
-   "origin": "tracked",
-   "git_blob": "0025cd052517bfb00d8ae0f984de357305d9e297"
-  },
-  {
-   "path": "scripts/build_odi_project_page.py",
-   "sha256": "5f0ad7a6abad2bdb4c2e5d9debb19ef2de34749f9f0be59d3054240a7d6d9612",
-   "bytes": 43166,
-   "origin": "tracked",
-   "git_blob": "8c78f1ddee2331ee1bb2d1fb6971505699f5c7d1"
-  },
-  {
    "path": "scripts/build_odi_qualification_contract_figure.py",
    "sha256": "76d16c55bc02d8e477e0b0fccbbba90e1aa8b22fff7e06693ed6d67d949541bc",
    "bytes": 10100,
    "origin": "tracked",
    "git_blob": "b8307bbc6deaaba083426a127453e3c21ca4407f"
-  },
-  {
-   "path": "scripts/build_odi_reach_frames.py",
-   "sha256": "76379c5d1141fb620c076c89fb0289c2da8ac98f06f9a680da3e796dc50f52c8",
-   "bytes": 10313,
-   "origin": "tracked",
-   "git_blob": "a448d668dcff4f258381a871af4dee46fcd84b58"
   },
   {
    "path": "scripts/build_paper_figures.py",
@@ -2473,13 +2249,6 @@
    "bytes": 6051,
    "origin": "tracked",
    "git_blob": "5e42ea066f2abeea3dec72483a468d530a7dfee8"
-  },
-  {
-   "path": "scripts/report_odi_range_coverage.py",
-   "sha256": "beea88bfe2a9733e9f04b10c3534baf7b51352aed7e4da6fc0662191719cbfe2",
-   "bytes": 10351,
-   "origin": "tracked",
-   "git_blob": "cd3af70d8547aec34c2d7ffe3557e3ce670442e9"
   },
   {
    "path": "scripts/run_action_timing_intervention.py",
@@ -3061,34 +2830,6 @@
    "bytes": 3934,
    "origin": "tracked",
    "git_blob": "86605930aa566e94d246b48e0e82bfd4d054fb87"
-  },
-  {
-   "path": "tests/test_odi_paper_structure.py",
-   "sha256": "f554fba57f9114921fcce5f93090b703fe6ff7d72a8bb10c28af09e4375b4307",
-   "bytes": 31418,
-   "origin": "tracked",
-   "git_blob": "0b6acba804b4e5b205b7702aaaa097d7ec21a90c"
-  },
-  {
-   "path": "tests/test_odi_poster_build.py",
-   "sha256": "b341e8358d988b463b3db400b35122dc13e55462d3bf008ad48cc06b4518975f",
-   "bytes": 5464,
-   "origin": "tracked",
-   "git_blob": "6c6b3e921ddd643392a71fcaef4e6e133caedae0"
-  },
-  {
-   "path": "tests/test_odi_project_page.py",
-   "sha256": "f439e05ebd0285a4073dea1c6f7c8c9b4ee6fc8cea0900939c29a5a79c353210",
-   "bytes": 2816,
-   "origin": "tracked",
-   "git_blob": "6cb2bbfc829b163d7c01cf400fc2d2ad801e5805"
-  },
-  {
-   "path": "tests/test_odi_range_coverage.py",
-   "sha256": "1abdcd38be43244f0baedab2bd0cd23398d9d552f31c2efe601be50c3d9c3317",
-   "bytes": 5253,
-   "origin": "tracked",
-   "git_blob": "6abdd101efed0b652e5b415f5486aabca7770ad6"
   }
  ],
  "release_files": [
@@ -3097,6 +2838,9 @@
   "PROVENANCE.json",
   "tools/verify_provenance.py",
   "reproduce/tier1.sh",
-  "LICENSE"
+  "LICENSE",
+  "scripts/build_odi_headline_provenance.py",
+  "tests/test_odi_range_coverage.py",
+  "tests/test_odi_reported_numbers.py"
  ]
 }

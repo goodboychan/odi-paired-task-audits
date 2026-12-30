@@ -35,7 +35,6 @@ RESULT_SUMMARY = (
     REPO_ROOT / "docs/mlforsystems2026/M10/2026-08-24_results/m10_result_summary.json"
 )
 OUTPUT_JSON = REPO_ROOT / "data/odi2026/headline_provenance_manifest.json"
-OUTPUT_TEX = REPO_ROOT / "paper/odi2026/generated/headline_provenance_rows.tex"
 RELEASE_INPUT_ROOT = (
     REPO_ROOT / "data/mlforsystems2026/m4_tensorrt_qdq_family/source_inputs"
 )
@@ -344,61 +343,6 @@ def build_manifest() -> dict[str, Any]:
     }
 
 
-def build_tex(manifest: dict[str, Any]) -> str:
-    """Render reader-facing fields; preserve full identifiers only in the source record."""
-    execution = manifest["execution"]
-    audit = manifest["audit"]
-    artifacts = manifest["artifacts"]
-    best = artifacts[VARIANTS[0]]
-    worst = artifacts[VARIANTS[1]]
-    rows = [
-        (
-            "Source",
-            "Shared SAC policy and ONNX export",
-            "Same",
-        ),
-        (
-            "Calibration",
-            "Even episodes",
-            "Phase middle",
-        ),
-        (
-            "Counts",
-            "256 supplied/reported for statistics and AdaRound; effective count unknown",
-            "Same",
-        ),
-        (
-            "Build",
-            "DFC 3.33.1; CPU host; requested/effective level 3",
-            "Same",
-        ),
-        (
-            "Execution",
-            f"{execution['runtime']}, {execution['device']}",
-            "Same",
-        ),
-        (
-            "Audit",
-            f"{audit['task']}; {audit['paired_reset_seeds']['count']:,} shared starts; "
-            f"{audit['episode_horizon']} steps",
-            "Same environment, wrapper, and starts",
-        ),
-        (
-            "Evidence",
-            f"Best mean deployment return ${best['mean_return']:.3f}$; success "
-            f"{100 * best['terminal_success_rate']:.1f}\\%",
-            f"Worst mean deployment return ${worst['mean_return']:.3f}$; success "
-            f"{100 * worst['terminal_success_rate']:.1f}\\%",
-        ),
-        (
-            "Decision",
-            "Outcome-informed; no prospective shipping decision",
-            "Same",
-        ),
-    ]
-    return "\n".join(" & ".join(row) + r" \\" for row in rows) + "\n\\bottomrule\n"
-
-
 def _render_json(manifest: dict[str, Any]) -> str:
     return json.dumps(manifest, indent=2, sort_keys=True, allow_nan=False) + "\n"
 
@@ -408,14 +352,13 @@ def main() -> int:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="fail if the committed JSON or TeX rows differ from the tracked M10 sources",
+        help="fail if the committed JSON differs from the tracked M10 sources",
     )
     args = parser.parse_args()
 
     manifest = build_manifest()
     rendered = {
         OUTPUT_JSON: _render_json(manifest),
-        OUTPUT_TEX: build_tex(manifest),
     }
     if args.check:
         stale = [

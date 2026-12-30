@@ -1,98 +1,48 @@
-"""The ODI range diagnostic must follow its post-outcome record and refuse wording the record does not show."""
-import copy
+"""The range diagnostic in the paper rests on these properties of the committed record."""
+import importlib.util
 import json
 from pathlib import Path
-import sys
 
-import pytest
+from aep.provenance import dfc_gate
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'scripts'))
-import report_odi_range_coverage as report  # noqa: E402
+SPEC = importlib.util.spec_from_file_location('describe_odi', ROOT / 'scripts/describe_odi_hailo_range_coverage.py')
+describe = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(describe)
 
 RECORD = json.loads((ROOT / 'docs/odi2026/range_coverage_v1/result.json').read_text())
-# The earliest calibration timestep per rule, as the selection records give it.
-STEPS = {rule: 0 for rule in report.LABELS}
-STEPS.update(phase_middle=16, phase_late=34, phase_early=0)
-LEVELS = {rule: True for rule in report.LABELS}
+SELECTIONS = ROOT / 'runs/iclr27/E20/fetchreach_calibration_match_v1/family/variants'
+RULES = RECORD['rules']
+TRUNCATED = ['phase_late', 'phase_middle']
 
 
-def test_fragments_match_the_committed_record():
-    if not report.SELECTIONS.exists():
-        pytest.skip('retained calibration selections are not present')
-    steps = report.first_steps()
-    levels = {rule: report.level_zero(rule) for rule in report.LABELS}
-    assert all(levels.values())
-    assert (ROOT / 'paper/odi2026/generated/range_coverage.tex').read_text() == report.render(RECORD, steps, levels)
-    assert (ROOT / 'paper/odi2026/generated/range_coverage_layers.tex').read_text() == report.render_layers(RECORD, steps)
+def test_record_recomputes_from_the_retained_files():
+    assert len(RULES) == 8
+    assert describe.describe() == RECORD
 
 
-def test_table_rows_recompute_from_the_record():
-    text = report.render(RECORD, STEPS, LEVELS)
-    for rule, label in report.LABELS.items():
-        e = RECORD['rules'][rule]
-        lo, hi = e['layers']['conv3']['range']
-        row = '%s & $[%.2f, %.2f]$ & %.1f & %.1f & %.1f & %.1f \\\\' % (
-            label, lo, hi, 100 * e['layers']['conv3']['state_fraction_any_outside']['early'],
-            100 * e['device']['state_fraction_any_at_bound']['early'], 100 * e['outcome']['terminal_success'],
-            100 * e['edgetpu']['outcome']['terminal_success'])
-        assert row in text
+def test_only_middle_and_late_truncate_the_output_range():
+    assert sorted(r for r, e in RULES.items() if e['layers']['conv3']['range'][1] < 0.5) == TRUNCATED
+    assert all(RULES[r]['edgetpu']['action_max'] < 0.5 for r in TRUNCATED)
 
 
-def test_wording_refused_when_the_record_does_not_show_it():
-    broken = copy.deepcopy(RECORD)
-    broken['rules']['fixed_random']['layers']['conv3']['range'][1] = 0.2
-    with pytest.raises(ValueError, match='exactly the middle and late'):
-        report.render(broken, STEPS, LEVELS)
-    broken = copy.deepcopy(RECORD)
-    broken['rules']['phase_middle']['edgetpu']['outcome']['terminal_success'] = 0.1
-    with pytest.raises(ValueError, match='higher success'):
-        report.render(broken, STEPS, LEVELS)
-    broken = copy.deepcopy(RECORD)
-    broken['rules']['episode_head']['layers']['conv2']['state_fraction_any_outside']['early'] = 0.5
-    with pytest.raises(ValueError, match='hidden layers'):
-        report.render_layers(broken, STEPS)
-    with pytest.raises(ValueError, match='original level-0'):
-        report.render(RECORD, STEPS, dict(LEVELS, phase_middle=False))
-    with pytest.raises(ValueError, match='without early-phase rows'):
-        report.render(RECORD, dict(STEPS, episode_tail=16), LEVELS)
+def test_the_truncating_rules_are_those_without_early_phase_rows():
+    first = {r: json.loads((SELECTIONS / r / 'selection.json').read_text())['t_min'] for r in RULES}
+    assert sorted(r for r, t in first.items() if t > RECORD['phases']['early'][1]) == TRUNCATED
 
 
-def test_fragments_are_in_the_paper():
-    draft = (ROOT / 'paper/odi2026/odi2026_draft.tex').read_text()
-    appendix = (ROOT / 'paper/odi2026/odi2026_appendix.tex').read_text()
-    assert r'\input{generated/range_coverage}' in draft
-    assert r'\input{generated/range_coverage_layers}' in appendix
-    assert r'\label{app:range-coverage}' in appendix
+def test_edge_tpu_keeps_higher_success_under_the_truncated_rules():
+    for rule in TRUNCATED:
+        assert RULES[rule]['edgetpu']['outcome']['terminal_success'] > RULES[rule]['outcome']['terminal_success']
 
 
-def test_range_wording_stays_non_causal_and_names_what_was_measured():
-    paragraph = ' '.join(report.render(RECORD, STEPS, LEVELS).split())
-    layers = ' '.join(report.render_layers(RECORD, STEPS).split())
-    appendix = (ROOT / 'paper/odi2026/odi2026_appendix.tex').read_text()
-    draft = (ROOT / 'paper/odi2026/odi2026_draft.tex').read_text()
-    for text in (paragraph, layers, appendix, draft):
-        flat = ' '.join(text.split())
-        for phrase in ('accounts for the return', 'explains the lost return', 'under the same truncation',
-                       'explains their lost return'):
-            assert phrase not in flat, phrase
-    assert 'possible contributor, not an isolated cause' in paragraph
-    assert 'internal ranges were not read' in paragraph
-    assert 'The table does not explain the cross-path gap' in paragraph
-    # Fixed-panel FP32 activations against calibrated ranges are not accelerator clipping during rollouts.
-    for text in (paragraph, layers):
-        assert 'not observations of clipping inside the accelerator' in text
-        assert 'clipped' not in text and 'clipping occurs' not in text
-    assert 'during the failing rollouts' in paragraph
-    # Rounded bounds such as 1.00 must not look inconsistent with a non-zero outside fraction.
-    assert 'outside-range fractions use the unrounded bounds' in paragraph
-    assert 'original level-0 Hailo family' in paragraph
-    assert 'approximately 97.9' in paragraph and 'at least 97.9' not in paragraph
-    # The state-level event definitions match the describe script's implementation.
-    assert 'any component of that layer\'s FP32 activation lies strictly below or above' in layers
-    assert 'within $10^{-6}$ of a calibrated output bound' in layers
-    assert report.describe.BOUND_TOLERANCE == 1e-6
-    assert 'Out-of-range activations are most frequent at the output layer' in layers
-    # The summary precedes the table so the appendix does not end on a stranded paragraph.
-    assert layers.rstrip().endswith('\\end{table}')
-    assert 'concentrated in the output layer' not in layers
+def test_hidden_layers_leave_their_ranges_less_often_than_the_truncated_output_layer():
+    hidden = max(v for e in RULES.values() for layer in ('conv1', 'conv2')
+                 for v in e['layers'][layer]['state_fraction_any_outside'].values())
+    assert hidden < min(RULES[r]['layers']['conv3']['state_fraction_any_outside']['early'] for r in TRUNCATED)
+
+
+def test_every_hailo_build_in_the_record_fell_back_to_level_zero():
+    for rule in RULES:
+        gate = dfc_gate((describe.COMPILED / rule / 'hailo' / 'optimize.stdout.log').read_text())
+        assert gate['requested_level_reduced'] and not gate['any_learned_stage_completed'], rule

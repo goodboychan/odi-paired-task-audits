@@ -1,6 +1,6 @@
 # Same Policy, Different Artifacts: Paired Task Audits for On-Device Neural Control
 
-Code, records and paper sources for the NeurIPS 2026 Workshop on On-Device Intelligence (ODI) poster.
+Code and records for the NeurIPS 2026 Workshop on On-Device Intelligence (ODI) poster.
 
 - Paper and reviews: https://openreview.net/forum?id=gvQyNdXzRc
 - Project page: https://kcsgoodboy.github.io/projects/paired-task-audits-on-device/
@@ -10,13 +10,14 @@ https://huggingface.co/chans/odi-paired-task-audits
 
 ## What is here
 
-Every file except the release scaffolding is a byte-identical copy from AEP commit `a28c3341`, or, for
-files under `runs/`, from that repository's ignored run outputs. `PROVENANCE.json` lists each file with its
-SHA-256, size, origin and git blob id, and `tools/verify_provenance.py` checks the tree against it.
+Every file listed under `files` in `PROVENANCE.json` is a byte-identical copy from AEP commit `a28c3341`, or, for
+files under `runs/`, from that repository's ignored run outputs. The list gives each file's SHA-256, size, origin
+and git blob id, and `tools/verify_provenance.py` checks the tree against it. `release_files` names the few files
+written or changed for this repository.
 
 | Path | Contents |
 |---|---|
-| `paper/odi2026/` | Camera-ready LaTeX sources and PDF, figures, poster (61 × 85 cm) and project-page sources |
+| `paper/odi2026/` | The camera-ready paper and the poster (61 × 85 cm) as PDFs, the paper's figures and the project-page files |
 | `configs/` | The locked experiment configurations the paper's results come from |
 | `docs/` | Committed result summaries, episode tables and audit reports |
 | `data/`, `runs/` | Device action dumps, calibration inputs, Hailo optimized archives and ONNX policies that the checks below read |
@@ -38,7 +39,7 @@ The script:
 
 1. checks every file against `PROVENANCE.json`;
 2. runs the guard tests, which recompute the paper's results from the episode tables and summaries;
-3. runs the provenance, range-coverage, poster and project-page checks;
+3. checks the headline provenance record against its sources;
 4. regenerates the Hailo range-coverage result from the action dumps and the ODI figures from the result
    summaries, and fails if any byte differs from the committed copy.
 
@@ -64,6 +65,5 @@ LAN addresses.
 
 ## Licence
 
-Apache License 2.0, see `LICENSE`. `paper/odi2026/neurips_2026.sty` is the workshop's style file and keeps
-its own terms. The Hailo `.hef` and `.har` files were produced with the Hailo Dataflow Compiler, which is
+Apache License 2.0, see `LICENSE`. The Hailo `.hef` and `.har` files were produced with the Hailo Dataflow Compiler, which is
 not included.

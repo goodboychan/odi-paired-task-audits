@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Tier 1: recompute the ODI paper, poster and project-page numbers from the committed
+# Tier 1: recompute the ODI paper's numbers from the committed
 # episode tables, result summaries and action dumps. CPU only; no accelerator, no
 # toolchain licence. Run from a clean checkout; it regenerates three outputs in place
 # and fails if any byte differs from the committed copy.
@@ -28,11 +28,8 @@ echo "== 2/4 guards"
   tests/test_mlforsystems_m10_calibration_budget.py tests/test_mlforsystems_m8_dfc_level1.py \
   tests/test_m8_public_bundle.py tests/test_action_timing_intervention.py tests/test_odi_*.py
 
-echo "== 3/4 builder checks"
+echo "== 3/4 headline provenance"
 "$PY" scripts/build_odi_headline_provenance.py --check
-"$PY" scripts/report_odi_range_coverage.py --check
-"$PY" scripts/build_odi_poster.py --check
-"$PY" scripts/build_odi_project_page.py --check
 
 echo "== 4/4 regenerate and compare"
 regenerated=(docs/odi2026/range_coverage_v1 paper/odi2026/figures)
